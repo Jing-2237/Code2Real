@@ -2,7 +2,7 @@
   {
     "round": 1,
     "query": "Half Dome from west cloud break",
-    "goal": "最远处只显出半穹顶上段",
+    "goal": "以谷口两侧崖壁和远处半穹顶定纵深，借云隙校正峰顶露出的高度。",
     "images": [
       "I09",
       "I26",
@@ -17,7 +17,7 @@
   {
     "round": 2,
     "query": "Tunnel View valley walls El Capitan",
-    "goal": "两侧叠入近崖，给远峰留一道谷口",
+    "goal": "从远峰向两侧核对酋长岩和对崖的遮挡边，检查雨后谷口的开合宽度。",
     "images": [
       "I01",
       "I23",
@@ -32,7 +32,7 @@
   {
     "round": 3,
     "query": "Bridalveil Fall spring mist wind",
-    "goal": "在右崖落入瀑布与下游水雾",
+    "goal": "顺右崖崖唇校正瀑布落点，核对上段水带与下段侧散水雾的衔接。",
     "images": [
       "I13",
       "I22",
@@ -47,7 +47,7 @@
   {
     "round": 4,
     "query": "Yosemite valley floor conifers after rain",
-    "goal": "加深谷底林冠和近树，保持远处云隙",
+    "goal": "从瀑脚向谷底和近树追踪林冠高差，校正树梢遮挡与远处云隙的关系。",
     "images": [
       "I03",
       "I08",

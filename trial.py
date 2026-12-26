@@ -102,6 +102,8 @@ def start(run, case, condition, lang="zh"):
     state = dict(case=case, condition=condition, lang=lang, round=1, renders=[],
                  version=protocol["version"], evidence_revision=protocol["evidence_revision"],
                  edition=read(ROOT / "manifest.json")["edition"])
+    if condition.startswith("C"):
+        state["c_revision"] = protocol["C"]["revision"]
     data = packet(box, condition, 1, lang)
     run.parent.mkdir(parents=True, exist_ok=True)
     if run.exists():
@@ -135,9 +137,12 @@ def apply_input(run, file, command):
         role = {"guide": "coder", "accept": "renderer"}[command]
         if state["phase"] != role:
             raise ValueError(f"Current phase: {state['phase']}")
-        if read(ROOT / "protocol.json")["version"] != state["version"]:
+        protocol = read(ROOT / "protocol.json")
+        if state["condition"].startswith("C") and state.get("c_revision") != protocol["C"]["revision"]:
+            raise ValueError("C instructions changed. Use the original checkout to resume this run.")
+        if protocol["version"] != state["version"]:
             raise ValueError("Protocol version changed")
-        if (read(ROOT / "protocol.json")["evidence_revision"] != state.get("evidence_revision")
+        if (protocol["evidence_revision"] != state.get("evidence_revision")
                 or read(ROOT / "manifest.json")["edition"] != state.get("edition")):
             raise ValueError("Evidence changed. Resume in the original checkout or start a fresh run.")
         folder = run / current(state)

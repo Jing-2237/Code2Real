@@ -2,7 +2,7 @@
   {
     "round": 1,
     "query": "Houston Building 9 lunar surface simulation",
-    "goal": "先铺有边界的室内模拟场",
+    "goal": "以手套压向箱扣的动作定位头盔和箱体，借室内模拟场边界校准取景高度。",
     "images": [
       "I10",
       "I04",
@@ -17,7 +17,7 @@
   {
     "round": 2,
     "query": "LM mockup MESA deployed table",
-    "goal": "加入舱体和展开的设备台",
+    "goal": "从箱底向外追踪设备台的支承面，校正台沿与后方舱体连接处的透视。",
     "images": [
       "I08",
       "I11",
@@ -32,7 +32,7 @@
   {
     "round": 3,
     "query": "Apollo rock box outside closed lid",
-    "goal": "在台面加箱体，保留侧扣轮廓",
+    "goal": "顺箱盖合缝核对右侧搭扣离箱角的距离，校准箱体在台面上的落点。",
     "images": [
       "I23",
       "I18",
@@ -47,7 +47,7 @@
   {
     "round": 4,
     "query": "Armstrong suit glove S69-31087",
-    "goal": "加入俯身操作者，手套落在右扣上",
+    "goal": "从搭扣接到手套指节和手腕，校正按压遮挡、头盔朝向与室内灯光反射。",
     "images": [
       "I22",
       "I12",

@@ -7,12 +7,12 @@
     "en": "Begin each route with its fixed first retrieval for the case. Release the next retrieval only after receiving a clean photorealistic render for the current round. Carry forward only the immediately preceding actual photograph. Discard old layers, guides and code from subsequent inputs."
   },
   "brief": {
-    "zh": "只使用题意与本轮检索，不上网。返回一个可独立执行的 Python 源文件，在外部隔离环境运行后在脚本旁保存 sketch.png。使用 Pillow、NumPy 或标准库，在白底上用细彩线和点画当前构图。以可独立替换的物体函数、锚点和参数控制视点、接触、遮挡、尺度及可见细节。禁止有色填面、阴影块、密集排线、贴图、文字或嵌图。不要提前画入后续轮次的对象。图注中的 regions 指向参考图像素，box 为左上起算的 [左,上,右,下)，右、下不含。先辨认遮挡、转折和构件接点，按当前画幅重新定位。小到无法分辨时只保留轮廓起伏、透光或断续反光。不要抄坐标、描框、放大零件或改变机位。",
-    "en": "Use only the task and this round’s retrieval, with no network access. Return one standalone Python file that writes sketch.png beside the script when run in an external isolated environment. Use Pillow, NumPy or the standard library to draw the current composition with fine colored lines and dots on white. Use replaceable object functions, anchors and parameters for viewpoint, contact, occlusion, scale and visible detail. Avoid colored fills, shadow blocks, dense hatching, textures, labels and pasted images. Do not pre-empt later objects. Each regions box is [left, top, right, bottom) in the reference image. Relocate joints and occlusions in the current frame. Below visible scale, retain only a contour, gap or broken highlight. Never transfer coordinates, draw the box, enlarge parts or move the camera."
+    "zh": "只使用题意与本轮检索，不上网。返回一个可独立执行的 Python 源文件，在外部隔离环境运行后在脚本旁保存 sketch.png。使用 Pillow、NumPy 或标准库，在白底上用细彩线和点画当前构图。以可独立替换的物体函数、锚点和参数控制视点、接触、遮挡、尺度及可见细节。禁止有色填面、阴影块、密集排线、贴图、文字或嵌图。{focus}图注中的 regions 指向参考图像素，box 为左上起算的 [左,上,右,下)，右、下不含。先辨认遮挡、转折和构件接点，按当前画幅重新定位。小到无法分辨时只保留轮廓起伏、透光或断续反光。不要抄坐标、描框、放大零件或改变机位。",
+    "en": "Use only the task and this round’s retrieval, with no network access. Return one standalone Python file that writes sketch.png beside the script when run in an external isolated environment. Use Pillow, NumPy or the standard library to draw the current composition with fine colored lines and dots on white. Use replaceable object functions, anchors and parameters for viewpoint, contact, occlusion, scale and visible detail. Avoid colored fills, shadow blocks, dense hatching, textures, labels and pasted images. {focus} Each regions box is [left, top, right, bottom) in the reference image. Relocate joints and occlusions in the current frame. Below visible scale, retain only a contour, gap or broken highlight. Never transfer coordinates, draw the box, enlarge parts or move the camera."
   },
   "overlay_brief": {
-    "zh": "查看 previous.png（上一轮实际干净照片）与当轮资料，在原照片像素坐标上定位本轮新增结构。只返回一个简短可独立执行的 Python 源文件，在外部隔离环境运行后在脚本旁写出 UTF-8 marks.json。用可替换的函数与命名参数生成当轮少量彩色线点，不依赖旧代码，不复制旧线层、重描整张照片、画白底或改变底图。禁止联网。marks.json 顶层为非空列表，如 [{\"name\":\"edge\",\"type\":\"line\",\"points\":[[1,1],[4,3]],\"color\":\"#dc4938\",\"width\":1}]。每项恰含这五个字段。name 是非空白字符串，type 为 line 或 dot，points 为非空整数对列表（不接受布尔或浮点数），line 至少两个不同点，dot 在每个给定位置画点。原点在左上角，向右、向下为正，0≤x<W，0≤y<H。color 为六位十六进制 #RRGGBB。令 k=max(10,round(min(W,H)*0.021))，整数宽度满足 1≤width<k。所有笔迹合计须覆盖少于半幅像素，任意 k×k 区域不得全部填实，叠加后至少一个像素变化。运行器将本轮线点画在透明层并叠到原照片生成 guide.png。图注中的 regions 指向参考图像素，box 为左上起算的 [左,上,右,下)，右、下不含。先辨认遮挡、转折和构件接点，按当前画幅重新定位。小到无法分辨时只保留轮廓起伏、透光或断续反光。不要抄坐标、描框、放大零件或改变机位。",
-    "en": "Inspect previous.png, the last actual clean photograph, and the current evidence. Locate only this round’s additions in the photograph’s native pixel coordinates. Return one short standalone Python source file that writes UTF-8 marks.json beside the script when run in an external isolated environment. Use replaceable functions and named parameters for a few new colored lines and dots. Do not rely on old code, copy previous marks, trace the whole photo, draw a white canvas, alter the base or access the network. marks.json is a nonempty top-level list, e.g. [{\"name\":\"edge\",\"type\":\"line\",\"points\":[[1,1],[4,3]],\"color\":\"#dc4938\",\"width\":1}]. Each item has exactly these five keys. name is a nonblank string. type is line or dot. points is a nonempty list of integer pairs (no booleans or floats). A line needs at least two distinct points. A dot mark places one dot at each listed position. The origin is top left, x increases rightward, y downward, 0≤x<W and 0≤y<H. color is six-digit hexadecimal #RRGGBB. For k=max(10,round(min(W,H)*0.021)), the integer width satisfies 1≤width<k. The combined marks must cover less than half the pixels, fully cover no k×k window and change at least one pixel when composited. The runner draws these marks on a transparent layer and composites it over the photo to make guide.png. Each regions box is [left, top, right, bottom) in the reference image. Relocate joints and occlusions in the current frame. Below visible scale, retain only a contour, gap or broken highlight. Never transfer coordinates, draw the box, enlarge parts or move the camera."
+    "zh": "查看 previous.png（上一轮实际干净照片）与当轮资料，{focus}只返回一个简短可独立执行的 Python 源文件，在外部隔离环境运行后在脚本旁写出 UTF-8 marks.json。用可替换的函数与命名参数生成当轮少量彩色线点，不依赖旧代码，不复制旧线层、重描整张照片、画白底或改变底图。禁止联网。marks.json 顶层为非空列表，如 [{\"name\":\"edge\",\"type\":\"line\",\"points\":[[1,1],[4,3]],\"color\":\"#dc4938\",\"width\":1}]。每项恰含这五个字段。name 是非空白字符串，type 为 line 或 dot，points 为非空整数对列表（不接受布尔或浮点数），line 至少两个不同点，dot 在每个给定位置画点。原点在左上角，向右、向下为正，0≤x<W，0≤y<H。color 为六位十六进制 #RRGGBB。令 k=max(10,round(min(W,H)*0.021))，整数宽度满足 1≤width<k。所有笔迹合计须覆盖少于半幅像素，任意 k×k 区域不得全部填实，叠加后至少一个像素变化。运行器将本轮线点画在透明层并叠到原照片生成 guide.png。图注中的 regions 指向参考图像素，box 为左上起算的 [左,上,右,下)，右、下不含。先辨认遮挡、转折和构件接点，按当前画幅重新定位。小到无法分辨时只保留轮廓起伏、透光或断续反光。不要抄坐标、描框、放大零件或改变机位。",
+    "en": "Inspect previous.png, the last actual clean photograph, and the current evidence. {focus} Return one short standalone Python source file that writes UTF-8 marks.json beside the script when run in an external isolated environment. Use replaceable functions and named parameters for a few new colored lines and dots. Do not rely on old code, copy previous marks, trace the whole photo, draw a white canvas, alter the base or access the network. marks.json is a nonempty top-level list, e.g. [{\"name\":\"edge\",\"type\":\"line\",\"points\":[[1,1],[4,3]],\"color\":\"#dc4938\",\"width\":1}]. Each item has exactly these five keys. name is a nonblank string. type is line or dot. points is a nonempty list of integer pairs (no booleans or floats). A line needs at least two distinct points. A dot mark places one dot at each listed position. The origin is top left, x increases rightward, y downward, 0≤x<W and 0≤y<H. color is six-digit hexadecimal #RRGGBB. For k=max(10,round(min(W,H)*0.021)), the integer width satisfies 1≤width<k. The combined marks must cover less than half the pixels, fully cover no k×k window and change at least one pixel when composited. The runner draws these marks on a transparent layer and composites it over the photo to make guide.png. Each regions box is [left, top, right, bottom) in the reference image. Relocate joints and occlusions in the current frame. Below visible scale, retain only a contour, gap or broken highlight. Never transfer coordinates, draw the box, enlarge parts or move the camera."
   },
   "conditions": {
     "text": "仅初始提示词，一次渲染",
@@ -38,5 +38,34 @@
     "fidelity": 35,
     "prompt": 15
   },
-  "evidence_revision": "micro-1"
+  "evidence_revision": "micro-1",
+  "BD": {
+    "draw": {
+      "zh": "不要提前画入后续轮次的对象。",
+      "en": "Do not pre-empt later objects."
+    },
+    "overlay": {
+      "zh": "在原照片像素坐标上定位本轮新增结构。",
+      "en": "Locate only this round’s additions in the photograph’s native pixel coordinates."
+    }
+  },
+  "C": {
+    "revision": "correction-1",
+    "first": {
+      "zh": "首轮可以呈现完整场景。依据完整题意先定主体的位置、尺度与主要关系，借本轮资料校准构图。检索顺序不限制物体何时入画。",
+      "en": "The full scene may appear in the first image. Establish the main subject, its scale and key relationships using the full task. Use current evidence for placement. Retrieval order does not dictate when objects may appear."
+    },
+    "later": {
+      "zh": "从主体逐步向周围校正。对照上一轮画面与本轮资料，核对相关物体的位置、接触、遮挡与透视。已有物体就地纠偏，缺失才补，正确的部分保留，避免重复、换人或重置视角。",
+      "en": "Extend corrections from the main subject to its surroundings. Compare the current evidence with the last scene. Check relative placement, contact, occlusion and perspective. Correct existing objects in place, add missing ones only and preserve correct features, identity and viewpoint."
+    },
+    "draw": {
+      "zh": "用少量线点优先标出主体和关键接点。周围物体可先概括轮廓，允许它们已经完整入画。",
+      "en": "Use sparse strokes and points to anchor the main subject and key contacts. Peripheral objects may be outlined simply or already present in full."
+    },
+    "overlay": {
+      "zh": "按原照片像素坐标标出本轮要校正的目标位置。只补必要的点线，已有正确结构可用少量接点确认，无须另造物体。",
+      "en": "Mark the intended positions in the last photograph’s native pixels. Use only necessary marks. If the geometry is correct, reinforce a few existing contacts without inventing an object."
+    }
+  }
 }

@@ -8,8 +8,8 @@ PHOTO = {
     "en": "Generate and return one clean, realistic photograph now. Follow available evidence captions and remove all guide strokes, dots, diagram marks and explanatory labels from the photograph.",
 }
 ROUTES = {
-    "zh": {"B": "首轮安排完整场面，后续逐轮细化已出现的同一实例。", "C": "逐轮加入当轮检索所指的新物体或场景层，保持已有实例和自然遮挡。", "D": "从关键局部开始，首轮构图为向外扩展留足空间，后续沿局部关系补全周围场景。"},
-    "en": {"B": "Compose the whole scene first, then progressively refine the same existing instances.", "C": "Add new objects or scene layers from this round's evidence, preserving existing instances and natural occlusion.", "D": "Start from a key detail, leaving space in the original composition for later rounds to expand outward into the surroundings."},
+    "zh": {"B": "首轮安排完整场面，后续逐轮细化已出现的同一实例。", "D": "从关键局部开始，首轮构图为向外扩展留足空间，后续沿局部关系补全周围场景。"},
+    "en": {"B": "Compose the whole scene first, then progressively refine the same existing instances.", "D": "Start from a key detail, leaving space in the original composition for later rounds to expand outward into the surroundings."},
 }
 INPUTS = {
     "zh": {"none": "", "draw": "使用 guide.png 的白底彩线点布局构图。", "overlay": "guide.png 是上一轮实际照片与本轮新增线点的合成图。把线点所指结构融入自然场景。", "continue": "使用上一轮实际干净照片 previous.png 和本轮资料继续生成。"},
@@ -33,7 +33,11 @@ def packet(box, condition, step, lang="zh"):
     else:
         strategy, mode = condition
         data = box.replay(strategy, step, lang)
-        route = ROUTES[lang][strategy]
+        rules = read(ROOT / "protocol.json")
+        if strategy == "C":
+            route = rules["C"]["first" if step == 1 else "later"][lang]
+        else:
+            route = ROUTES[lang][strategy]
         if step == 1:
             action = "none" if mode == "0" else "draw"
         else:
@@ -49,8 +53,9 @@ def packet(box, condition, step, lang="zh"):
             "regions 的框只定位参考照片上的证据。按成片机位和真实可见尺度还原接点与遮挡，细到无法分辨的结构仅保留明暗节奏，不画框。"
             if lang == "zh" else "Region boxes locate evidence in reference photos. Respect visibility, junctions and occlusion in the target view. Merge unresolved details into tonal variations. Never render a box.")
     if action in ("draw", "overlay"):
-        rules = read(ROOT / "protocol.json")
-        brief = rules["brief" if action == "draw" else "overlay_brief"][lang]
+        template = rules["brief" if action == "draw" else "overlay_brief"][lang]
+        focus = rules["C" if strategy == "C" else "BD"][action][lang]
+        brief = template.replace("{focus}", focus)
         data["coder"] = {"model": rules["coder"], "brief": route + " " + brief}
     return data
 

@@ -2,7 +2,7 @@
   {
     "round": 1,
     "query": "Sydney Harbour Bridge eastern elevation 北岸",
-    "goal": "先立远岸、桥面和拱形钢结构",
+    "goal": "用远岸和桥面定位中景歌剧院壳顶，校准白帆轮廓与桥拱的重叠高度。",
     "images": [
       "I10",
       "I22",
@@ -17,7 +17,7 @@
   {
     "round": 2,
     "query": "Opera House podium Bennelong Point",
-    "goal": "把基座、岸墙和整组壳顶放到桥前",
+    "goal": "从整组壳顶向下核对基座与岸墙的转折，检查后方桁架在壳缘处的遮挡。",
     "images": [
       "I11",
       "I29",
@@ -32,7 +32,7 @@
   {
     "round": 3,
     "query": "Farm Cove morning ripples 岸线倒影",
-    "goal": "加近湾水面，分开桥与屋顶的反光",
+    "goal": "沿岸脚校对近湾波纹疏密，区分白色屋顶和深色桥身在水中的碎反光。",
     "images": [
       "I18",
       "I25",
@@ -47,7 +47,7 @@
   {
     "round": 4,
     "query": "Sydney Harbour motor launch wake",
-    "goal": "叠加右行小艇，尾波覆盖部分反光",
+    "goal": "从岸线回到近处艇身，校正右行船艏贴水点和向左下切过反光的尾迹。",
     "images": [
       "I26",
       "I24",

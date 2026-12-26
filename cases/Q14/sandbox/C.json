@@ -2,7 +2,7 @@
   {
     "round": 1,
     "query": "Institut du Radium pavillon Curie 1921",
-    "goal": "布置实验室后墙、架子和窗侧光",
+    "goal": "以居里的视线和手中器皿定位主体，借窗侧光与墙架确定侧脸朝向和背景距离。",
     "images": [
       "I18",
       "I17",
@@ -17,7 +17,7 @@
   {
     "round": 2,
     "query": "Paris laboratoire paillasse historique",
-    "goal": "加长台与远端少量旧式器具",
+    "goal": "由抬起的手臂向下核对实验台高度，沿斜向台沿校正远处器具的透视尺度。",
     "images": [
       "I12",
       "I04",
@@ -32,7 +32,7 @@
   {
     "round": 3,
     "query": "Marie Curie 1921 portrait verrerie",
-    "goal": "把人物、抬起的手和小器皿放在同一清晰层",
+    "goal": "把侧脸、指腹和玻璃口放在相近焦深内，校对窗光在鼻侧和瓶沿的亮边。",
     "images": [
       "I07",
       "I14",
@@ -47,7 +47,7 @@
   {
     "round": 4,
     "query": "flacons laboratoire premier plan flou",
-    "goal": "在镜头前分置两瓶，给眼与器皿留缝",
+    "goal": "沿人物视线回查前排两瓶的虚化边缘，校正左高右低的瓶肩与眼部之间的空隙。",
     "images": [
       "I30",
       "I21",

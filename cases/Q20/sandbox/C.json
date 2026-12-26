@@ -2,7 +2,7 @@
   {
     "round": 1,
     "query": "museum object grey sweep wooden base",
-    "goal": "铺灰色无缝背景和矩形木底架",
+    "goal": "以重锤和木桩的共同竖轴定构图，借木底架落影校准侧拍方向和模型高度。",
     "images": [
       "I13",
       "I10",
@@ -17,7 +17,7 @@
   {
     "round": 2,
     "query": "IGB-40 telaio saette palo anello",
-    "goal": "立木框、斜撑和套环内的木桩",
+    "goal": "沿锤轴向两侧校正立柱与斜撑落位，核对套环前缘遮住木桩的位置。",
     "images": [
       "I01",
       "I19",
@@ -32,7 +32,7 @@
   {
     "round": 3,
     "query": "Leonardo battipalo argano puleggia",
-    "goal": "加侧下卷扬轮、曲柄和顶端转向轮",
+    "goal": "由锤夹向顶轮和侧下卷扬轮追踪绳路，检查绳槽出口与曲柄的前后遮挡。",
     "images": [
       "I04",
       "I63",
@@ -47,7 +47,7 @@
   {
     "round": 4,
     "query": "maglio cilindrico pinza fune tesa",
-    "goal": "吊入重锤，连绳、夹具与卷筒，投下软影",
+    "goal": "核对张紧绳索与夹臂枢钉的连接，检查高位重锤、下方木桩和底架落影的对齐。",
     "images": [
       "I02",
       "I03",
