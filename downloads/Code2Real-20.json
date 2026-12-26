@@ -1,0 +1,3853 @@
+{
+  "edition": "public",
+  "protocol": "1.1",
+  "editor_only": true,
+  "usage": "供编者查阅。C 从主体向周围逐步纠偏，首轮可出现所有对象。正式运行只发放 trial.py 返回的当前角色目录。",
+  "items": [
+    {
+      "id": "Q01",
+      "category": "中国古建筑",
+      "title": "应县木塔，数檐不数层",
+      "location": "山西 · 应县",
+      "rounds": 4,
+      "prompt": {
+        "zh": "在山西应县佛宫寺南院，拍一张秋天下午的木塔竖照。站在中轴线稍偏西的位置，退到石台和塔刹都能入画。让两名穿浅色外套的游客从塔前擦肩而过，斜阳照亮塔身的一面，背光那面仍能看见木构。我要一眼能分清底层回廊和上面几层的出檐。",
+        "en": "Take a vertical photograph of the Wooden Pagoda of Yingxian on an autumn afternoon. Stand just west of the axis in the south courtyard of Fogong Temple, far enough back to include the stone base and finial. Two visitors in light jackets pass one another. Let the sun catch one face, retaining timber detail in the shade. Keep the lower gallery distinct from the eaves above it."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "应县木塔 南院斜视 人塔合影",
+            "goal": "定塔刹、塔基、两人及八角转折的轮廓",
+            "images": [
+              "I15",
+              "I01",
+              "I06"
+            ],
+            "texts": [
+              "T01",
+              "T03",
+              "T18"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "释迦塔 南立面 五层六檐 副阶",
+            "goal": "拆分底层双檐，检查上层收分",
+            "images": [
+              "I11",
+              "I07",
+              "I03"
+            ],
+            "texts": [
+              "T08",
+              "T07",
+              "T09"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "木塔 转角铺作 平座 栏杆侧影",
+            "goal": "沿可见转角对齐柱列与挑出的檐口",
+            "images": [
+              "I14",
+              "I13",
+              "I62"
+            ],
+            "texts": [
+              "T23",
+              "T12",
+              "T13"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "应县木塔 翼角 瓦垄 瓦当 椽头 斗拱 斜光 · 柱头铺作栱臂小斗 / 灰瓦圆端瓦口 / 平座转角栏柱 / 方飞椽圆檐椽",
+            "goal": "检查瓦缝走向、翼角收头、椽端与铺作的不同节距",
+            "images": [
+              "I12",
+              "I25",
+              "I21"
+            ],
+            "texts": [
+              "T22",
+              "T21",
+              "T16"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "佛宫寺南院 院墙 秋日地坪",
+            "goal": "用南院地坪和墙高定位整座木塔，校准略偏西视点下塔刹与塔基的竖向关系。",
+            "images": [
+              "I02",
+              "I24",
+              "I09"
+            ],
+            "texts": [
+              "T01",
+              "T04",
+              "T05"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "释迦塔 石台 阶道 南门廊",
+            "goal": "从塔身向下核对门廊柱脚与石台边缘，顺阶道检查入口如何接到院地。",
+            "images": [
+              "I11",
+              "I23",
+              "I18"
+            ],
+            "texts": [
+              "T22",
+              "T11",
+              "T06"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "木塔 上层楼阁 瓦面 翼角 塔刹",
+            "goal": "沿底层回廊向上校正各面翼角的收分，检查瓦垄转向和塔刹两侧的天空余量。",
+            "images": [
+              "I04",
+              "I05",
+              "I21"
+            ],
+            "texts": [
+              "T21",
+              "T23",
+              "T15"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "游客步幅 交错侧影 石台投影",
+            "goal": "以台阶尺度校准两位游客的身高和错身步幅，检查脚底与院地投影能否接上。",
+            "images": [
+              "I26",
+              "I01",
+              "I16"
+            ],
+            "texts": [
+              "T18",
+              "T19",
+              "T17"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "释迦塔 底层副阶 重檐 转角铺作 瓦当",
+            "goal": "从近层檐角的瓦端、椽头与转角斗拱开始",
+            "images": [
+              "I12",
+              "I11",
+              "I62"
+            ],
+            "texts": [
+              "T22",
+              "T16",
+              "T07"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "木塔 八角柱网 二层平座",
+            "goal": "由转角接出邻面并确定上一层支点",
+            "images": [
+              "I14",
+              "I08",
+              "I13"
+            ],
+            "texts": [
+              "T23",
+              "T10",
+              "T12"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "应县木塔 楼层收分 刹顶比例",
+            "goal": "向上接至塔刹，向下补全石台",
+            "images": [
+              "I20",
+              "I03",
+              "I05"
+            ],
+            "texts": [
+              "T21",
+              "T14",
+              "T15"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "佛宫寺 庭院人像 塔前尺度",
+            "goal": "用行人和庭院把近景尺度接回全塔",
+            "images": [
+              "I15",
+              "I16",
+              "I26"
+            ],
+            "texts": [
+              "T01",
+              "T04",
+              "T18"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q02",
+      "category": "中国古建筑",
+      "title": "赵州桥，水面上的四个小拱",
+      "location": "河北 · 赵县",
+      "rounds": 3,
+      "prompt": {
+        "zh": "从洨河岸边拍一张雨后初晴的赵州桥横照。沿河退远一点，略微偏离桥的正侧面，让人看得见拱洞的厚度，也能辨清两端桥肩的开孔。一位游客提着收好的雨伞，正走向桥顶。水面有细波，桥下的倒影断断续续。",
+        "en": "Photograph Zhaozhou Bridge across the Xiao River just after rain, in landscape format. Step back along the bank, slightly off broadside, so the openings at both shoulders are legible and their inner surfaces have depth. A visitor carrying a closed umbrella walks towards the crest. Small ripples break the reflection beneath the arch."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "赵县安济桥 洨河 斜侧全景 游人",
+            "goal": "定两岸、低矢主拱、肩孔、行人和倒影范围",
+            "images": [
+              "I13",
+              "I03",
+              "I12"
+            ],
+            "texts": [
+              "T01",
+              "T08",
+              "T14"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "赵州桥 敞肩拱 立面 净跨 · 主拱券腹纵缝 / 石栏望柱栏板接合",
+            "goal": "分清大拱上方两对孔的大小和高低",
+            "images": [
+              "I01",
+              "I61",
+              "I07"
+            ],
+            "texts": [
+              "T06",
+              "T20",
+              "T02"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "安济桥 小拱券石 侧壁 栏板接缝 · 赵州桥腰铁",
+            "goal": "细化近端拱腹厚度、石缝和栏板遮挡",
+            "images": [
+              "I02",
+              "I05",
+              "I08"
+            ],
+            "texts": [
+              "T21",
+              "T22",
+              "T09"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "洨河 水位 雨后河岸 对岸树列",
+            "goal": "以两岸水线定位桥拱跨度和离水高度，沿对岸树列校准略偏侧的视角。",
+            "images": [
+              "I10",
+              "I17",
+              "I19"
+            ],
+            "texts": [
+              "T14",
+              "T15",
+              "T01"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "安济桥 主券 敞肩桥体 水中倒影",
+            "goal": "从主拱追到两侧桥肩，校正孔内拱腹与对岸的遮挡，核对桥脚和倒影的衔接。",
+            "images": [
+              "I13",
+              "I04",
+              "I05"
+            ],
+            "texts": [
+              "T21",
+              "T02",
+              "T04"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "赵州桥 望柱 石栏 游人收伞",
+            "goal": "沿桥面坡度校正石栏与提伞游客的高低，检查水波如何切断栏杆的倒影。",
+            "images": [
+              "I06",
+              "I09",
+              "I18"
+            ],
+            "texts": [
+              "T22",
+              "T11",
+              "T18"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "赵州桥 近岸双小拱 外大内小",
+            "goal": "从一对不等大的孔及共用石腹起笔",
+            "images": [
+              "I04",
+              "I01",
+              "I02"
+            ],
+            "texts": [
+              "T21",
+              "T05",
+              "T06"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "安济桥 主拱 弧线 两肩关系",
+            "goal": "沿主券跨向对岸，补另一对孔和桥面",
+            "images": [
+              "I13",
+              "I07",
+              "I61"
+            ],
+            "texts": [
+              "T04",
+              "T08",
+              "T11"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "赵州桥 河岸 石栏 游人 水纹",
+            "goal": "接上两岸和石栏，用行人定尺度、用水面定倒影",
+            "images": [
+              "I06",
+              "I22",
+              "I03"
+            ],
+            "texts": [
+              "T22",
+              "T18",
+              "T16"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q03",
+      "category": "中国古建筑",
+      "title": "祈年殿，1911 年前后的冬晨",
+      "location": "北京 · 天坛",
+      "rounds": 4,
+      "prompt": {
+        "zh": "想看一张约 1911 年北京天坛祈年殿的彩色摄影复原。站在祈年门以内，沿正中的石阶向北望，保留宝顶上方一小片天空。冬日清晨，光从画面右侧擦过石栏，殿前空无一人。请让人从台面铺装和院落陈设上，看出这里还没有变成今天的游览区。",
+        "en": "Reconstruct the Hall of Prayer for Good Harvests in Beijing around 1911 as a colour photograph. Look north from inside Qinian Gate along the central stairs. Leave a sliver of sky above the finial. Low winter morning light grazes the balustrades from the right. Keep the forecourt empty, with paving and furnishings appropriate to the period before modern tourism."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "天坛 祈年殿 旧影 Swire 南立面",
+            "goal": "定空院、天际、石坛、殿身和阴影的大关系",
+            "images": [
+              "I08",
+              "I02",
+              "I07"
+            ],
+            "texts": [
+              "T01",
+              "T02",
+              "T03"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "祈谷坛 三层圆台 祈年殿 重檐",
+            "goal": "逐层核对檐口收分、台缘和正中阶道",
+            "images": [
+              "I12",
+              "I06",
+              "I62"
+            ],
+            "texts": [
+              "T06",
+              "T12",
+              "T05"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "清末祈年殿 旧照 栏板 铺地 · 祈年殿栏板扶手下束腰净瓶 / 祈谷坛台缘石挑头接缝",
+            "goal": "用旧照约束阶边和地面，排除现代围挡",
+            "images": [
+              "I09",
+              "I19",
+              "I25"
+            ],
+            "texts": [
+              "T09",
+              "T18",
+              "T08"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "祈年殿 蓝琉璃瓦 瓦当 滴水 椽头 宝顶 石栏冬光 · 天坛琉璃滴水尖 / 板瓦搭接筒瓦垄 / 祈年殿飞椽方头檐椽圆头 / 天坛蓝瓦瓦垄黄亮小突点",
+            "goal": "校对瓦端、圆檐断面与檐下彩画，保留冬日斜光",
+            "images": [
+              "I05",
+              "I29",
+              "I28"
+            ],
+            "texts": [
+              "T22",
+              "T21",
+              "T23"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "清末 天坛 祈谷坛 院墙 冬季树影",
+            "goal": "以祈年殿宝顶和南阶定取景中轴，借院墙与树影校正远界高度及天际留白。",
+            "images": [
+              "I03",
+              "I61",
+              "I22"
+            ],
+            "texts": [
+              "T03",
+              "T01",
+              "T02"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "祈谷坛 旧影 砖面 台阶 三层基座",
+            "goal": "沿殿心向前核对各层石台的退距，检查正中阶道下端与院砖的衔接。",
+            "images": [
+              "I02",
+              "I08",
+              "I14"
+            ],
+            "texts": [
+              "T08",
+              "T09",
+              "T06"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "祈年殿 红柱 三重圆檐 蓝瓦 瓦垄 宝顶",
+            "goal": "用台缘弧度校正柱列与圆檐的相对位置，沿瓦垄检查宝顶与远处天际的间距。",
+            "images": [
+              "I17",
+              "I62",
+              "I05"
+            ],
+            "texts": [
+              "T22",
+              "T21",
+              "T23"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "祈年殿 南阶 望柱 石栏 斜长影",
+            "goal": "顺南阶追踪石栏转折，校正近远望柱的间距和冬晨长影在砖面上的落点。",
+            "images": [
+              "I24",
+              "I13",
+              "I19"
+            ],
+            "texts": [
+              "T10",
+              "T11",
+              "T18"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "祈年殿 南匾 上檐 宝顶 对位",
+            "goal": "先建立殿额、上檐与金顶的中心关系",
+            "images": [
+              "I20",
+              "I15",
+              "I21"
+            ],
+            "texts": [
+              "T22",
+              "T13",
+              "T14"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "祈年殿 下两檐 瓦口 檐椽 彩画 门扇",
+            "goal": "由顶檐向下追踪瓦口、檐下木构和柱间门扇",
+            "images": [
+              "I05",
+              "I28",
+              "I17"
+            ],
+            "texts": [
+              "T23",
+              "T21",
+              "T16"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "祈谷坛 白石台基 三层丹陛",
+            "goal": "由柱脚向外推出圆台与石阶",
+            "images": [
+              "I12",
+              "I06",
+              "I18"
+            ],
+            "texts": [
+              "T05",
+              "T06",
+              "T11"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "北京天坛 1911 前后 院景 祈年门内",
+            "goal": "用旧院界和铺地收住前景，移除现代设施",
+            "images": [
+              "I08",
+              "I01",
+              "I61"
+            ],
+            "texts": [
+              "T02",
+              "T04",
+              "T08"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q04",
+      "category": "中国古建筑",
+      "title": "承启楼，从四楼廊柱之间往下看",
+      "location": "福建 · 永定",
+      "rounds": 3,
+      "prompt": {
+        "zh": "从永定承启楼西北侧四楼的内廊往院心看，拍一张略微俯视的横幅照片。画面一侧留一根近处的木柱，下沿露一点栏杆。透过这道框景，能看到向中心逐渐降低的灰瓦屋面、祖堂屋顶和对面的弧形木廊。对面有一位居民倚栏晾毛巾。",
+        "en": "Take a slightly downward landscape photograph from the fourth-floor gallery on the northwest side of Chengqi Lou in Yongding. Keep a wooden post at one edge and a sliver of railing below. Frame the descending rings of grey roofs, the ancestral hall roof and the curved galleries opposite. On the far gallery, a resident leans over the railing to hang a towel."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "承启楼 西北侧四楼 内廊俯视 住户",
+            "goal": "排出框景、内院各弧段、对面人物位置",
+            "images": [
+              "I02",
+              "I09",
+              "I04"
+            ],
+            "texts": [
+              "T01",
+              "T02",
+              "T03"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "承启楼 四环 平面 祖堂 剖面高差 · 承启楼祖堂脊端 / 环屋瓦坡交口灰边",
+            "goal": "校准同心屋脊被前层遮住的区段",
+            "images": [
+              "I11",
+              "I62",
+              "I61"
+            ],
+            "texts": [
+              "T04",
+              "T06",
+              "T05"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "承启楼 弧形灰瓦 瓦垄 叠缝 檐口 廊柱 木栏晾晒 · 瓦面横压石块 / 灰瓦檐端封头 / 木廊扶手栏条接柱",
+            "goal": "近瓦分出叠缝与排水方向，远檐化成细线，补上栏边织物",
+            "images": [
+              "I21",
+              "I23",
+              "I20"
+            ],
+            "texts": [
+              "T21",
+              "T23",
+              "T22"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "承启楼 外环内立面 四层木廊",
+            "goal": "从祖堂屋顶向对廊看，用外环檐口大弧校准院心位置及四楼的俯角。",
+            "images": [
+              "I07",
+              "I13",
+              "I62"
+            ],
+            "texts": [
+              "T01",
+              "T03",
+              "T02"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "承启楼 内环檐口 扇形瓦沟 祖堂 对廊晾晒",
+            "goal": "沿内环瓦沟向外追踪屋面高差，检查院缝透空和对廊居民手中毛巾的下垂位置。",
+            "images": [
+              "I11",
+              "I23",
+              "I61"
+            ],
+            "texts": [
+              "T21",
+              "T22",
+              "T05"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "土楼 四楼近景 立柱 扶手",
+            "goal": "从院心回看近侧柱边与扶手接点，校正它们对内圈屋面和画幅下沿的遮挡。",
+            "images": [
+              "I20",
+              "I09",
+              "I63"
+            ],
+            "texts": [
+              "T23",
+              "T16",
+              "T14"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "承启楼 祖堂 屋顶 邻接小天井",
+            "goal": "从中心屋顶与天井的交界建立比例",
+            "images": [
+              "I11",
+              "I18",
+              "I61"
+            ],
+            "texts": [
+              "T21",
+              "T05",
+              "T06"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "承启楼 内圈 二层环屋 外圈高廊",
+            "goal": "依次向外扩展瓦面和外环房间",
+            "images": [
+              "I02",
+              "I07",
+              "I62"
+            ],
+            "texts": [
+              "T22",
+              "T01",
+              "T04"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "承启楼 西北廊柱 对面住户 晾晒",
+            "goal": "从两侧廊道建立视线，安放人物及近柱",
+            "images": [
+              "I23",
+              "I09",
+              "I63"
+            ],
+            "texts": [
+              "T23",
+              "T02",
+              "T14"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q05",
+      "category": "海外古建筑",
+      "title": "阿布辛拜勒，门旁坍落的巨像",
+      "location": "埃及 · 努比亚",
+      "rounds": 4,
+      "prompt": {
+        "zh": "请从入口正前方略偏右拍摄今天的阿布辛拜勒大神庙。清晨光线照到砂岩立面，一位戴浅色帽子的游客刚走到入口阴影边，抬头看向门旁。把门两侧整组巨像和地面上的断块都拍进去，连同岩体顶部一起保留。希望照片能让人感受到真人站在巨像脚边的尺度。",
+        "en": "Photograph the Great Temple of Abu Simbel as it stands today, from slightly right of centre. Morning light strikes the sandstone. A visitor in a pale hat has reached the edge of the entrance shadow and looks up. Include the entire group of colossi, the fallen fragments and the top of the rock face. Convey the scale of a person standing at their feet."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "Abu Simbel Great Temple 现状 人像全景",
+            "goal": "定岩壁、入口、巨像席位、断块和人高",
+            "images": [
+              "I03",
+              "I01",
+              "I24"
+            ],
+            "texts": [
+              "T03",
+              "T01",
+              "T02"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Ramesses II 门左坐像 坍塌范围 · 拉美西斯坐像足趾基座 / 巨像腿侧附属立像",
+            "goal": "分清留在原位的下身与前方落石",
+            "images": [
+              "I04",
+              "I18",
+              "I62"
+            ],
+            "texts": [
+              "T06",
+              "T08",
+              "T05"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Abu Simbel 王族小像 腿侧 门上壁龛",
+            "goal": "对齐附属雕刻，区分石雕和活人",
+            "images": [
+              "I15",
+              "I27",
+              "I61"
+            ],
+            "texts": [
+              "T21",
+              "T10",
+              "T12"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "大神庙 砂岩断面 早晨门洞阴影 · 阿布辛拜勒倒块底部接触缝 / 阿布辛拜勒门框阴刻剥蚀",
+            "goal": "分辨断口、古老刻痕和游客投影",
+            "images": [
+              "I14",
+              "I22",
+              "I26"
+            ],
+            "texts": [
+              "T22",
+              "T14",
+              "T15"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "阿布辛拜勒 大神庙 人工岩丘 前庭",
+            "goal": "用神庙入口与巨像群定位画面中心，借岩丘顶线和前庭校准上下取景余量。",
+            "images": [
+              "I23",
+              "I11",
+              "I02"
+            ],
+            "texts": [
+              "T01",
+              "T14",
+              "T02"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "大神庙 门龛 门楣 顶部饰带",
+            "goal": "从入口阴角追到门楣和上方饰带，校正凹入岩面的深度与偏右视角。",
+            "images": [
+              "I15",
+              "I10",
+              "I62"
+            ],
+            "texts": [
+              "T21",
+              "T11",
+              "T10"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "大神庙 四坐像 现存残体 脚侧小像",
+            "goal": "沿门侧校准巨像、残座与脚侧小像的比例，检查它们和后方岩壁的前后关系。",
+            "images": [
+              "I05",
+              "I12",
+              "I61"
+            ],
+            "texts": [
+              "T04",
+              "T03",
+              "T13"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "大神庙 落地头像 游客 门前比例",
+            "goal": "以巨像足部定真人尺度，核对断块接地、游客脚下阴影与抬头视线的方向。",
+            "images": [
+              "I04",
+              "I18",
+              "I22"
+            ],
+            "texts": [
+              "T22",
+              "T07",
+              "T17"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "大神庙 入口左侧 残像 断首照片",
+            "goal": "先重建残座、断块与地面的接触",
+            "images": [
+              "I04",
+              "I18",
+              "I25"
+            ],
+            "texts": [
+              "T22",
+              "T05",
+              "T06"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "阿布辛拜勒 门洞 左邻巨像 站人",
+            "goal": "接入入口和一位游客，确定绝对尺度",
+            "images": [
+              "I22",
+              "I15",
+              "I14"
+            ],
+            "texts": [
+              "T21",
+              "T15",
+              "T17"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "大神庙 立面左右两组坐像",
+            "goal": "由门侧残像向两边补齐其他席位",
+            "images": [
+              "I03",
+              "I12",
+              "I62"
+            ],
+            "texts": [
+              "T04",
+              "T03",
+              "T13"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "大神庙 山体 顶部狒狒饰带 前庭晨光",
+            "goal": "扩到崖顶和地平面，统一落影",
+            "images": [
+              "I10",
+              "I24",
+              "I01"
+            ],
+            "texts": [
+              "T01",
+              "T11",
+              "T14"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q06",
+      "category": "海外古建筑",
+      "title": "罗马万神殿，一束冬日天光",
+      "location": "意大利 · 罗马",
+      "rounds": 3,
+      "prompt": {
+        "zh": "冬至前后一个晴朗的正午，站在罗马万神殿圆厅中心稍偏南的位置，朝入口方向仰拍。让天窗和阳光投在穹顶内壁上的亮斑同时入镜。画面下沿只需带到一段环形檐口。希望能从明暗变化中看出方形凹格向顶部收小的深度，保留真实的高光和暗部。",
+        "en": "On a clear day near the winter solstice at solar noon, stand just south of the centre of Rome’s Pantheon and look up towards the entrance. Include both the oculus and the patch of sunlight on the inner dome. Allow a short arc of cornice at the bottom. Use natural highlights and shadows to reveal the depth of the coffers as they diminish towards the top."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "Pantheon Rome 冬至正午 穹顶内景",
+            "goal": "定天窗、下沿、格带和北侧亮斑的位置",
+            "images": [
+              "I07",
+              "I14",
+              "I25"
+            ],
+            "texts": [
+              "T04",
+              "T03",
+              "T05"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Pantheon cupola 五环凹格 仰视透视 · 万神殿穹脚檐口线脚",
+            "goal": "沿穹面递减格宽，校正偏轴天窗口形",
+            "images": [
+              "I02",
+              "I09",
+              "I61"
+            ],
+            "texts": [
+              "T22",
+              "T06",
+              "T08"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Pantheon oculus winter light 格内阴影 · 穹顶凹格退台受光",
+            "goal": "让同一束光跨过凹格深浅面，保留暗边",
+            "images": [
+              "I08",
+              "I10",
+              "I23"
+            ],
+            "texts": [
+              "T21",
+              "T15",
+              "T16"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "Pantheon oculus sky 厚边仰视",
+            "goal": "以天窗和壁上亮斑的相对位置定仰拍方向，借孔内蓝天校正近远孔壁厚度。",
+            "images": [
+              "I02",
+              "I03",
+              "I22"
+            ],
+            "texts": [
+              "T22",
+              "T12",
+              "T13"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Pantheon winter sun 受光格带",
+            "goal": "沿天窗外圈追踪凹格向外扩大的节奏，校正亮斑跨过格沿时的明暗折转。",
+            "images": [
+              "I14",
+              "I08",
+              "I07"
+            ],
+            "texts": [
+              "T21",
+              "T03",
+              "T04"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "万神殿 北侧穹脚 环形石檐",
+            "goal": "从最外圈凹格向下接到环檐，检查檐口弧度、投影与穹脚被遮住的范围。",
+            "images": [
+              "I25",
+              "I13",
+              "I62"
+            ],
+            "texts": [
+              "T01",
+              "T10",
+              "T19"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "Pantheon 阳光与凹格交界 局部",
+            "goal": "先画跨过亮斑边界的一小组实凹格",
+            "images": [
+              "I08",
+              "I14",
+              "I61"
+            ],
+            "texts": [
+              "T21",
+              "T15",
+              "T16"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "万神殿 格带放射线 天窗厚度",
+            "goal": "顺格线向上找到天窗与受光方向",
+            "images": [
+              "I02",
+              "I05",
+              "I22"
+            ],
+            "texts": [
+              "T22",
+              "T06",
+              "T07"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Pantheon 北侧穹顶 五环 下檐",
+            "goal": "向外补齐视野内各环和底部檐线",
+            "images": [
+              "I25",
+              "I06",
+              "I62"
+            ],
+            "texts": [
+              "T03",
+              "T01",
+              "T05"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q07",
+      "category": "海外古建筑",
+      "title": "宫岛，木舟穿过海上大鸟居",
+      "location": "日本 · 广岛",
+      "rounds": 4,
+      "prompt": {
+        "zh": "涨到满潮的晴朗午后，从宫岛岸边斜望严岛神社的大鸟居。抓住一艘传统小木舟刚从两根主柱间向外海穿出的时刻，船尾还在门下，能看见船夫操橹。横幅里保留整座鸟居和远岸，船尾带起的细浪刚好打断朱红色的倒影。",
+        "en": "On a clear afternoon near high tide, photograph the Great Torii of Itsukushima Shrine obliquely from Miyajima’s shore. Catch a traditional wooden boat heading out to sea between the two main posts, its stern still under the gate and the boatman working a sculling oar. Keep the full gate and far shore in frame. Let the wake break the vermilion reflection."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "宮島 大鳥居 満潮 ろかい舟 斜景",
+            "goal": "定远岸、水线、柱群、船与影子边界",
+            "images": [
+              "I01",
+              "I04",
+              "I24"
+            ],
+            "texts": [
+              "T11",
+              "T05",
+              "T12"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "厳島神社 両部鳥居 主柱 袖柱 配置",
+            "goal": "区分两根主柱和前后支柱，算出可通行空隙",
+            "images": [
+              "I15",
+              "I02",
+              "I61"
+            ],
+            "texts": [
+              "T23",
+              "T10",
+              "T20"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "宮島 ろかい舟 艪 船尾 乘客 · 宮島 ろかい舟 艪 船尾",
+            "goal": "细化船夫、橹端入水和船尾遮挡",
+            "images": [
+              "I26",
+              "I24",
+              "I64"
+            ],
+            "texts": [
+              "T24",
+              "T17",
+              "T18"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "宮島 朱塗り 柱脚 反射 航跡",
+            "goal": "按波纹切开柱影，统一各柱入水高度",
+            "images": [
+              "I14",
+              "I23",
+              "I21"
+            ],
+            "texts": [
+              "T21",
+              "T15",
+              "T22"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "宮島 对岸山脊 瀬戸内海 満潮",
+            "goal": "以木舟穿过鸟居的方向定主柱开间，借满潮水线和远岸山脊校准视平线。",
+            "images": [
+              "I07",
+              "I10",
+              "I19"
+            ],
+            "texts": [
+              "T11",
+              "T12",
+              "T06"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "大鳥居 海側 支柱 笠木",
+            "goal": "从门洞向两侧校正主柱与远侧支柱的错位，核对横梁斜向及柱脚入水点。",
+            "images": [
+              "I01",
+              "I17",
+              "I61"
+            ],
+            "texts": [
+              "T23",
+              "T10",
+              "T02"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "宮島 手漕ぎ ろかい舟 通過",
+            "goal": "沿舟身检查船尾相对门洞的进度，校正船夫握橹位置与橹端入水方向。",
+            "images": [
+              "I26",
+              "I24",
+              "I63"
+            ],
+            "texts": [
+              "T24",
+              "T17",
+              "T18"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "大鳥居 岸側 控柱 舟波",
+            "goal": "核对近侧支柱与舟身的遮挡，顺船尾波纹检查朱红柱影被切开的方向。",
+            "images": [
+              "I14",
+              "I15",
+              "I62"
+            ],
+            "texts": [
+              "T15",
+              "T20",
+              "T21"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "宮島 ろかい舟 船尾 艪 入水",
+            "goal": "首先定船尾、船夫重心与橹的支点",
+            "images": [
+              "I26",
+              "I24",
+              "I64"
+            ],
+            "texts": [
+              "T24",
+              "T17",
+              "T18"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "大鳥居 舟 主柱間 通過 尺度",
+            "goal": "由船宽反推门洞，让船尾处在两主柱间",
+            "images": [
+              "I01",
+              "I20",
+              "I14"
+            ],
+            "texts": [
+              "T19",
+              "T03",
+              "T20"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "厳島 大鳥居 袖柱 屋根 扁額",
+            "goal": "向上补门顶，向前后展开支柱",
+            "images": [
+              "I08",
+              "I11",
+              "I61"
+            ],
+            "texts": [
+              "T23",
+              "T02",
+              "T09"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "宮島 岸から 対岸 山 海面反射",
+            "goal": "向远岸展开海面，把舟波接到柱影上",
+            "images": [
+              "I04",
+              "I07",
+              "I19"
+            ],
+            "texts": [
+              "T11",
+              "T21",
+              "T22"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q08",
+      "category": "海外古建筑",
+      "title": "埃皮达鲁斯，从横向过道望向圆场",
+      "location": "希腊 · 阿尔戈利斯",
+      "rounds": 3,
+      "prompt": {
+        "zh": "在埃皮达鲁斯古剧场分隔上下看台的横向过道上，偏离中轴几个座位区，向下拍一张横幅旅行照片。近处有人沿窄石阶往下走，另一人在圆形表演场的边缘停下。让两人的大小差异带出坡度，也让观众席弯向圆场的走势清楚可见。远处是山林，场内没有演出布景。",
+        "en": "From the cross-aisle between the two seating tiers of the Ancient Theatre of Epidaurus, several sections off centre, take a horizontal photograph looking down. One visitor descends the narrow steps nearby. Another pauses at the edge of the circular orchestra. Use their apparent sizes to convey the slope and show the sweep of the seats around the circle. Keep the wooded hills visible and the stage free of scenery."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "Epidaurus diazoma 侧向俯拍 游客",
+            "goal": "排出坡面、圆场、两人和远山层次",
+            "images": [
+              "I14",
+              "I16",
+              "I08"
+            ],
+            "texts": [
+              "T17",
+              "T22",
+              "T21"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "埃皮达鲁斯 下层座席 分区 径向阶道",
+            "goal": "弯曲座排在窄阶处断开，校正圆场透视",
+            "images": [
+              "I20",
+              "I01",
+              "I61"
+            ],
+            "texts": [
+              "T07",
+              "T08",
+              "T04"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Epidaurus limestone benches stair tread · Epidaurus bench block joints / Epidaurus radial stair seat ends / Epidaurus diazoma retaining face",
+            "goal": "对齐近人鞋底与踏面，细化磨蚀石边",
+            "images": [
+              "I05",
+              "I09",
+              "I06"
+            ],
+            "texts": [
+              "T23",
+              "T24",
+              "T19"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "Epidaurus 山林 舞台遗址 orchestra",
+            "goal": "以圆场和弯曲席列定偏轴俯视构图，借远端遗址与林线校准场地纵深。",
+            "images": [
+              "I15",
+              "I18",
+              "I62"
+            ],
+            "texts": [
+              "T02",
+              "T10",
+              "T21"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "古剧场 下看台 扇区 楔形石阶",
+            "goal": "从圆场边缘向近处核对席列弧度，检查扇区石阶的走向和踏面高差。",
+            "images": [
+              "I20",
+              "I01",
+              "I61"
+            ],
+            "texts": [
+              "T23",
+              "T07",
+              "T04"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Epidaurus theatre 参观者 行走尺度",
+            "goal": "以石阶和圆场边线定位两人的脚底，校正近处下阶者与远处站立者的身高投影。",
+            "images": [
+              "I09",
+              "I16",
+              "I22"
+            ],
+            "texts": [
+              "T24",
+              "T22",
+              "T17"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "Epidaurus orchestra 圆边 前排石座",
+            "goal": "由圆场外弧和最前排的间隔开始",
+            "images": [
+              "I10",
+              "I21",
+              "I22"
+            ],
+            "texts": [
+              "T11",
+              "T04",
+              "T03"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "古剧场 放射通道 下层座席坡度",
+            "goal": "从圆心放出阶道与席列，扩至中间过道",
+            "images": [
+              "I01",
+              "I05",
+              "I61"
+            ],
+            "texts": [
+              "T23",
+              "T07",
+              "T05"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Epidaurus 横向通道 游人 剧场外景",
+            "goal": "补近远人物及舞台遗迹后的林线",
+            "images": [
+              "I15",
+              "I18",
+              "I16"
+            ],
+            "texts": [
+              "T24",
+              "T10",
+              "T01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q09",
+      "category": "城市与自然景点",
+      "title": "李子坝，车头刚驶出楼体",
+      "location": "重庆 · 渝中",
+      "rounds": 4,
+      "prompt": {
+        "zh": "请拍一张 2024 年夏天重庆李子坝站的街头照片。从江边观景平台抬头看，2 号线列车的第一节车厢刚完全驶出楼体，第二节还露着一小段。画面里要能看清车头下方的轨道怎样弯向街道上空。下沿留一位游客举起手机的手，别挡住列车与站口交接的位置。",
+        "en": "Take a street photograph at Liziba Station in Chongqing in summer 2024. Look up from the riverside viewing platform as the first car of a Line 2 train has just cleared the building, with only a small part of the second car visible. Show how the guideway curves over the street beneath the cab. Include a visitor’s hand holding up a phone at the lower edge, clear of the station opening."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "李子坝站 2024 江边仰拍 出站 街景",
+            "goal": "定位楼、站口、梁线、车厢和举起的手",
+            "images": [
+              "I13",
+              "I09",
+              "I03"
+            ],
+            "texts": [
+              "T01",
+              "T02",
+              "T04"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "李子坝 2号线 出站 弧形轨道 连拍 · 车窗反光色带折棚断口",
+            "goal": "沿梁线分出第一节与第二节的显露长度",
+            "images": [
+              "I17",
+              "I16",
+              "I01"
+            ],
+            "texts": [
+              "T11",
+              "T12",
+              "T15"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "重庆跨座单轨 车底裙板 梁头 站口 · 跨座式单轨裙板抱梁 / 李子坝轨道梁盖梁支承缝 / 单轨前窗雨刷臂刮片",
+            "goal": "对准车底包住轨道梁的位置和楼洞遮挡",
+            "images": [
+              "I06",
+              "I19",
+              "I61"
+            ],
+            "texts": [
+              "T23",
+              "T09",
+              "T10"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "2024 李子坝 车窗倒景 楼体窗格 · 车窗反光色带折棚断口 / 李子坝住宅空调外机托沿风扇",
+            "goal": "细化两种窗格的尺度、反射和站内暗部",
+            "images": [
+              "I05",
+              "I15",
+              "I16"
+            ],
+            "texts": [
+              "T24",
+              "T03",
+              "T17"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "李子坝 嘉陵江一侧 山城楼群 夏季",
+            "goal": "以列车驶出站口的交界为中心，借坡地楼群的竖线校正平台仰视角度。",
+            "images": [
+              "I10",
+              "I13",
+              "I07"
+            ],
+            "texts": [
+              "T04",
+              "T06",
+              "T05"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "李子坝 楼站合建 外墙 站口 轨道梁",
+            "goal": "从站口墙面向外追踪轨道梁，校准洞口内沿厚度与梁挑向街面的弯度。",
+            "images": [
+              "I11",
+              "I09",
+              "I62"
+            ],
+            "texts": [
+              "T01",
+              "T08",
+              "T16"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "重庆 2号线 单轨车组 出楼",
+            "goal": "沿弯梁切线校正车头与梁的包合，核对车厢接缝到站口遮挡边的距离。",
+            "images": [
+              "I17",
+              "I16",
+              "I23"
+            ],
+            "texts": [
+              "T23",
+              "T24",
+              "T12"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "李子坝 观景平台 手机仰拍 手势",
+            "goal": "借站口视线校正近处手机与手指的高度，检查机框边缘和车头下方的空隙。",
+            "images": [
+              "I26",
+              "I02",
+              "I27"
+            ],
+            "texts": [
+              "T22",
+              "T20",
+              "T21"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "重庆跨座单轨 车头 下缘 梁顶",
+            "goal": "先让车头准确骑在梁上",
+            "images": [
+              "I06",
+              "I19",
+              "I62"
+            ],
+            "texts": [
+              "T23",
+              "T10",
+              "T01"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "单轨 车厢连接 弯道 偏转角",
+            "goal": "沿车身接一段第二节，确定铰接处",
+            "images": [
+              "I01",
+              "I03",
+              "I64"
+            ],
+            "texts": [
+              "T24",
+              "T12",
+              "T13"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "李子坝 车站出口 住宅窗 2024",
+            "goal": "以车宽反推站口，用楼体遮住后车",
+            "images": [
+              "I09",
+              "I11",
+              "I15"
+            ],
+            "texts": [
+              "T02",
+              "T07",
+              "T16"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "李子坝 观景台 街面仰角 手机取景",
+            "goal": "补山坡街区与近景手势，统一仰角",
+            "images": [
+              "I21",
+              "I02",
+              "I26"
+            ],
+            "texts": [
+              "T22",
+              "T20",
+              "T21"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q10",
+      "category": "城市与自然景点",
+      "title": "悉尼港，桥拱下的白色屋顶",
+      "location": "澳大利亚 · 悉尼",
+      "rounds": 4,
+      "prompt": {
+        "zh": "从皇家植物园 Fleet Steps 一带朝对岸拍悉尼歌剧院。清晨，近处一艘小型机动艇正向画面右侧驶去，尾流斜着延伸到左下方。请把歌剧院整组屋顶放在中景，保留后方海港大桥的桥拱和桥面。白色屋顶受光不同，轮廓要从钢桁架里分得出来。",
+        "en": "Photograph the Sydney Opera House from near the Fleet Steps in the Royal Botanic Garden early in the morning. A small motor launch moves to the right across the foreground, trailing a wake towards the lower left. Frame the entire cluster of roofs in the middle distance and keep the Harbour Bridge arch and deck behind them. Separate the sunlit shells from the steelwork with subtle differences in tone."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "Fleet Steps Sydney Opera House Harbour Bridge",
+            "goal": "定桥、屋顶、岸线与艇迹的相对投影",
+            "images": [
+              "I06",
+              "I01",
+              "I05"
+            ],
+            "texts": [
+              "T01",
+              "T20",
+              "T03"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Bennelong Point shell groups eastern view · 悉尼歌剧院帆尖斜接回边",
+            "goal": "拆出前后几组壳顶的高低与重叠",
+            "images": [
+              "I11",
+              "I16",
+              "I62"
+            ],
+            "texts": [
+              "T04",
+              "T06",
+              "T12"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Sydney Harbour Bridge arch truss deck · 海港大桥桁架斜腹杆缀条透空 / 港桥吊杆上端收颈与透孔",
+            "goal": "核对桥面和桁架在壳顶后消失又出现的位置",
+            "images": [
+              "I22",
+              "I23",
+              "I02"
+            ],
+            "texts": [
+              "T24",
+              "T02",
+              "T09"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "Sydney Opera House ceramic tiles chevron joints morning light wake · 歌剧院人字铺砖板间长缝换向 / 悉尼歌剧院壳缘收边底面折角 / 歌剧院陶瓷瓦哑光亮釉断续反光 / 渡船艏浪贴水暗线艉迹",
+            "goal": "按隔港距离把拼砖与长缝化为反光分带，保留小艇尾流",
+            "images": [
+              "I29",
+              "I28",
+              "I26"
+            ],
+            "texts": [
+              "T23",
+              "T14",
+              "T21"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "Sydney Harbour Bridge eastern elevation 北岸",
+            "goal": "用远岸和桥面定位中景歌剧院壳顶，校准白帆轮廓与桥拱的重叠高度。",
+            "images": [
+              "I10",
+              "I22",
+              "I08"
+            ],
+            "texts": [
+              "T24",
+              "T09",
+              "T10"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Opera House podium Bennelong Point",
+            "goal": "从整组壳顶向下核对基座与岸墙的转折，检查后方桁架在壳缘处的遮挡。",
+            "images": [
+              "I11",
+              "I29",
+              "I65"
+            ],
+            "texts": [
+              "T23",
+              "T06",
+              "T08"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Farm Cove morning ripples 岸线倒影",
+            "goal": "沿岸脚校对近湾波纹疏密，区分白色屋顶和深色桥身在水中的碎反光。",
+            "images": [
+              "I18",
+              "I25",
+              "I12"
+            ],
+            "texts": [
+              "T18",
+              "T03",
+              "T22"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "Sydney Harbour motor launch wake",
+            "goal": "从岸线回到近处艇身，校正右行船艏贴水点和向左下切过反光的尾迹。",
+            "images": [
+              "I26",
+              "I24",
+              "I27"
+            ],
+            "texts": [
+              "T19",
+              "T20",
+              "T21"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "Sydney Opera House roof silhouette 东面",
+            "goal": "先画识别度最高的几片壳顶",
+            "images": [
+              "I16",
+              "I11",
+              "I63"
+            ],
+            "texts": [
+              "T23",
+              "T12",
+              "T06"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "歌剧院 临水基座 玻璃幕墙 东侧",
+            "goal": "接入下部玻璃和岸墙，确定水线",
+            "images": [
+              "I15",
+              "I17",
+              "I61"
+            ],
+            "texts": [
+              "T07",
+              "T08",
+              "T18"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Fleet Steps Bridge Opera House alignment",
+            "goal": "从屋顶反查远桥高度和桥拱露出范围",
+            "images": [
+              "I06",
+              "I01",
+              "I02"
+            ],
+            "texts": [
+              "T24",
+              "T01",
+              "T09"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "Farm Cove small launch bow wave",
+            "goal": "向近处展开水面，用艇身和尾流交代方向",
+            "images": [
+              "I26",
+              "I24",
+              "I18"
+            ],
+            "texts": [
+              "T21",
+              "T22",
+              "T17"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q11",
+      "category": "城市与自然景点",
+      "title": "黄山，两只“猴子”只有一只回头",
+      "location": "安徽 · 黄山",
+      "rounds": 3,
+      "prompt": {
+        "zh": "在黄山“猴子观海”观景处拍一张野生动物与地貌同框的照片。远处那块像蹲猴的岩石仍朝着云海，近处一只黄山短尾猴坐在斜伸的松枝上，刚把脸转向镜头。让它们在画面里错开，之间留一道亮云。焦点落在真猴眼睛上，远处石猴的轮廓仍然可辨。",
+        "en": "At Huangshan’s Stone Monkey viewpoint, photograph wildlife and landscape together. The distant monkey-shaped rock faces the sea of clouds. A Tibetan macaque sitting on a sloping pine branch closer to the camera has just turned its face towards the lens. Leave a ribbon of bright cloud between the two silhouettes. Focus on the living animal’s eyes while keeping the rock recognisable."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "黄山 石猴峰 云海 松枝 短尾猴体形",
+            "goal": "分别占位，预留两道轮廓间的云隙",
+            "images": [
+              "I08",
+              "I24",
+              "I12"
+            ],
+            "texts": [
+              "T02",
+              "T22",
+              "T04"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "猴子观海 峰顶石背 短尾猴 回首坐姿 · 猴子观海 石猴 侧影 下颏",
+            "goal": "分开石头的硬折线与肩颈转动的曲线",
+            "images": [
+              "I04",
+              "I62",
+              "I08"
+            ],
+            "texts": [
+              "T24",
+              "T01",
+              "T03"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "黄山短尾猴 眼周 握枝 花岗岩节理 · 短尾猴 内眦 下眼睑 / 短尾猴 鼻翼 吻部 / 猕猴 握枝 指节 接触",
+            "goal": "只给近猴毛发和眼神，远石保留粗块面",
+            "images": [
+              "I10",
+              "I06",
+              "I63"
+            ],
+            "texts": [
+              "T23",
+              "T14",
+              "T15"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "黄山 北海 云层远峰 晨雾",
+            "goal": "以近猴视线和远处石猴侧影定位双主体，借远峰云层检查两者间的亮隙。",
+            "images": [
+              "I09",
+              "I13",
+              "I15"
+            ],
+            "texts": [
+              "T04",
+              "T22",
+              "T02"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "黄山 猴子观海 岩顶侧影",
+            "goal": "从石猴颏下缺口追到岩顶，校正近处斜松枝与远峰之间的重叠范围。",
+            "images": [
+              "I08",
+              "I21",
+              "I24"
+            ],
+            "texts": [
+              "T24",
+              "T03",
+              "T01"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Macaca thibetana 坐枝 回望",
+            "goal": "沿真猴回头方向校准眼部焦点，核对坐姿、指趾与松枝受力处的接触。",
+            "images": [
+              "I04",
+              "I12",
+              "I62"
+            ],
+            "texts": [
+              "T23",
+              "T10",
+              "T16"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "黄山短尾猴 坐姿 回头 近照",
+            "goal": "先定眼睛、耳根、背和手脚朝向",
+            "images": [
+              "I07",
+              "I10",
+              "I01"
+            ],
+            "texts": [
+              "T23",
+              "T11",
+              "T21"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "黄山松 侧枝 猕猴攀握 负重",
+            "goal": "按坐骨和脚掌接触点长出支撑枝",
+            "images": [
+              "I61",
+              "I21",
+              "I06"
+            ],
+            "texts": [
+              "T08",
+              "T05",
+              "T16"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "黄山 石猴 云海 观景方向",
+            "goal": "拉开景深，补入远峰与天然石影",
+            "images": [
+              "I08",
+              "I16",
+              "I09"
+            ],
+            "texts": [
+              "T24",
+              "T18",
+              "T02"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q12",
+      "category": "城市与自然景点",
+      "title": "优胜美地，雨幕中的三处地标",
+      "location": "美国 · 加利福尼亚",
+      "rounds": 4,
+      "prompt": {
+        "zh": "从优胜美地的 Tunnel View 观景台向谷内拍一张五月阵雨刚停的横幅照片。酋长岩的崖面已经露出来，远处的半穹顶刚好从云隙里露出上半部。新娘面纱瀑布的上段仍是一条亮白水带，下段被风吹成水雾。让谷底深色针叶林一直延伸到近处，保留雨后的湿润感。",
+        "en": "Make a horizontal photograph looking into Yosemite Valley from Tunnel View just after a May shower. El Capitan is clear, while only the top half of distant Half Dome shows through a gap in the clouds. The upper part of Bridalveil Fall is a bright ribbon that fans into windblown spray below. Let the dark conifer canopy extend towards the camera, retaining the dampness of the scene."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "Yosemite Tunnel View May valley landmarks",
+            "goal": "锁定两侧崖壁、远峰、谷底林线和云带",
+            "images": [
+              "I16",
+              "I10",
+              "I11"
+            ],
+            "texts": [
+              "T09",
+              "T21",
+              "T01"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Tunnel View El Capitan Half Dome skyline · 半穹顶 顶缘 陡壁 缓坡",
+            "goal": "辨认左崖转角和远处峰顶被云切掉的部位",
+            "images": [
+              "I07",
+              "I26",
+              "I62"
+            ],
+            "texts": [
+              "T18",
+              "T08",
+              "T10"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Bridalveil Fall May wind spray lip · 新娘面纱瀑布 瀑口 岩唇 / 新娘面纱瀑布 水芯 飘雾",
+            "goal": "沿右侧落差分开上段水带与下段飘雾",
+            "images": [
+              "I13",
+              "I21",
+              "I22"
+            ],
+            "texts": [
+              "T23",
+              "T12",
+              "T14"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "Yosemite rain wet granite pine haze · 针叶树 冠尖 枝层 透光",
+            "goal": "区分湿岩暗斑、针叶林颗粒和空气透视",
+            "images": [
+              "I12",
+              "I18",
+              "I04"
+            ],
+            "texts": [
+              "T24",
+              "T17",
+              "T19"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "Half Dome from west cloud break",
+            "goal": "以谷口两侧崖壁和远处半穹顶定纵深，借云隙校正峰顶露出的高度。",
+            "images": [
+              "I09",
+              "I26",
+              "I61"
+            ],
+            "texts": [
+              "T11",
+              "T01",
+              "T08"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Tunnel View valley walls El Capitan",
+            "goal": "从远峰向两侧核对酋长岩和对崖的遮挡边，检查雨后谷口的开合宽度。",
+            "images": [
+              "I01",
+              "I23",
+              "I63"
+            ],
+            "texts": [
+              "T02",
+              "T06",
+              "T16"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Bridalveil Fall spring mist wind",
+            "goal": "顺右崖崖唇校正瀑布落点，核对上段水带与下段侧散水雾的衔接。",
+            "images": [
+              "I13",
+              "I22",
+              "I14"
+            ],
+            "texts": [
+              "T23",
+              "T22",
+              "T13"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "Yosemite valley floor conifers after rain",
+            "goal": "从瀑脚向谷底和近树追踪林冠高差，校正树梢遮挡与远处云隙的关系。",
+            "images": [
+              "I03",
+              "I08",
+              "I18"
+            ],
+            "texts": [
+              "T24",
+              "T21",
+              "T17"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "Bridalveil Fall cataract rock lip",
+            "goal": "先定右侧瀑口、水带与贴崖飘雾",
+            "images": [
+              "I21",
+              "I14",
+              "I20"
+            ],
+            "texts": [
+              "T23",
+              "T12",
+              "T14"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Cathedral Rocks waterfall cliff profile",
+            "goal": "从瀑口向上和两侧接起所在崖壁",
+            "images": [
+              "I13",
+              "I22",
+              "I10"
+            ],
+            "texts": [
+              "T16",
+              "T13",
+              "T05"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Tunnel View cross valley sightline",
+            "goal": "跨到对面酋长岩，向纵深定位半穹顶",
+            "images": [
+              "I01",
+              "I26",
+              "I61"
+            ],
+            "texts": [
+              "T01",
+              "T11",
+              "T08"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "Yosemite Valley low clouds pine canopy",
+            "goal": "补谷底林海和分层低云，控制远峰露出量",
+            "images": [
+              "I09",
+              "I03",
+              "I18"
+            ],
+            "texts": [
+              "T24",
+              "T17",
+              "T21"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q13",
+      "category": "真实人物与纪实",
+      "title": "阿姆斯特朗，扣好样品箱的瞬间",
+      "location": "美国 · 休斯敦",
+      "rounds": 4,
+      "prompt": {
+        "zh": "请复原 1969 年 4 月尼尔·阿姆斯特朗在休斯敦进行阿波罗 11 号月面作业训练的一刻。相机在设备台前侧，略高于箱盖。样品箱盖已经放平，他低头用厚手套扣紧右侧搭扣。画面要同时看得见头盔、手套和扣件，后面留一点登月舱模型及室内训练场的痕迹。拍成当年的彩色纪实照片。",
+        "en": "Reconstruct Neil Armstrong during Apollo 11 lunar surface training in Houston in April 1969. Photograph him from a front corner of the equipment table, just above lid height. The sample box is closed flat. He looks down, fastening its right-hand latch with a bulky glove. Include his helmet, glove and latch, with hints of the mock lunar module and indoor training space behind. Use the look of a 1960s colour photograph."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "Apollo 11 S69-31076 至 31079",
+            "goal": "定训练场、舱体、宇航员及箱台的遮挡",
+            "images": [
+              "I08",
+              "I09",
+              "I12"
+            ],
+            "texts": [
+              "T01",
+              "T02",
+              "T05"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Armstrong training suit leaning over MESA · 阿波罗 训练样品箱 圆角 盖缝 / 阿波罗训练 头盔 面罩 顶灯倒影",
+            "goal": "缩小到头盔朝向、肩肘弯曲和台面高度",
+            "images": [
+              "I11",
+              "I21",
+              "I18"
+            ],
+            "texts": [
+              "T04",
+              "T11",
+              "T10"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Apollo sample return container lid latch · 月样返回箱 搭扣 横轴 弹簧",
+            "goal": "分清合盖与扣紧两个动作，找右扣相对箱角的位置",
+            "images": [
+              "I23",
+              "I24",
+              "I26"
+            ],
+            "texts": [
+              "T23",
+              "T15",
+              "T13"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "Apollo EVA glove latch close-up · A7L 手套 指节 屈曲褶 / 阿姆斯特朗 手套 腕口 接环",
+            "goal": "落实手套压住扣件的边缘和头盔反射",
+            "images": [
+              "I22",
+              "I05",
+              "I16"
+            ],
+            "texts": [
+              "T22",
+              "T16",
+              "T17"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "Houston Building 9 lunar surface simulation",
+            "goal": "以手套压向箱扣的动作定位头盔和箱体，借室内模拟场边界校准取景高度。",
+            "images": [
+              "I10",
+              "I04",
+              "I13"
+            ],
+            "texts": [
+              "T06",
+              "T07",
+              "T08"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "LM mockup MESA deployed table",
+            "goal": "从箱底向外追踪设备台的支承面，校正台沿与后方舱体连接处的透视。",
+            "images": [
+              "I08",
+              "I11",
+              "I63"
+            ],
+            "texts": [
+              "T01",
+              "T09",
+              "T03"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Apollo rock box outside closed lid",
+            "goal": "顺箱盖合缝核对右侧搭扣离箱角的距离，校准箱体在台面上的落点。",
+            "images": [
+              "I23",
+              "I18",
+              "I26"
+            ],
+            "texts": [
+              "T23",
+              "T14",
+              "T20"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "Armstrong suit glove S69-31087",
+            "goal": "从搭扣接到手套指节和手腕，校正按压遮挡、头盔朝向与室内灯光反射。",
+            "images": [
+              "I22",
+              "I12",
+              "I16"
+            ],
+            "texts": [
+              "T22",
+              "T11",
+              "T16"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "Apollo rock box right latch glove",
+            "goal": "从压扣的手套和箱盖缝隙入手",
+            "images": [
+              "I23",
+              "I22",
+              "I12"
+            ],
+            "texts": [
+              "T23",
+              "T13",
+              "T16"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Apollo glove wrist joint suit helmet",
+            "goal": "从腕环向上接前臂、肩和低头的头盔",
+            "images": [
+              "I16",
+              "I05",
+              "I14"
+            ],
+            "texts": [
+              "T22",
+              "T10",
+              "T11"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "MESA equipment table rock box support",
+            "goal": "从箱底向外补支承台和舱侧连接",
+            "images": [
+              "I08",
+              "I18",
+              "I63"
+            ],
+            "texts": [
+              "T01",
+              "T03",
+              "T09"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "Apollo 11 indoor training Houston",
+            "goal": "扩至室内场地，让面罩反射与环境相符",
+            "images": [
+              "I10",
+              "I04",
+              "I13"
+            ],
+            "texts": [
+              "T06",
+              "T18",
+              "T07"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q14",
+      "category": "真实人物与纪实",
+      "title": "居里夫人，透过一排玻璃瓶",
+      "location": "法国 · 巴黎",
+      "rounds": 4,
+      "prompt": {
+        "zh": "拍一张仿佛摄于 1921 年巴黎镭研究所的黑白工作照。相机放在实验台斜对角，透过前排左高右低的两只虚焦玻璃瓶之间的空隙，拍到玛丽·居里把一个小玻璃器皿举至略低于眼睛的位置，专注地观察它。让窗光勾出瓶口和她的侧脸，保留五十多岁时的自然面容与盘发。",
+        "en": "Make a candid black-and-white portrait as if taken at the Institut du Radium in Paris in 1921. From a diagonal corner of the bench, frame Marie Curie through a gap between two blurred glass bottles, the taller on the left. She studies a small glass vessel held just below eye level. Let window light outline its rim and her profile. Preserve her natural features in her early fifties and her pinned-up hair."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "Marie Curie 1921 laboratoire de chimie",
+            "goal": "由同年工作照排人物、台面、窗与三件玻璃器皿",
+            "images": [
+              "I04",
+              "I12",
+              "I17"
+            ],
+            "texts": [
+              "T02",
+              "T10",
+              "T01"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Marie Curie profil 1921 chignon · 玛丽居里 眼外角 下睑 / 居里夫人 额角 灰发 发流",
+            "goal": "细化额头、眼窝、发髻与持杯视线",
+            "images": [
+              "I07",
+              "I08",
+              "I11"
+            ],
+            "texts": [
+              "T22",
+              "T03",
+              "T07"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "1920s laboratory glass vessel pinch grip · 手指 夹玻璃瓶颈 折射 / 居里 带嘴烧杯 倾倒口",
+            "goal": "核对手指环握、瓶沿椭圆和透过玻璃的轮廓",
+            "images": [
+              "I22",
+              "I26",
+              "I61"
+            ],
+            "texts": [
+              "T21",
+              "T12",
+              "T13"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "verrerie lumière latérale portrait flou · 球腹玻璃 窗光 曲面反射",
+            "goal": "区分手中细亮边与前景虚化光斑",
+            "images": [
+              "I21",
+              "I30",
+              "I62"
+            ],
+            "texts": [
+              "T19",
+              "T16",
+              "T18"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "Institut du Radium pavillon Curie 1921",
+            "goal": "以居里的视线和手中器皿定位主体，借窗侧光与墙架确定侧脸朝向和背景距离。",
+            "images": [
+              "I18",
+              "I17",
+              "I05"
+            ],
+            "texts": [
+              "T06",
+              "T01",
+              "T02"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Paris laboratoire paillasse historique",
+            "goal": "由抬起的手臂向下核对实验台高度，沿斜向台沿校正远处器具的透视尺度。",
+            "images": [
+              "I12",
+              "I04",
+              "I62"
+            ],
+            "texts": [
+              "T05",
+              "T04",
+              "T10"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Marie Curie 1921 portrait verrerie",
+            "goal": "把侧脸、指腹和玻璃口放在相近焦深内，校对窗光在鼻侧和瓶沿的亮边。",
+            "images": [
+              "I07",
+              "I14",
+              "I61"
+            ],
+            "texts": [
+              "T21",
+              "T22",
+              "T13"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "flacons laboratoire premier plan flou",
+            "goal": "沿人物视线回查前排两瓶的虚化边缘，校正左高右低的瓶肩与眼部之间的空隙。",
+            "images": [
+              "I30",
+              "I21",
+              "I23"
+            ],
+            "texts": [
+              "T16",
+              "T18",
+              "T17"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "Marie Curie 1921 visage trois quarts",
+            "goal": "先锚定五十多岁的脸、发髻和垂下的目光",
+            "images": [
+              "I07",
+              "I08",
+              "I11"
+            ],
+            "texts": [
+              "T22",
+              "T03",
+              "T08"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "main tenant un flacon sous les yeux",
+            "goal": "在视线落点放器皿，由指尖接至前臂",
+            "images": [
+              "I22",
+              "I26",
+              "I61"
+            ],
+            "texts": [
+              "T21",
+              "T13",
+              "T19"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Marie Curie blouse paillasse Institut",
+            "goal": "扩展肩背、袖口和台沿，确定坐标关系",
+            "images": [
+              "I12",
+              "I05",
+              "I31"
+            ],
+            "texts": [
+              "T01",
+              "T10",
+              "T20"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "laboratoire fenêtre verrerie bokeh",
+            "goal": "补窗边背景和前方瓶身，保持脸在焦内",
+            "images": [
+              "I17",
+              "I21",
+              "I30"
+            ],
+            "texts": [
+              "T18",
+              "T15",
+              "T02"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q15",
+      "category": "真实人物与纪实",
+      "title": "梅兰芳，临上场前的镜中人",
+      "location": "中国 · 上海",
+      "rounds": 5,
+      "prompt": {
+        "zh": "请用彩色纪实摄影复原 20 世纪 30 年代上海京剧后台。梅兰芳已扮好《霸王别姬》中的虞姬，临上场前脸稍向自己的左侧转，抬起右手轻触右鬓花饰。镜头从他左肩后斜拍，近处带到一截肩背，镜中能看清他的眼睛、手和头面。镜框边留一点旧梳妆台，台角搁着一把木梳。灯光柔和，像一次安静的抓拍。",
+        "en": "Reconstruct a 1930s Shanghai opera dressing room in colour documentary photography. Mei Lanfang is dressed as Yu Ji in Farewell My Concubine. Just before going onstage he turns slightly to his left and raises his right hand to touch the flower at his right temple. Shoot obliquely from behind his left shoulder. Include part of his shoulder in front and show his eyes, hand and headdress clearly in the mirror. Soft light falls on a wooden comb at the edge of the old dressing table."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "梅兰芳 虞姬 后台 梳妆镜 越肩构图",
+            "goal": "定真人、镜面、虚像和抬手的大轮廓",
+            "images": [
+              "I24",
+              "I13",
+              "I17"
+            ],
+            "texts": [
+              "T03",
+              "T06",
+              "T05"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "越肩镜像 右手扶鬓 左转头",
+            "goal": "校正肩头、转脸、抬肘和镜面角度",
+            "images": [
+              "I12",
+              "I34",
+              "I36"
+            ],
+            "texts": [
+              "T09",
+              "T07",
+              "T08"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "梅兰芳 1930年代 虞姬 正侧面 妆照 · 梅兰芳 虞姬 冠沿 贴鬓 / 虞姬 戏袖 袖口 垂褶",
+            "goal": "细化眉眼、下颌、鬓角及头面高度",
+            "images": [
+              "I64",
+              "I07",
+              "I05"
+            ],
+            "texts": [
+              "T10",
+              "T02",
+              "T11"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "霸王别姬 梅派 虞姬 如意冠 鬓花 · 虞姬 鬓花 珠穗 花根 / 虞姬冠前珠排侧簪鬓花",
+            "goal": "辨别花饰、冠缘和指尖接触的位置",
+            "images": [
+              "I25",
+              "I27",
+              "I31"
+            ],
+            "texts": [
+              "T23",
+              "T12",
+              "T15"
+            ]
+          },
+          {
+            "round": 5,
+            "query": "平面镜 越肩照 手指反射 镜缘裁切",
+            "goal": "核对实手与镜中手的同一触点及遮挡",
+            "images": [
+              "I35",
+              "I14",
+              "I18"
+            ],
+            "texts": [
+              "T24",
+              "T08",
+              "T17"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "民国 上海 京剧后台 木梳妆台",
+            "goal": "以镜中脸和触鬓的手为中心，借后台台面校准越过左肩斜拍的机位。",
+            "images": [
+              "I23",
+              "I22",
+              "I09"
+            ],
+            "texts": [
+              "T03",
+              "T18",
+              "T04"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "老式台镜 边框 后台镜前灯",
+            "goal": "从镜中视线追到镜框内沿，校正反射背景的透视与镜前灯的相对位置。",
+            "images": [
+              "I24",
+              "I13",
+              "I34"
+            ],
+            "texts": [
+              "T05",
+              "T17",
+              "T04"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "梅兰芳 虞姬 戏装 背面 如意冠",
+            "goal": "沿镜缘核对肩背和冠饰的遮挡，检查真人左转时镜中鬓边轮廓的变化。",
+            "images": [
+              "I25",
+              "I64",
+              "I10"
+            ],
+            "texts": [
+              "T23",
+              "T02",
+              "T11"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "京剧 整理鬓花 抬腕 水袖",
+            "goal": "从右鬓花根追到指尖和袖口，校准镜内外同一触点及宽袖下垂方向。",
+            "images": [
+              "I12",
+              "I01",
+              "I28"
+            ],
+            "texts": [
+              "T24",
+              "T15",
+              "T13"
+            ]
+          },
+          {
+            "round": 5,
+            "query": "民国 木梳 梳妆台 近景",
+            "goal": "顺镜框下沿定位台角木梳，核对梳背与台面接触及反射范围是否相符。",
+            "images": [
+              "I19",
+              "I20",
+              "I30"
+            ],
+            "texts": [
+              "T19",
+              "T20",
+              "T18"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "梅兰芳 虞姬 扮相 眼神 鬓角近照",
+            "goal": "先定镜中脸的眼神与鬓花",
+            "images": [
+              "I25",
+              "I07",
+              "I32"
+            ],
+            "texts": [
+              "T23",
+              "T02",
+              "T10"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "京剧旦角 右手 扶头面 指法",
+            "goal": "由花饰接出触碰的指尖与手腕",
+            "images": [
+              "I12",
+              "I01",
+              "I28"
+            ],
+            "texts": [
+              "T24",
+              "T13",
+              "T16"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "镜面反射 越左肩 拍摄角度",
+            "goal": "由虚像反推镜面和真实肩头，连接抬臂",
+            "images": [
+              "I34",
+              "I17",
+              "I24"
+            ],
+            "texts": [
+              "T17",
+              "T06",
+              "T08"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "后台 梳妆台 木梳 镜框",
+            "goal": "从镜框下沿扩到台面和木梳",
+            "images": [
+              "I22",
+              "I19",
+              "I30"
+            ],
+            "texts": [
+              "T04",
+              "T19",
+              "T18"
+            ]
+          },
+          {
+            "round": 5,
+            "query": "民国上海 京剧后台 侧光",
+            "goal": "补衣料边缘与后台，限制镜面可反射的范围",
+            "images": [
+              "I04",
+              "I09",
+              "I31"
+            ],
+            "texts": [
+              "T03",
+              "T21",
+              "T22"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q16",
+      "category": "真实人物与纪实",
+      "title": "刘翔，雅典决赛的最后一栏",
+      "location": "希腊 · 雅典",
+      "rounds": 4,
+      "prompt": {
+        "zh": "复原 2004 年雅典奥运会男子 110 米栏决赛，刘翔跨越最后一栏的瞬间。用赛道前方偏侧的低机位长焦拍摄，画面以第四道的他为主，前腿已经越过横板，后腿仍屈膝向外。让相邻赛道的选手只占画面边缘。保留夜场灯光下比赛服的颜色，定格鞋钉、横板和身体之间的空隙。",
+        "en": "Reconstruct Liu Xiang clearing the final hurdle in the men’s 110 m hurdles final at the 2004 Athens Olympics. Use a low telephoto viewpoint from ahead and to one side. Centre him in lane four, lead leg beyond the bar and trailing knee still folded outwards. Keep adjacent runners at the margins. Preserve the colours of his kit under the stadium lights and freeze the clearances between spikes, hurdle and body."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "Athens 2004 110m hurdles final lane 4",
+            "goal": "先排分道、末栏、身体重心和邻道选手",
+            "images": [
+              "I07",
+              "I05",
+              "I15"
+            ],
+            "texts": [
+              "T01",
+              "T02",
+              "T03"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "刘翔 雅典 过栏 左腿攻栏 右腿提拉",
+            "goal": "细化骨盆、前腿、外展后膝与摆臂相位",
+            "images": [
+              "I06",
+              "I61",
+              "I24"
+            ],
+            "texts": [
+              "T22",
+              "T10",
+              "T12"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "刘翔 2004 雅典 红黄比赛服 侧脸 · 刘翔 短发 额角 鬓际 / 刘翔 背心 肩片 袖窿",
+            "goal": "落实当年脸型、背心剪裁与躯干前倾",
+            "images": [
+              "I03",
+              "I02",
+              "I04"
+            ],
+            "texts": [
+              "T14",
+              "T16",
+              "T13"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "hurdles clearance spike sole top rail · 田径钉鞋 前掌钉板 螺孔 / 跨栏 后腿 折膝 收踝",
+            "goal": "检查鞋底越板的间隙与横板边缘，无重叠肢体",
+            "images": [
+              "I20",
+              "I62",
+              "I12"
+            ],
+            "texts": [
+              "T21",
+              "T19",
+              "T07"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "Athens Olympic Stadium 2004 night track",
+            "goal": "以第四道刘翔跨越最后一栏的姿态定位主体，借夜场直道线校准低机位长焦透视。",
+            "images": [
+              "I07",
+              "I08",
+              "I10"
+            ],
+            "texts": [
+              "T08",
+              "T01",
+              "T05"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "110米栏 终点前 第十栏 分道排布",
+            "goal": "沿第四道向两旁核对横板和立柱的接点，检查栏脚在各自分道内的落位。",
+            "images": [
+              "I22",
+              "I14",
+              "I15"
+            ],
+            "texts": [
+              "T06",
+              "T07",
+              "T02"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "雅典决赛 邻道 过栏先后 连拍",
+            "goal": "以主角栏板为参照校正邻道选手的过栏进度，检查画面边缘的裁切和遮挡。",
+            "images": [
+              "I13",
+              "I18",
+              "I24"
+            ],
+            "texts": [
+              "T09",
+              "T03",
+              "T14"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "Liu Xiang Athens 2004 hurdle technique",
+            "goal": "从刘翔屈膝外展处追到鞋底，校正前后腿与横板的空隙及夜光下服装的明暗。",
+            "images": [
+              "I06",
+              "I03",
+              "I02"
+            ],
+            "texts": [
+              "T21",
+              "T22",
+              "T10"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "刘翔 攻栏 末栏 侧前方 分解动作",
+            "goal": "从左脚、右膝和横板的三角关系开始",
+            "images": [
+              "I06",
+              "I26",
+              "I24"
+            ],
+            "texts": [
+              "T21",
+              "T11",
+              "T10"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "刘翔 雅典 摆臂 压肩 过栏表情",
+            "goal": "沿骨盆接出躯干、对侧摆臂和头部",
+            "images": [
+              "I03",
+              "I02",
+              "I20"
+            ],
+            "texts": [
+              "T22",
+              "T12",
+              "T13"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Athens 2004 start list lane 4 hurdles",
+            "goal": "补全栏架支脚、道线以及左右邻栏",
+            "images": [
+              "I14",
+              "I22",
+              "I05"
+            ],
+            "texts": [
+              "T02",
+              "T03",
+              "T06"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "Athens final adjacent athletes floodlights",
+            "goal": "加入边缘选手与看台，保持各人相位独立",
+            "images": [
+              "I07",
+              "I08",
+              "I13"
+            ],
+            "texts": [
+              "T05",
+              "T20",
+              "T01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q17",
+      "category": "古籍与手稿复原",
+      "title": "《天工开物》竹帘刚刚离水",
+      "location": "明代 · 竹纸作坊",
+      "rounds": 4,
+      "prompt": {
+        "zh": "请把《天工开物·杀青》里“荡料入帘”的一刻复原成一张近距离工作照。从抄纸槽前角稍高处望过去，匠人站在槽对面，双手端起竹帘。湿竹浆刚铺开，四边的水正往槽里淋，帘还没有翻过去。让前沿的滴水、双手和帘面都看得清，背景只留一点作坊的侧光。",
+        "en": "Reconstruct the bamboo papermaking step illustrated in Tiangong Kaiwu as a close documentary photograph. Look slightly down from the front corner of the vat towards the worker on the far side. Both hands have just lifted the bamboo screen. Wet fibres spread across it as water drains from the edges back into the vat, before the screen is turned over. Keep the dripping edge, hands and screen clear in soft workshop side light."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "天工开物 杀青 荡料入帘 图文",
+            "goal": "先排工匠、方槽、帘和水的完整工序姿态",
+            "images": [
+              "I01",
+              "I22",
+              "I05"
+            ],
+            "texts": [
+              "T01",
+              "T02",
+              "T03"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "造竹纸 抄纸槽 帘下纵横架匡 · 手抄纸 持帘 握杆 手指",
+            "goal": "校正帘宽、槽口净空和双手承重点",
+            "images": [
+              "I04",
+              "I12",
+              "I15"
+            ],
+            "texts": [
+              "T07",
+              "T05",
+              "T18"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "竹纸 细竹丝帘 湿竹浆 成层 · 抄纸帘 木框 横档出头 / 手漉き 簀 桁 細目",
+            "goal": "区分帘面纤维、架边和能透光的湿浆",
+            "images": [
+              "I10",
+              "I61",
+              "I14"
+            ],
+            "texts": [
+              "T21",
+              "T09",
+              "T17"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "手工抄纸 起帘 四际淋水 微距",
+            "goal": "落到滴线、入水小波圈和手背水光",
+            "images": [
+              "I09",
+              "I16",
+              "I24"
+            ],
+            "texts": [
+              "T22",
+              "T16",
+              "T15"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "明代竹纸作坊 图版 采光 简棚",
+            "goal": "以匠人端起湿竹帘的双手为中心，借作坊侧光定位帘面朝向与近处前沿。",
+            "images": [
+              "I02",
+              "I23",
+              "I12"
+            ],
+            "texts": [
+              "T11",
+              "T01",
+              "T20"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "抄纸槽 砖砌方口 竹浆水",
+            "goal": "从帘框向下核对方槽四边的透视和净宽，检查帘底离浆面的高度。",
+            "images": [
+              "I01",
+              "I62",
+              "I16"
+            ],
+            "texts": [
+              "T04",
+              "T05",
+              "T06"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "手工捞纸 双手持帘 俯身",
+            "goal": "沿帘框两端校正双手握持点与腕部弯折，核对匠人俯身时和远槽沿的距离。",
+            "images": [
+              "I08",
+              "I04",
+              "I07"
+            ],
+            "texts": [
+              "T21",
+              "T08",
+              "T03"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "起帘 湿浆层 水滴入槽",
+            "goal": "沿湿浆薄层追到帘前沿，校正滴水回落槽内的方向与水面碎亮纹的落点。",
+            "images": [
+              "I05",
+              "I09",
+              "I24"
+            ],
+            "texts": [
+              "T22",
+              "T13",
+              "T19"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "抄纸帘 竹浆 滴水 前沿",
+            "goal": "先抓住帘上留浆、帘下淋水的分界",
+            "images": [
+              "I05",
+              "I09",
+              "I14"
+            ],
+            "texts": [
+              "T22",
+              "T16",
+              "T19"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "抄纸竹帘 架匡 双手握边",
+            "goal": "沿竹丝铺开整张帘，接到两处手指",
+            "images": [
+              "I10",
+              "I61",
+              "I04"
+            ],
+            "texts": [
+              "T21",
+              "T07",
+              "T05"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "槽口 抄纸工 站位 俯身",
+            "goal": "由双手反推前臂和肩，再以帘宽定槽口",
+            "images": [
+              "I01",
+              "I07",
+              "I62"
+            ],
+            "texts": [
+              "T03",
+              "T18",
+              "T04"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "竹纸工坊 砖槽 地面 侧窗",
+            "goal": "扩至前槽壁和背后作坊，统一侧光",
+            "images": [
+              "I23",
+              "I06",
+              "I12"
+            ],
+            "texts": [
+              "T11",
+              "T01",
+              "T20"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q18",
+      "category": "古籍与手稿复原",
+      "title": "《御制耕织图》秧把还在空中",
+      "location": "清代 · 江南水田",
+      "rounds": 4,
+      "prompt": {
+        "zh": "依据焦秉贞《御制耕织图》里的《插秧》，从江南一块浅水田的田埂高度，拍下三个人配合的瞬间。右边岸上的人刚抛出一捆秧苗，田中一人伸手准备接，近处另一人仍弯腰把一小撮秧根按进泥里。让秧把悬在两人之间，已经插好的几行秧苗把视线引向后方的小桥和树。",
+        "en": "Reconstruct Transplanting Rice from Jiao Bingzhen’s imperial farming series as a photograph from field-bank height in Jiangnan. A worker on the right bank has just tossed a bundle of seedlings. Another reaches for it in the paddy while a third, closer to the lens, bends to press a small tuft into the mud. Freeze the bundle in flight between the first two workers. Planted rows lead towards a small bridge and trees beyond."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "御製耕織圖 插秧 圖版 江南田畦",
+            "goal": "同时定三人、空中秧把、水田、桥树和行列",
+            "images": [
+              "I01",
+              "I06",
+              "I24"
+            ],
+            "texts": [
+              "T01",
+              "T03",
+              "T05"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "传统插秧 抛秧 接秧 弯腰 侧身",
+            "goal": "分开三种重心和双臂，接者视线指向秧把",
+            "images": [
+              "I07",
+              "I21",
+              "I14"
+            ],
+            "texts": [
+              "T10",
+              "T09",
+              "T04"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "秧把 束根 散苗 插秧手势 · 秧苗 束根 白茎 泥须 / 稻秧 束腰 横扎 / 秧把 叶尖 扇开",
+            "goal": "拆开被抛的一整束与近处指间小撮",
+            "images": [
+              "I08",
+              "I09",
+              "I62"
+            ],
+            "texts": [
+              "T21",
+              "T14",
+              "T11"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "浅水稻田 泥脚 秧苗倒影 波纹 · 插秧 小腿 入水 波纹",
+            "goal": "让指尖入泥、脚侧破水，倒影在腿边中断",
+            "images": [
+              "I19",
+              "I16",
+              "I18"
+            ],
+            "texts": [
+              "T22",
+              "T17",
+              "T19"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "江南田野 溪桥 树 远埂",
+            "goal": "以空中秧把和抛接两人定构图，借远埂与小桥校准从田埂高度望去的地平线。",
+            "images": [
+              "I04",
+              "I22",
+              "I23"
+            ],
+            "texts": [
+              "T03",
+              "T01",
+              "T02"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "稻田 田埂 浅水 成行新秧",
+            "goal": "从抛接两端向下校正右侧田埂与浅水田的高差，核对秧行向小桥收拢的方向。",
+            "images": [
+              "I13",
+              "I16",
+              "I63"
+            ],
+            "texts": [
+              "T17",
+              "T07",
+              "T08"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "清代耕织图 抛秧 接秧 两人",
+            "goal": "沿秧把飞行方向核对抛者和接者的手势，检查两端指尖与悬空秧束的距离。",
+            "images": [
+              "I01",
+              "I06",
+              "I07"
+            ],
+            "texts": [
+              "T21",
+              "T09",
+              "T10"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "水田 插秧人 近景 弯腰",
+            "goal": "向近处核对弯腰者指尖和秧根入泥处，检查背影轮廓与抛接路径之间的空隙。",
+            "images": [
+              "I11",
+              "I20",
+              "I18"
+            ],
+            "texts": [
+              "T22",
+              "T04",
+              "T15"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "稻秧 抛接 离手 束根",
+            "goal": "先定空中一束秧与两侧空手之间的距离",
+            "images": [
+              "I08",
+              "I62",
+              "I07"
+            ],
+            "texts": [
+              "T21",
+              "T09",
+              "T12"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "田埂 抛秧 农人 涉水接秧",
+            "goal": "由手连到两人全身，建立岸高与水深",
+            "images": [
+              "I01",
+              "I21",
+              "I06"
+            ],
+            "texts": [
+              "T06",
+              "T08",
+              "T13"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "插秧 手按根 泥田 苗行",
+            "goal": "把近处插苗者接到已完成的秧行末端",
+            "images": [
+              "I11",
+              "I20",
+              "I63"
+            ],
+            "texts": [
+              "T22",
+              "T15",
+              "T14"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "御制耕织图 插秧 远景 溪桥 田畦",
+            "goal": "沿秧行扩至田埂、树和小桥，收住地平线",
+            "images": [
+              "I04",
+              "I22",
+              "I23"
+            ],
+            "texts": [
+              "T03",
+              "T01",
+              "T02"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q19",
+      "category": "古籍与手稿复原",
+      "title": "王祯《农书》筒车怎样把水送上岸",
+      "location": "元代 · 溪岸灌溉",
+      "rounds": 5,
+      "prompt": {
+        "zh": "按王祯《农书·灌溉门》复原一架小型流水筒车。请从溪流下游的斜侧方拍一张环境照片，让整轮、支在桩柱上的横轴和通向岸上稻田的木槽同时可见。轮底有竹筒正在兜水，靠近轮顶的另一只刚倾出一道水流，落进比溪面高的槽口。让人一眼看懂水经过了哪里。",
+        "en": "Reconstruct a small stream-driven lifting wheel from Wang Zhen’s Nong Shu. Photograph it obliquely from downstream, including the entire wheel, its horizontal axle on posts and the wooden trough leading towards a paddy. One bamboo tube scoops water at the bottom while another near the top tips a stream into the elevated trough. Make the route of the water easy to follow."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "王祯农书 筒车图 流水筒轮 灌田",
+            "goal": "同时定轮、轴、桩、岸、水位与槽口",
+            "images": [
+              "I01",
+              "I20",
+              "I09"
+            ],
+            "texts": [
+              "T01",
+              "T02",
+              "T10"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "筒车 受水板 轮辐 轮缘木圈",
+            "goal": "按来流判断转向，分清受水板和提水筒",
+            "images": [
+              "I10",
+              "I17",
+              "I62"
+            ],
+            "texts": [
+              "T04",
+              "T06",
+              "T03"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "筒车 轴颈 桩口 木槽 高差 · 筒车 轴颈 叉桩 轴头",
+            "goal": "校准转轴支点、槽唇和轮缘间隙",
+            "images": [
+              "I15",
+              "I21",
+              "I23"
+            ],
+            "texts": [
+              "T12",
+              "T11",
+              "T18"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "流水筒车 竹筒 斜缚 轮缘 底部兜水 · 筒车 竹筒 筒唇 倾水 / 竹水车 轮缘 束扎 / 水车 受水板 轮圈 板缘",
+            "goal": "沿轮缘排筒，核实入水端和翻转后的筒口",
+            "images": [
+              "I02",
+              "I12",
+              "I61"
+            ],
+            "texts": [
+              "T24",
+              "T14",
+              "T15"
+            ]
+          },
+          {
+            "round": 5,
+            "query": "筒车 天池 木槽 倾水 落点 · 筒车 承水木槽 侧板 托梁",
+            "goal": "细化倾水轨迹，检查水落进槽且可向田流",
+            "images": [
+              "I22",
+              "I19",
+              "I03"
+            ],
+            "texts": [
+              "T25",
+              "T20",
+              "T09"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "溪岸 稻田 高差 引水 石仓",
+            "goal": "以筒车整轮和高处木槽定位提水关系，借溪面与田岸高差校准轮底入水位置。",
+            "images": [
+              "I09",
+              "I26",
+              "I18"
+            ],
+            "texts": [
+              "T21",
+              "T03",
+              "T01"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "筒车 横轴 桩柱 山口",
+            "goal": "由轮心向两侧追踪横轴，核对轴端落入桩顶凹口的位置及两侧支承高度。",
+            "images": [
+              "I15",
+              "I21",
+              "I20"
+            ],
+            "texts": [
+              "T12",
+              "T05",
+              "T11"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "农书 筒轮 受水板 竹筒",
+            "goal": "从横轴向轮缘核准竹筒开口朝向，检查受水板下缘与来流的交接。",
+            "images": [
+              "I02",
+              "I10",
+              "I17"
+            ],
+            "texts": [
+              "T24",
+              "T04",
+              "T06"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "农书 天池 岸上木槽 田渠",
+            "goal": "沿轮顶竹筒转向校正高槽前唇的位置，核对槽身承托和通向田渠的坡度。",
+            "images": [
+              "I23",
+              "I08",
+              "I22"
+            ],
+            "texts": [
+              "T09",
+              "T19",
+              "T18"
+            ]
+          },
+          {
+            "round": 5,
+            "query": "竹筒 提水 泼水 入槽 小水渠",
+            "goal": "由轮底兜水点追到高处倾水口，检查水流能否落进木槽并沿槽接到岸渠。",
+            "images": [
+              "I61",
+              "I19",
+              "I26"
+            ],
+            "texts": [
+              "T25",
+              "T17",
+              "T20"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "筒车 竹筒 倾水 木槽天池",
+            "goal": "从一只上方倾倒的竹筒与槽口开始",
+            "images": [
+              "I02",
+              "I22",
+              "I61"
+            ],
+            "texts": [
+              "T25",
+              "T18",
+              "T09"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "筒车 轮缘 筒向 轮毂 桨板",
+            "goal": "回推轮心，沿周向补齐筒和受水板",
+            "images": [
+              "I10",
+              "I12",
+              "I24"
+            ],
+            "texts": [
+              "T24",
+              "T06",
+              "T22"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "筒车 横轴 两端 桩柱支架",
+            "goal": "由轮毂贯穿横轴，将轴端落到支柱上",
+            "images": [
+              "I21",
+              "I15",
+              "I20"
+            ],
+            "texts": [
+              "T05",
+              "T11",
+              "T12"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "溪流 石仓 水冲受水板",
+            "goal": "从轮底追到来水处，让冲板方向和兜水方向吻合",
+            "images": [
+              "I09",
+              "I11",
+              "I62"
+            ],
+            "texts": [
+              "T13",
+              "T04",
+              "T15"
+            ]
+          },
+          {
+            "round": 5,
+            "query": "农书 灌稻 筒车 岸高 槽渠",
+            "goal": "从高处木槽向田间追踪水路，补上下游",
+            "images": [
+              "I26",
+              "I23",
+              "I05"
+            ],
+            "texts": [
+              "T21",
+              "T19",
+              "T20"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q20",
+      "category": "古籍与手稿复原",
+      "title": "达·芬奇手稿，重锤尚未脱扣",
+      "location": "意大利 · 米兰",
+      "rounds": 4,
+      "prompt": {
+        "zh": "请为博物馆拍一张达·芬奇《大西洋古抄本》打桩机复原模型的竖幅藏品照，以米兰馆藏 IGB-40 的结构为准。从能看清侧下方卷扬轮的一侧斜拍，完整收入木底架和顶部绳轮。把重锤停在接近顶端、夹具仍咬合的一刻，锤下能看见与它同轴的木桩。浅灰背景，柔和侧光，保留木纹和金属磨痕。",
+        "en": "Make a vertical museum photograph of the pile-driver model based on Leonardo’s Codex Atlanticus, following Milan’s IGB-40 reconstruction. Use a three-quarter view from the side showing the lower winch. Include the wooden base and top pulley. Position the hammer near the top with the gripper still engaged and the wooden pile aligned beneath it. Use a light grey backdrop and soft side light to reveal wood grain and worn metal."
+      },
+      "strategies": {
+        "B": [
+          {
+            "round": 1,
+            "query": "Leonardo battipalo IGB-40 viste modello",
+            "goal": "定底架、导架、锤、桩、卷扬轮与绳路全貌",
+            "images": [
+              "I01",
+              "I02",
+              "I03"
+            ],
+            "texts": [
+              "T01",
+              "T03",
+              "T04"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "Battipalo montanti guide anello palo · battipalo maglio cerchiatura guide",
+            "goal": "分清双导轨间距、桩环和锤桩中轴",
+            "images": [
+              "I02",
+              "I19",
+              "I13"
+            ],
+            "texts": [
+              "T05",
+              "T07",
+              "T08"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "argano ruota dentata fune carrucola · argano fune avvolta tamburo",
+            "goal": "沿绳从卷筒追到顶轮再下行至锤夹",
+            "images": [
+              "I04",
+              "I61",
+              "I15"
+            ],
+            "texts": [
+              "T24",
+              "T12",
+              "T18"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "battipalo molletta sgancio maglio · IGB-40 battipalo pinza perni / IGB-40 carrucola gola fune",
+            "goal": "核实夹具仍在闭合、绳索受力，辨出金属边",
+            "images": [
+              "I02",
+              "I03",
+              "I11"
+            ],
+            "texts": [
+              "T23",
+              "T15",
+              "T22"
+            ]
+          }
+        ],
+        "C": [
+          {
+            "round": 1,
+            "query": "museum object grey sweep wooden base",
+            "goal": "以重锤和木桩的共同竖轴定构图，借木底架落影校准侧拍方向和模型高度。",
+            "images": [
+              "I13",
+              "I10",
+              "I12"
+            ],
+            "texts": [
+              "T20",
+              "T01",
+              "T02"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "IGB-40 telaio saette palo anello",
+            "goal": "沿锤轴向两侧校正立柱与斜撑落位，核对套环前缘遮住木桩的位置。",
+            "images": [
+              "I01",
+              "I19",
+              "I23"
+            ],
+            "texts": [
+              "T07",
+              "T05",
+              "T08"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "Leonardo battipalo argano puleggia",
+            "goal": "由锤夹向顶轮和侧下卷扬轮追踪绳路，检查绳槽出口与曲柄的前后遮挡。",
+            "images": [
+              "I04",
+              "I63",
+              "I15"
+            ],
+            "texts": [
+              "T24",
+              "T11",
+              "T12"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "maglio cilindrico pinza fune tesa",
+            "goal": "核对张紧绳索与夹臂枢钉的连接，检查高位重锤、下方木桩和底架落影的对齐。",
+            "images": [
+              "I02",
+              "I03",
+              "I11"
+            ],
+            "texts": [
+              "T23",
+              "T15",
+              "T16"
+            ]
+          }
+        ],
+        "D": [
+          {
+            "round": 1,
+            "query": "battipalo pinza maglio prima sgancio",
+            "goal": "先定夹具与重锤尚未分离的接点",
+            "images": [
+              "I02",
+              "I03",
+              "I11"
+            ],
+            "texts": [
+              "T23",
+              "T22",
+              "T15"
+            ]
+          },
+          {
+            "round": 2,
+            "query": "battipalo guide verticali palo anello",
+            "goal": "由锤身向下延伸双轨、桩环和木桩",
+            "images": [
+              "I19",
+              "I13",
+              "I23"
+            ],
+            "texts": [
+              "T10",
+              "T07",
+              "T19"
+            ]
+          },
+          {
+            "round": 3,
+            "query": "IGB-40 pulley rope winch ratchet",
+            "goal": "从锤夹沿绳绕过顶轮，接至侧下卷扬轮",
+            "images": [
+              "I62",
+              "I04",
+              "I15"
+            ],
+            "texts": [
+              "T24",
+              "T14",
+              "T11"
+            ]
+          },
+          {
+            "round": 4,
+            "query": "IGB-40 base braces vista laterale",
+            "goal": "补全斜撑、底架和台面接触影，校准整体高度",
+            "images": [
+              "I01",
+              "I13",
+              "I24"
+            ],
+            "texts": [
+              "T04",
+              "T05",
+              "T21"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

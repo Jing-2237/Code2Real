@@ -1,0 +1,36 @@
+{
+  "edition": "public",
+  "protocol": "1.1",
+  "revision": "micro-1",
+  "c_revision": "correction-1",
+  "lang": "zh",
+  "cases": 20,
+  "model_calls": 0,
+  "archived_example": {
+    "source": "archived imagegen example, not Emu",
+    "R2_files": [
+      "guide.png",
+      "sandbox/images/I12.jpg",
+      "sandbox/images/I06.jpg",
+      "sandbox/images/I62.jpg"
+    ],
+    "guide_changed_pixels": 1420,
+    "R2_and_R3_previous_sha256": "0807c723c5bb55da96a4e9b4e5bc3757168dd35135294b9d27db70c2cf7c0248"
+  },
+  "synthetic_fixture_walk": {
+    "renderer": 733,
+    "done": 220,
+    "draw": 120,
+    "overlay": 171,
+    "C_render_packets_checked": 231,
+    "ballot_pairs_checked": 20,
+    "reference_parity_groups": 231,
+    "image_count_histogram": {
+      "0": 20,
+      "3": 80,
+      "4": 633
+    },
+    "longest_fixture_request_chars": 2028,
+    "longest_fixture_request": "Q03/B2/R4"
+  }
+}

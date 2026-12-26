@@ -240,7 +240,7 @@ body:has(dialog[open]){overflow:hidden}
  <path stroke="#fff" d="M2 12V3h9m10 0h9v9m0 8v9h-9m-10 0H2v-9"/>
  <path stroke="#84d8c6" d="m5 23 7-8 5 5 4-4 6 7"/><circle fill="#84d8c6" cx="21" cy="10" r="2.8"/>
  </svg><span>Code<b>2</b>Real</span></div>
- <span class="section">编者评阅</span>
+ <span class="section">编者评阅</span><a id="readerLink" style="color:white;font-size:13px" href="reader/index.html">免脚本版</a>
  <div class="summary" id="summary"></div>
 </header>
 <div class="shade" id="shade"></div>
@@ -252,6 +252,7 @@ body:has(dialog[open]){overflow:hidden}
  <nav id="list" aria-label="选择题目"></nav>
 </aside>
 <main><div class="page">
+ <section id="readerFallback" class="note">若页面空白或图片缺失，请完整解压仓库后打开 <a href="reader/index.html">免脚本图文目录</a>。</section>
  <div id="intro"></div>
  <nav class="tabs" id="tabs" aria-label="资料视图"></nav>
  <div id="content"></div>
@@ -602,6 +603,7 @@ document.addEventListener('load',e=>{
 },true);
 document.addEventListener('error',e=>{
   const i=e.target;
+  if(i.tagName==='IMG')$('readerFallback').hidden=false;
   if(i.tagName==='IMG')i.alt=`图片未找到 · ${i.alt}`;
 },true);
 document.addEventListener('keydown',e=>{
@@ -626,6 +628,7 @@ $('summary').innerHTML=[
  [tasks.length,'题'],[tasks.length*3,'条路径'],[tasks.reduce((n,t)=>n+Object.values(t.strategies).reduce((a,b)=>a+b.length,0),0),'轮检索']
 ].map(([n,label])=>`<span><strong>${n}</strong>${label}</span>`).join('');
 navigation();heading();content();
+$('readerFallback').hidden=true;
 $('list').querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'});
 
 </script>

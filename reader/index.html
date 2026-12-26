@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>离线阅读 · Code2Real</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:75px}
+body{margin:0;background:#f3f6f6;color:#192f3e;font:15px/1.75 system-ui,'Microsoft YaHei',sans-serif}
+a{color:#066962;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:#a34816}main,nav{width:min(1180px,93%);margin:auto}
+header{background:#142b3b;color:white}header nav,footer,.flex,.pills{display:flex;align-items:center;gap:9px 16px;flex-wrap:wrap}
+header nav{min-height:58px;justify-content:space-between;padding:8px 0}
+header a{color:white;text-decoration:none}header a:hover{color:#a5dacc}
+.brand{font-size:19px;font-weight:750;color:white}.brand b{color:#7ed1bf}
+main{padding:20px 0 58px}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(23px,3.2vw,32px);line-height:1.36;margin:5px 0 10px}
+h2{margin:26px 0 12px;font-size:21px}h3{font-size:17px;line-height:1.5}
+.sub,small{color:#526875;font-size:13px}b,label{color:#096c63}
+.pills{padding:10px 0;background:#f3f6f6;gap:8px}
+.pills a,.chip{background:white;border-radius:7px;border:1px solid #d3dedf;padding:4px 11px;font-weight:600;font-size:14px;text-decoration:none}
+.chip{background:#e4f3f0;color:#0b675e;border:0;display:inline-block;padding:2px 8px;margin-right:6px}
+.pills a:hover{border-color:#0c746b;background:#e7f4f1}
+.card,article,figure,.cover{background:white;border:1px solid #d8e2e3;border-radius:11px;overflow:hidden}
+.card,article{padding:17px 20px;margin:10px 0 18px}
+.card p+p{margin-top:12px}.en{color:#495f6f;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.covers,.all{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cover{display:block;text-decoration:none;color:inherit}
+.cover:hover,figure:hover{border-color:#308479}
+.pic{display:block;background:#e8edee}
+img{display:block;width:100%;height:208px;object-fit:contain;background:#e8edee}
+.cover img{height:162px;object-fit:cover}
+.cover div,figcaption{padding:10px 13px 13px}
+.cover div{font-size:15px;font-weight:650}.cover small{display:block;font-weight:400;margin-top:5px}
+figcaption{font-size:14px}figcaption p{margin:6px 0}
+li{margin-bottom:8px}ul{list-style:none;padding:0;margin:12px 0 0}
+.guide{background:#fff;border-left:4px solid #0b796e;padding:11px 16px;margin:14px 0}
+.spread{justify-content:space-between}
+footer{margin-top:20px;justify-content:space-between;padding:12px 0;border-top:1px solid #c7d6d7}
+article:target,figure:target,li:target{outline:3px solid #bf7726;outline-offset:2px}
+.micro-images{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:center;gap:18px;margin:14px 0}
+.micro-images figure{border-radius:5px}.micro-images figure>svg{display:block;width:100%;height:clamp(180px,25vw,300px);background:#edf1f1}
+.micro-images figcaption{padding:5px 10px;color:#526875;font-size:13px}
+.micro-card p{margin:6px 0}.micro-card a{margin-right:8px}
+.eave{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+.eave svg{display:block;width:100%;image-rendering:pixelated;aspect-ratio:91/41}
+@media(max-width:700px){.eave{grid-template-columns:1fr}}
+@media(max-width:600px){.micro-images{grid-template-columns:1fr;gap:8px}.micro-images figure+figure>svg{height:145px}}
+@media(max-width:940px){.covers,.all{grid-template-columns:repeat(2,minmax(0,1fr))}img{height:164px}}
+@media(max-width:715px){.grid{grid-template-columns:1fr}.covers{grid-template-columns:repeat(2,minmax(0,1fr))}.card,article{padding:14px}.cover img{height:130px}img{height:215px}.pills a{padding:4px 8px}}
+@media(max-width:480px){.covers{grid-template-columns:1fr}.cover img{height:190px}}
+@media print{body{background:white}header,.pills,footer{display:none}article,figure{break-inside:avoid}img{height:135px}}
+.micro-card .sub{margin-top:12px}
+nav a:focus-visible, a:focus-visible{outline:3px solid #cc8c32;outline-offset:2px}
+</style>
+</head>
+<body id="top">
+<header><nav><a class="brand" href="index.html">Code<b>2</b>Real</a><div class="flex">20 题　·　60 条路径　·　231 轮检索</div></nav></header>
+<main>
+<p class="sub">公开版 1.1　/　离线阅读</p>
+<h1>20 道写实图像生成题</h1>
+<p>选图查看中英文提示词、逐轮检索、图文证据和结构放大图。各轮核对重点与评分说明仅供编者参考。</p>
+<div class="pills"><a href="#cat0">中国古建筑</a><a href="#cat1">海外古建筑</a><a href="#cat2">城市与自然景点</a><a href="#cat3">真实人物与纪实</a><a href="#cat4">古籍与手稿复原</a></div>
+<p class="guide"><b>逐轮补线</b>　采用逐轮代码的条件先用白底线点稿生成照片。后续检索完成后，GPT-6.2 在上一轮的干净照片上补充线点，生图模型据此重新渲染。<a href="Q03.html#example">查看祈年殿两轮示范</a>　<a href="Q03.html#eave">查看檐口对照</a></p>
+<h2 id="cat0">中国古建筑</h2><div class="grid covers">
+<a class="cover" href="Q01.html"><img src="../cases/Q01/sandbox/images/I15.jpg" alt="Q01"><div><b>Q01</b>　应县木塔，数檐不数层<small>山西 · 应县　·　28 张图　23 条资料</small></div></a>
+<a class="cover" href="Q02.html"><img src="../cases/Q02/sandbox/images/I13.jpg" alt="Q02"><div><b>Q02</b>　赵州桥，水面上的四个小拱<small>河北 · 赵县　·　24 张图　22 条资料</small></div></a>
+<a class="cover" href="Q03.html"><img src="../cases/Q03/sandbox/images/I08.jpg" alt="Q03"><div><b>Q03</b>　祈年殿，1911 年前后的冬晨<small>北京 · 天坛　·　31 张图　23 条资料</small></div></a>
+<a class="cover" href="Q04.html"><img src="../cases/Q04/sandbox/images/I02.jpg" alt="Q04"><div><b>Q04</b>　承启楼，从四楼廊柱之间往下看<small>福建 · 永定　·　26 张图　23 条资料</small></div></a>
+</div>
+<h2 id="cat1">海外古建筑</h2><div class="grid covers">
+<a class="cover" href="Q05.html"><img src="../cases/Q05/sandbox/images/I03.jpg" alt="Q05"><div><b>Q05</b>　阿布辛拜勒，门旁坍落的巨像<small>埃及 · 努比亚　·　29 张图　22 条资料</small></div></a>
+<a class="cover" href="Q06.html"><img src="../cases/Q06/sandbox/images/I07.jpg" alt="Q06"><div><b>Q06</b>　罗马万神殿，一束冬日天光<small>意大利 · 罗马　·　29 张图　22 条资料</small></div></a>
+<a class="cover" href="Q07.html"><img src="../cases/Q07/sandbox/images/I01.jpg" alt="Q07"><div><b>Q07</b>　宫岛，木舟穿过海上大鸟居<small>日本 · 广岛　·　30 张图　24 条资料</small></div></a>
+<a class="cover" href="Q08.html"><img src="../cases/Q08/sandbox/images/I14.jpg" alt="Q08"><div><b>Q08</b>　埃皮达鲁斯，从横向过道望向圆场<small>希腊 · 阿尔戈利斯　·　26 张图　24 条资料</small></div></a>
+</div>
+<h2 id="cat2">城市与自然景点</h2><div class="grid covers">
+<a class="cover" href="Q09.html"><img src="../cases/Q09/sandbox/images/I13.jpg" alt="Q09"><div><b>Q09</b>　李子坝，车头刚驶出楼体<small>重庆 · 渝中　·　33 张图　24 条资料</small></div></a>
+<a class="cover" href="Q10.html"><img src="../cases/Q10/sandbox/images/I06.jpg" alt="Q10"><div><b>Q10</b>　悉尼港，桥拱下的白色屋顶<small>澳大利亚 · 悉尼　·　35 张图　24 条资料</small></div></a>
+<a class="cover" href="Q11.html"><img src="../cases/Q11/sandbox/images/I08.jpg" alt="Q11"><div><b>Q11</b>　黄山，两只“猴子”只有一只回头<small>安徽 · 黄山　·　28 张图　24 条资料</small></div></a>
+<a class="cover" href="Q12.html"><img src="../cases/Q12/sandbox/images/I16.jpg" alt="Q12"><div><b>Q12</b>　优胜美地，雨幕中的三处地标<small>美国 · 加利福尼亚　·　30 张图　24 条资料</small></div></a>
+</div>
+<h2 id="cat3">真实人物与纪实</h2><div class="grid covers">
+<a class="cover" href="Q13.html"><img src="../cases/Q13/sandbox/images/I08.jpg" alt="Q13"><div><b>Q13</b>　阿姆斯特朗，扣好样品箱的瞬间<small>美国 · 休斯敦　·　28 张图　23 条资料</small></div></a>
+<a class="cover" href="Q14.html"><img src="../cases/Q14/sandbox/images/I04.jpg" alt="Q14"><div><b>Q14</b>　居里夫人，透过一排玻璃瓶<small>法国 · 巴黎　·　33 张图　22 条资料</small></div></a>
+<a class="cover" href="Q15.html"><img src="../cases/Q15/sandbox/images/I24.jpg" alt="Q15"><div><b>Q15</b>　梅兰芳，临上场前的镜中人<small>中国 · 上海　·　37 张图　24 条资料</small></div></a>
+<a class="cover" href="Q16.html"><img src="../cases/Q16/sandbox/images/I07.jpg" alt="Q16"><div><b>Q16</b>　刘翔，雅典决赛的最后一栏<small>希腊 · 雅典　·　28 张图　22 条资料</small></div></a>
+</div>
+<h2 id="cat4">古籍与手稿复原</h2><div class="grid covers">
+<a class="cover" href="Q17.html"><img src="../cases/Q17/sandbox/images/I01.jpg" alt="Q17"><div><b>Q17</b>　《天工开物》竹帘刚刚离水<small>明代 · 竹纸作坊　·　27 张图　22 条资料</small></div></a>
+<a class="cover" href="Q18.html"><img src="../cases/Q18/sandbox/images/I01.jpg" alt="Q18"><div><b>Q18</b>　《御制耕织图》秧把还在空中<small>清代 · 江南水田　·　27 张图　22 条资料</small></div></a>
+<a class="cover" href="Q19.html"><img src="../cases/Q19/sandbox/images/I01.png" alt="Q19"><div><b>Q19</b>　王祯《农书》筒车怎样把水送上岸<small>元代 · 溪岸灌溉　·　28 张图　25 条资料</small></div></a>
+<a class="cover" href="Q20.html"><img src="../cases/Q20/sandbox/images/I01.jpg" alt="Q20"><div><b>Q20</b>　达·芬奇手稿，重锤尚未脱扣<small>意大利 · 米兰　·　27 张图　24 条资料</small></div></a>
+</div>
+<footer>Code2Real · 公开版<a href="#top">回到页首 ↑</a></footer>
+</main>
+</body>
+</html>
