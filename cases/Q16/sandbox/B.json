@@ -31,7 +31,7 @@
   },
   {
     "round": 3,
-    "query": "刘翔 2004 雅典 红黄比赛服 侧脸",
+    "query": "刘翔 2004 雅典 红黄比赛服 侧脸 · 刘翔 短发 额角 鬓际 / 刘翔 背心 肩片 袖窿",
     "goal": "落实当年脸型、背心剪裁与躯干前倾",
     "images": [
       "I03",
@@ -46,7 +46,7 @@
   },
   {
     "round": 4,
-    "query": "hurdles clearance spike sole top rail",
+    "query": "hurdles clearance spike sole top rail · 田径钉鞋 前掌钉板 螺孔 / 跨栏 后腿 折膝 收踝",
     "goal": "检查鞋底越板的间隙与横板边缘，无重叠肢体",
     "images": [
       "I20",

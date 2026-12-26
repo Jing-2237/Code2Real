@@ -52,6 +52,17 @@ class Sandbox:
             raise ValueError("图片超出题库目录")
         return p
 
+    @staticmethod
+    def visible_image(row, tag=None):
+        """图注只附这次能看到的局部。自由搜索不使用轮次过滤。"""
+        image = dict(row)
+        regions = image.pop("regions", [])
+        visible = [{k: r[k] for k in ("name", "term", "box", "look")}
+                   for r in regions if tag is None or tag in r["rounds"]]
+        if visible:
+            image["regions"] = visible
+        return image
+
     def replay(self, strategy, step, lang="zh", private_plan=False):
         """只返回本轮信息。传给生图端时用默认值，避免返回策划说明。"""
         strategy = strategy.upper()
@@ -61,7 +72,7 @@ class Sandbox:
         packet = {
             "case": self.id, "prompt": self.task["prompt"][lang],
             "strategy": strategy, "round": step, "query": plan["query"],
-            "images": [self.images[i] for i in plan["images"]],
+            "images": [self.visible_image(self.images[i], strategy + str(step)) for i in plan["images"]],
             "texts": [self.facts[i] for i in plan["texts"]],
         }
         if private_plan:
@@ -82,10 +93,18 @@ class Sandbox:
         def rank(records, key):
             def score(row):
                 content = row[key] + " " + row.get("kind", "")
-                return 3 * len(keys.intersection(features(content))) + len(keys & tags.get(row["id"], set()))
+                base = 3 * len(keys.intersection(features(content))) + len(keys & tags.get(row["id"], set()))
+                detail = 0
+                for region in row.get("regions", []):
+                    words = region["name"] + " " + region["term"] + " " + region["look"]
+                    exact = query.strip() in (region["name"], region["term"])
+                    detail = max(detail, 6 * len(keys.intersection(features(words))) + 1000 * exact)
+                return base + detail
             matched = [row for row in records.values() if score(row)]
             return sorted(matched, key=lambda x: (-score(x), x["id"]))[:k]
-        return {"case": self.id, "query": query, "images": rank(self.images, "caption"), "texts": rank(self.facts, "text")}
+        return {"case": self.id, "query": query,
+                "images": [self.visible_image(i) for i in rank(self.images, "caption")],
+                "texts": rank(self.facts, "text")}
 
     def export(self, packet, destination):
         """把可见输入复制到新目录。绝不覆盖既有实验，也不复制隐藏答案。"""

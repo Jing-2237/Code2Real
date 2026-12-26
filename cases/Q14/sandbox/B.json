@@ -16,7 +16,7 @@
   },
   {
     "round": 2,
-    "query": "Marie Curie profil 1921 chignon",
+    "query": "Marie Curie profil 1921 chignon · 玛丽居里 眼外角 下睑 / 居里夫人 额角 灰发 发流",
     "goal": "细化额头、眼窝、发髻与持杯视线",
     "images": [
       "I07",
@@ -31,7 +31,7 @@
   },
   {
     "round": 3,
-    "query": "1920s laboratory glass vessel pinch grip",
+    "query": "1920s laboratory glass vessel pinch grip · 手指 夹玻璃瓶颈 折射 / 居里 带嘴烧杯 倾倒口",
     "goal": "核对手指环握、瓶沿椭圆和透过玻璃的轮廓",
     "images": [
       "I22",
@@ -46,7 +46,7 @@
   },
   {
     "round": 4,
-    "query": "verrerie lumière latérale portrait flou",
+    "query": "verrerie lumière latérale portrait flou · 球腹玻璃 窗光 曲面反射",
     "goal": "区分手中细亮边与前景虚化光斑",
     "images": [
       "I21",

@@ -39,7 +39,39 @@
       "width": 960,
       "height": 640,
       "sha256": "39674f003d978230c00b03185ef1f05eab515a173bfbe3ad8b286d8b19594b4b",
-      "kind": "踏面局部"
+      "kind": "踏面局部",
+      "regions": [
+        {
+          "box": [
+            264,
+            360,
+            594,
+            607
+          ],
+          "name": "邻排石板错缝",
+          "look": "前排竖向端缝与后一排错开，短缝止于连续的座前阴影。",
+          "term": "Epidaurus bench block joints",
+          "rounds": [
+            "B3",
+            "D2"
+          ]
+        },
+        {
+          "box": [
+            41,
+            204,
+            269,
+            367
+          ],
+          "name": "阶道旁座端锯齿",
+          "look": "左斜阶道一边的座端逐级凸出，竖面暗，台面接光，齿距朝下方圆场收紧。",
+          "term": "Epidaurus radial stair seat ends",
+          "rounds": [
+            "B3",
+            "D2"
+          ]
+        }
+      ]
     },
     {
       "id": "I06",
@@ -72,7 +104,23 @@
       "caption": "游人在石阶上错开站立，近人明显大于下层人，参照落脚与遮挡。",
       "width": 960,
       "height": 643,
-      "sha256": "00d9698422822b8c8abdfa51762eca50be8a006b315c8a4e818fe437349e31af"
+      "sha256": "00d9698422822b8c8abdfa51762eca50be8a006b315c8a4e818fe437349e31af",
+      "regions": [
+        {
+          "box": [
+            508,
+            163,
+            764,
+            325
+          ],
+          "name": "过道后壁竖石",
+          "look": "红裤游人背后，过道外弧露出一列竖向石端，后排座线在其上方重新起坡。",
+          "term": "Epidaurus diazoma retaining face",
+          "rounds": [
+            "B3"
+          ]
+        }
+      ]
     },
     {
       "id": "I10",
@@ -80,7 +128,37 @@
       "caption": "俯看浅色圆场，边沿投影接近椭圆，孤立人影能用来估计场地尺度。",
       "width": 960,
       "height": 720,
-      "sha256": "654d969faf722e705e5fd6a79d29e0d7f81dd58dd8805cea2f232fc0421584d0"
+      "sha256": "654d969faf722e705e5fd6a79d29e0d7f81dd58dd8805cea2f232fc0421584d0",
+      "regions": [
+        {
+          "box": [
+            347,
+            481,
+            642,
+            550
+          ],
+          "name": "圆场压边石接头",
+          "look": "浅色圆边分段相接，中央两处尖形暗口切在边石上，外侧另有铺面。",
+          "term": "Epidaurus orchestra segmented curb",
+          "rounds": [
+            "D1"
+          ]
+        },
+        {
+          "box": [
+            51,
+            399,
+            204,
+            471
+          ],
+          "name": "跨沟石板暗口",
+          "look": "圆场左侧窄板横向接到圆边，板下留一道扁暗口，旁侧铺石接续。",
+          "term": "Epidaurus orchestra drain cover",
+          "rounds": [
+            "D1"
+          ]
+        }
+      ]
     },
     {
       "id": "I11",

@@ -16,7 +16,7 @@
   },
   {
     "round": 2,
-    "query": "Tunnel View El Capitan Half Dome skyline",
+    "query": "Tunnel View El Capitan Half Dome skyline · 半穹顶 顶缘 陡壁 缓坡",
     "goal": "辨认左崖转角和远处峰顶被云切掉的部位",
     "images": [
       "I07",
@@ -31,7 +31,7 @@
   },
   {
     "round": 3,
-    "query": "Bridalveil Fall May wind spray lip",
+    "query": "Bridalveil Fall May wind spray lip · 新娘面纱瀑布 瀑口 岩唇 / 新娘面纱瀑布 水芯 飘雾",
     "goal": "沿右侧落差分开上段水带与下段飘雾",
     "images": [
       "I13",
@@ -46,7 +46,7 @@
   },
   {
     "round": 4,
-    "query": "Yosemite rain wet granite pine haze",
+    "query": "Yosemite rain wet granite pine haze · 针叶树 冠尖 枝层 透光",
     "goal": "区分湿岩暗斑、针叶林颗粒和空气透视",
     "images": [
       "I12",

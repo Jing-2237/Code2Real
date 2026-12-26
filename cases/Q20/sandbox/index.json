@@ -7,7 +7,24 @@
       "width": 960,
       "height": 1264,
       "sha256": "7a1a6fa76f167cd53bb64a714f0c685721ec9ea3d0a4bdcc3560d1e28bb9c3ec",
-      "kind": "馆藏模型"
+      "kind": "馆藏模型",
+      "regions": [
+        {
+          "box": [
+            289,
+            797,
+            414,
+            956
+          ],
+          "name": "木桩穿套环",
+          "look": "深色圆桩从浅色椭圆环中央穿过，环前沿盖住桩身，环侧有小横支。",
+          "term": "IGB-40 anello guida palo",
+          "rounds": [
+            "C2",
+            "D4"
+          ]
+        }
+      ]
     },
     {
       "id": "I02",
@@ -16,7 +33,55 @@
       "width": 960,
       "height": 1444,
       "sha256": "871676f0d9c7e420649e83134b42f3ad8d1e03812ad25eaa389cce7b5e97ee33",
-      "kind": "夹头放大"
+      "kind": "夹头放大",
+      "regions": [
+        {
+          "box": [
+            408,
+            433,
+            569,
+            641
+          ],
+          "name": "夹臂枢钉与咬口",
+          "look": "锤顶浅木件两侧各有暗臂与亮边圆钉，上端内侧夹着中央小件，下臂弯向两旁。",
+          "term": "IGB-40 battipalo pinza perni",
+          "rounds": [
+            "B4",
+            "C4",
+            "D1"
+          ]
+        },
+        {
+          "box": [
+            395,
+            83,
+            574,
+            256
+          ],
+          "name": "小绳轮中心槽",
+          "look": "横轴穿过两立柱间的小轮，浅绳从两片较深侧缘之间竖直垂下。",
+          "term": "IGB-40 carrucola gola fune",
+          "rounds": [
+            "B4",
+            "C4"
+          ]
+        },
+        {
+          "box": [
+            385,
+            873,
+            594,
+            1055
+          ],
+          "name": "锤箍与导向耳",
+          "look": "筒身下箍贴合弧面，两侧有短方耳抵近导轨。箍下木体才开始收细。",
+          "term": "battipalo maglio cerchiatura guide",
+          "rounds": [
+            "B2",
+            "C4"
+          ]
+        }
+      ]
     },
     {
       "id": "I03",
@@ -34,7 +99,25 @@
       "width": 960,
       "height": 638,
       "sha256": "5ab50b9764af4557030864d2382f93c54524f6a420a0201d02e0555e31ce4a1c",
-      "kind": "轴套近照"
+      "kind": "轴套近照",
+      "regions": [
+        {
+          "box": [
+            428,
+            239,
+            648,
+            399
+          ],
+          "name": "绳卷边缘与木轴",
+          "look": "白绳紧绕在木轴的后段，前方有木齿片遮住第一段绳卷。此图仅供卷绳接触关系参考。",
+          "term": "argano fune avvolta tamburo",
+          "rounds": [
+            "B3",
+            "C3",
+            "D3"
+          ]
+        }
+      ]
     },
     {
       "id": "I05",

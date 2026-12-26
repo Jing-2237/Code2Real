@@ -16,7 +16,7 @@
   },
   {
     "round": 2,
-    "query": "Pantheon cupola 五环凹格 仰视透视",
+    "query": "Pantheon cupola 五环凹格 仰视透视 · 万神殿穹脚檐口线脚",
     "goal": "沿穹面递减格宽，校正偏轴天窗口形",
     "images": [
       "I02",
@@ -31,7 +31,7 @@
   },
   {
     "round": 3,
-    "query": "Pantheon oculus winter light 格内阴影",
+    "query": "Pantheon oculus winter light 格内阴影 · 穹顶凹格退台受光",
     "goal": "让同一束光跨过凹格深浅面，保留暗边",
     "images": [
       "I08",

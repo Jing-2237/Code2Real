@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 from PIL import Image
 from sandbox import CASES, ROOT, Sandbox, dump, read
 from experiment import CONDITIONS, packet
-from score import form, score
+from score import form, score, micro_form, micro_score
 from build_review import page
 
 
@@ -77,12 +77,44 @@ def references(folder, rows, prefix, known, public, stats):
     return source
 
 
+def micro_check(box, stats):
+    q = box.id
+    rows = read(ROOT / "evaluation" / q / "micro.json")
+    check(len(rows) >= 5, q + " 细部资料不足")
+    check(len(set(row["term"] for row in rows)) == len(rows), q + " 检索词重复")
+    stats["micro_checks"] += len(rows)
+    stats["micro_images"] += len(set(row["image"] for row in rows))
+    expected = {}
+    for j, item in enumerate(rows, 1):
+        i = item["image"]
+        img = box.images[i]
+        x, y, right, bottom = item["box"]
+        check(item["id"] == f"M{j:02}" and all(item[k].strip() for k in ("look", "draw", "check", "name", "term")), q)
+        check(all(type(v) is int for v in item["box"]) and
+              0 <= x < right <= img["width"] and 0 <= y < bottom <= img["height"], q + i)
+        check(box.search(item["term"], 1)["images"][0]["id"] == i, q + i + " 检索错位")
+        region = {k: item[k] for k in ("name", "term", "box", "look")}
+        check(dict(region, rounds=item["rounds"]) in img["regions"], q + i + " 图注不同步")
+        if not item["rounds"]:
+            stats["micro_search_only"] += 1
+        for tag in item["rounds"]:
+            check(tag != "B1" and tag[0] in "BCD" and 1 <= int(tag[1:]) <= box.task["rounds"], q + tag)
+            expected.setdefault(tag, {}).setdefault(i, []).append(region)
+    ballot = micro_form(q)
+    for item in ballot["micro"]:
+        item["score"] = 1
+    result = micro_score(q, ballot)
+    check(result["micro_percent"] == result["coverage_percent"] == 100, q)
+    return expected
+
+
 def validate_case(meta, public, known, stats, temp):
     q = meta["id"]
     box = Sandbox(q)
     n = box.task["rounds"]
     folder = box.folder
     ev = ROOT / "evaluation" / q
+    regions = micro_check(box, stats)
     rubric = read(ev / "rubric.json")
     holdout = rubric["holdout"]
     check(3 <= n <= 5 and meta["rounds"] == n, q)
@@ -115,7 +147,7 @@ def validate_case(meta, public, known, stats, temp):
     check(packet(box, "text", 1)["images"] == [], q)
     baseline = packet(box, "images", 1)
     check(len(baseline["images"]) == 3 and not baseline["texts"] and
-          all("caption" not in r for r in baseline["images"]), q)
+          all("caption" not in r and "regions" not in r for r in baseline["images"]), q)
     for s in "BCD":
         plan = read(folder / "sandbox" / (s + ".json"))
         check(len(plan) == n, q)
@@ -129,6 +161,11 @@ def validate_case(meta, public, known, stats, temp):
             for key in stage["images"] + stage["texts"]:
                 check(tag in refs["round_candidates"][key], q + tag + key)
             data = box.replay(s, r)
+            actual = {i["id"]: i["regions"] for i in data["images"] if "regions" in i}
+            check(actual == regions.get(tag, {}), q + tag + " 局部越界或遗漏")
+            if actual:
+                stats["micro_rounds"] += 1
+                stats["micro_returns"] += sum(len(v) for v in actual.values())
             check("goal" not in data and data["prompt"] == box.task["prompt"]["zh"], q + tag)
             for mode in "012":
                 p = packet(box, s + mode, r)
@@ -184,6 +221,7 @@ def main():
             if args.render:
                 render_check(box, stats)
     check(stats["rounds"] == 231 and stats["checks"] == 363, "总数不符")
+    check(stats["micro_checks"] == 117 and stats["micro_images"] == 83, "微小结构数量不符")
     check(stats["planned_coder_calls"] == 291, "代码轮次数量不符")
     check((stats["planned_renders"], stats["planned_draw"], stats["planned_overlay"]) ==
           (733, 120, 171), "逐轮渲染或叠线次数不符")

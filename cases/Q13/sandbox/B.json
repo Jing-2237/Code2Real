@@ -16,7 +16,7 @@
   },
   {
     "round": 2,
-    "query": "Armstrong training suit leaning over MESA",
+    "query": "Armstrong training suit leaning over MESA · 阿波罗 训练样品箱 圆角 盖缝 / 阿波罗训练 头盔 面罩 顶灯倒影",
     "goal": "缩小到头盔朝向、肩肘弯曲和台面高度",
     "images": [
       "I11",
@@ -31,7 +31,7 @@
   },
   {
     "round": 3,
-    "query": "Apollo sample return container lid latch",
+    "query": "Apollo sample return container lid latch · 月样返回箱 搭扣 横轴 弹簧",
     "goal": "分清合盖与扣紧两个动作，找右扣相对箱角的位置",
     "images": [
       "I23",
@@ -46,7 +46,7 @@
   },
   {
     "round": 4,
-    "query": "Apollo EVA glove latch close-up",
+    "query": "Apollo EVA glove latch close-up · A7L 手套 指节 屈曲褶 / 阿姆斯特朗 手套 腕口 接环",
     "goal": "落实手套压住扣件的边缘和头盔反射",
     "images": [
       "I22",

@@ -16,7 +16,7 @@
   },
   {
     "round": 2,
-    "query": "Battipalo montanti guide anello palo",
+    "query": "Battipalo montanti guide anello palo · battipalo maglio cerchiatura guide",
     "goal": "分清双导轨间距、桩环和锤桩中轴",
     "images": [
       "I02",
@@ -31,7 +31,7 @@
   },
   {
     "round": 3,
-    "query": "argano ruota dentata fune carrucola",
+    "query": "argano ruota dentata fune carrucola · argano fune avvolta tamburo",
     "goal": "沿绳从卷筒追到顶轮再下行至锤夹",
     "images": [
       "I04",
@@ -46,7 +46,7 @@
   },
   {
     "round": 4,
-    "query": "battipalo molletta sgancio maglio",
+    "query": "battipalo molletta sgancio maglio · IGB-40 battipalo pinza perni / IGB-40 carrucola gola fune",
     "goal": "核实夹具仍在闭合、绳索受力，辨出金属边",
     "images": [
       "I02",

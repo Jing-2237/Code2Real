@@ -44,6 +44,10 @@ def packet(box, condition, step, lang="zh"):
                 previous_render_round=step - 1 if step > 1 else None,
                 renderer_input=renderer_input, render_required=True,
                 instruction=" ".join(filter(None, [route, INPUTS[lang][action], PHOTO[lang]])))
+    if any(i.get("regions") for i in data["images"]):
+        data["instruction"] += " " + (
+            "regions 的框只定位参考照片上的证据。按成片机位和真实可见尺度还原接点与遮挡，细到无法分辨的结构仅保留明暗节奏，不画框。"
+            if lang == "zh" else "Region boxes locate evidence in reference photos. Respect visibility, junctions and occlusion in the target view. Merge unresolved details into tonal variations. Never render a box.")
     if action in ("draw", "overlay"):
         rules = read(ROOT / "protocol.json")
         brief = rules["brief" if action == "draw" else "overlay_brief"][lang]
