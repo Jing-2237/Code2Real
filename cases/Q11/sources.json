@@ -1,0 +1,565 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "PlasticTV",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Macaca_thibetana.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Macaca_thibetana.jpg",
+      "date": "2006-06-10",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Macaca_thibetana.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "No machine-readable author provided. Janekvorik~commonswiki assumed (based on copyright claims).",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Macaca_thibetana_Groupe.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Macaca_thibetana_Groupe.jpg",
+      "date": "20 February 2007 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/Macaca_thibetana_Groupe.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "Truthven",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Emei_shan_baby_macaque.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Emei_shan_baby_macaque.JPG/960px-Emei_shan_baby_macaque.JPG",
+      "date": "2006-10-30",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Emei_shan_baby_macaque.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "Matt Ryall on Flickr",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Macaca_thibetana_Emei_Shan3.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Macaca_thibetana_Emei_Shan3.jpg/960px-Macaca_thibetana_Emei_Shan3.jpg",
+      "date": "2009-06-08",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Macaca_thibetana_Emei_Shan3.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "Popolon",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Emei_shan.jinding.Old_Tibetan_macaque.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Emei_shan.jinding.Old_Tibetan_macaque.jpg/960px-Emei_shan.jinding.Old_Tibetan_macaque.jpg",
+      "date": "2014-04-09 12:17:01",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Emei_shan.jinding.Old_Tibetan_macaque.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Jmhullot",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Young_Tibetan_Macaque.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Young_Tibetan_Macaque.jpg/960px-Young_Tibetan_Macaque.jpg",
+      "date": "2015-04-22 10:38:11",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Young_Tibetan_Macaque.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Jmhullot",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Female_Tibetan_Macaque.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Female_Tibetan_Macaque.jpg/960px-Female_Tibetan_Macaque.jpg",
+      "date": "2015-04-22 08:37:26",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/63/Female_Tibetan_Macaque.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "Tiger@西北",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD_%E9%BB%84%E5%B1%B1_-_%E7%8C%B4%E5%AD%90%E8%A7%82%E6%B5%B7_Mount._Huangshan_-_The_monkey_watching_sea_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%E5%AE%89%E5%BE%BD_%E9%BB%84%E5%B1%B1_-_%E7%8C%B4%E5%AD%90%E8%A7%82%E6%B5%B7_Mount._Huangshan_-_The_monkey_watching_sea_-_panoramio.jpg/960px-%E5%AE%89%E5%BE%BD_%E9%BB%84%E5%B1%B1_-_%E7%8C%B4%E5%AD%90%E8%A7%82%E6%B5%B7_Mount._Huangshan_-_The_monkey_watching_sea_-_panoramio.jpg",
+      "date": "Taken on 9 June 2007",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E5%AE%89%E5%BE%BD_%E9%BB%84%E5%B1%B1_-_%E7%8C%B4%E5%AD%90%E8%A7%82%E6%B5%B7_Mount._Huangshan_-_The_monkey_watching_sea_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "Nicolascornet",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20160422_CHINA_1321.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/20160422_CHINA_1321.jpg/960px-20160422_CHINA_1321.jpg",
+      "date": "2016-04-22",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/20160422_CHINA_1321.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "steve b",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Macaca_thibetana_518670177.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Macaca_thibetana_518670177.jpg/960px-Macaca_thibetana_518670177.jpg",
+      "date": "2025-06-09",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Macaca_thibetana_518670177.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "steve b",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Macaca_thibetana_518669994.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Macaca_thibetana_518669994.jpg/960px-Macaca_thibetana_518669994.jpg",
+      "date": "2025-06-09",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Macaca_thibetana_518669994.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20250514_Emeishan.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/20250514_Emeishan.jpg/960px-20250514_Emeishan.jpg",
+      "date": "2025-05-14 08:06:28",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/20250514_Emeishan.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "Mätes II.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Huangshan_2008-09-06_IMG_2961.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Huangshan_2008-09-06_IMG_2961.jpg/960px-Huangshan_2008-09-06_IMG_2961.jpg",
+      "date": "2008-09-06",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Huangshan_2008-09-06_IMG_2961.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "Mätes II.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Huang_Shan_2008-09-05_IMG_2922.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Huang_Shan_2008-09-05_IMG_2922.jpg/960px-Huang_Shan_2008-09-05_IMG_2922.jpg",
+      "date": "2008-09-05",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Huang_Shan_2008-09-05_IMG_2922.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "andreaqi / Andrew Ciceri",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Huangshan_pic_1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Huangshan_pic_1.jpg/960px-Huangshan_pic_1.jpg",
+      "date": "2008-07-03",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Huangshan_pic_1.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "eviltomthai",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Huangshan_pic_6.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Huangshan_pic_6.jpg/960px-Huangshan_pic_6.jpg",
+      "date": "2009-09-28",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Huangshan_pic_6.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "Arne Hückelheim",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:HuangShanClifftopLoneTree.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/HuangShanClifftopLoneTree.JPG/960px-HuangShanClifftopLoneTree.JPG",
+      "date": "2009-09-23 14:59:32",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/HuangShanClifftopLoneTree.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "Carlos Adampol Galindo from DF, México",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:El_parque_nacional_de_HuangShan._Un_espectacular_paisaje_de_monta%C3%B1as_rocosas_por_encima_de_las_nubes._(15732624395).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/El_parque_nacional_de_HuangShan._Un_espectacular_paisaje_de_monta%C3%B1as_rocosas_por_encima_de_las_nubes._%2815732624395%29.jpg/960px-El_parque_nacional_de_HuangShan._Un_espectacular_paisaje_de_monta%C3%B1as_rocosas_por_encima_de_las_nubes._%2815732624395%29.jpg",
+      "date": "Taken on 6 October 2014, 07:21",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/El_parque_nacional_de_HuangShan._Un_espectacular_paisaje_de_monta%C3%B1as_rocosas_por_encima_de_las_nubes._%2815732624395%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "dengzheng-yu",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%BB%84%E5%B1%B1%E4%BA%91%E6%B6%8C1_-_panoramio.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%E9%BB%84%E5%B1%B1%E4%BA%91%E6%B6%8C1_-_panoramio.jpg",
+      "date": "Taken on 2 October 2007",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%E9%BB%84%E5%B1%B1%E4%BA%91%E6%B6%8C1_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "dengzheng-yu",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%BB%84%E5%B1%B1%E4%BA%91%E6%B6%8C2_-_panoramio.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/%E9%BB%84%E5%B1%B1%E4%BA%91%E6%B6%8C2_-_panoramio.jpg",
+      "date": "Taken on 2 October 2007",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/%E9%BB%84%E5%B1%B1%E4%BA%91%E6%B6%8C2_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "江上清风1961",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%BB%84%E5%B1%B1%E5%A5%87%E6%9D%BE-%E8%92%B2%E5%9B%A2%E6%9D%BE_-_panoramio_(1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%E9%BB%84%E5%B1%B1%E5%A5%87%E6%9D%BE-%E8%92%B2%E5%9B%A2%E6%9D%BE_-_panoramio_%281%29.jpg/960px-%E9%BB%84%E5%B1%B1%E5%A5%87%E6%9D%BE-%E8%92%B2%E5%9B%A2%E6%9D%BE_-_panoramio_%281%29.jpg",
+      "date": "Taken on 18 October 2010",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E9%BB%84%E5%B1%B1%E5%A5%87%E6%9D%BE-%E8%92%B2%E5%9B%A2%E6%9D%BE_-_panoramio_%281%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "江上清风1961",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%80%81%E5%AE%A2%E6%9D%BE_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%E9%80%81%E5%AE%A2%E6%9D%BE_-_panoramio.jpg/960px-%E9%80%81%E5%AE%A2%E6%9D%BE_-_panoramio.jpg",
+      "date": "Taken on 18 October 2010",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/%E9%80%81%E5%AE%A2%E6%9D%BE_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "Dr. Hans-Günter Wagner",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Huangshan_in_Winter_(30670158101).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Huangshan_in_Winter_%2830670158101%29.jpg/960px-Huangshan_in_Winter_%2830670158101%29.jpg",
+      "date": "2016-11-03 19:29",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Huangshan_in_Winter_%2830670158101%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "梦如蝶",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%EF%BC%8C%E9%BB%84%E5%B1%B15.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/%E5%AE%89%E5%BE%BD%EF%BC%8C%E9%BB%84%E5%B1%B15.jpg",
+      "date": "2013-09-11 09:32:41",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/%E5%AE%89%E5%BE%BD%EF%BC%8C%E9%BB%84%E5%B1%B15.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I25",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Huangshan_%E9%BB%84%E5%B1%B1_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Huangshan_%E9%BB%84%E5%B1%B1_-_panoramio.jpg/960px-Huangshan_%E9%BB%84%E5%B1%B1_-_panoramio.jpg",
+      "date": "Taken on 10 April 2002",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/Huangshan_%E9%BB%84%E5%B1%B1_-_panoramio.jpg",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S2": {
+      "label": "新华网 · 黄山云海",
+      "url": "https://www.news.cn/travel/20240214/91e485310b87446da38ac611aca49188/c.html"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "V",
+    "T02": "S2",
+    "T03": "S2",
+    "T04": "S2",
+    "T05": "S2",
+    "T06": "V",
+    "T07": "V",
+    "T08": "V",
+    "T09": "V",
+    "T10": "G",
+    "T11": "V",
+    "T12": "G",
+    "T13": "G",
+    "T14": "V",
+    "T15": "V",
+    "T16": "V",
+    "T17": "G",
+    "T18": "V",
+    "T19": "G",
+    "T20": "G",
+    "T21": "P",
+    "T22": "P",
+    "T23": "V",
+    "T24": "V"
+  },
+  "detail_evidence": {
+    "T23": [
+      "I01",
+      "I05",
+      "I10"
+    ],
+    "T24": [
+      "I08",
+      "I17"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "T02": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "T03": [
+      "B2",
+      "B3",
+      "C2",
+      "D3"
+    ],
+    "T04": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "T05": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T06": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "T07": [
+      "B1",
+      "C1",
+      "C2",
+      "D3"
+    ],
+    "T08": [
+      "B1",
+      "C2",
+      "D2"
+    ],
+    "T09": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T10": [
+      "B1",
+      "C2",
+      "C3",
+      "D2"
+    ],
+    "T11": [
+      "B2",
+      "C3",
+      "D1",
+      "D2"
+    ],
+    "T12": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "T13": [
+      "B2",
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T14": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T15": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T16": [
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "T17": [
+      "B2",
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "T18": [
+      "B3",
+      "C2",
+      "D3"
+    ],
+    "T19": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "T20": [
+      "B3",
+      "D1",
+      "D3"
+    ],
+    "T21": [
+      "B1",
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "T22": [
+      "B1",
+      "C1",
+      "C2",
+      "D3"
+    ],
+    "I01": [
+      "B3",
+      "D1"
+    ],
+    "I02": [
+      "C3",
+      "D2"
+    ],
+    "I03": [
+      "C3",
+      "D2"
+    ],
+    "I04": [
+      "B2",
+      "C3",
+      "D1",
+      "D2"
+    ],
+    "I05": [
+      "B3",
+      "D1"
+    ],
+    "I06": [
+      "B3",
+      "D2"
+    ],
+    "I07": [
+      "B2",
+      "D1"
+    ],
+    "I08": [
+      "B1",
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "I09": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "I10": [
+      "B3",
+      "D1"
+    ],
+    "I11": [
+      "B3",
+      "D2"
+    ],
+    "I12": [
+      "B1",
+      "C3"
+    ],
+    "I13": [
+      "C1",
+      "D3"
+    ],
+    "I14": [
+      "B1",
+      "C1",
+      "C2"
+    ],
+    "I15": [
+      "C1",
+      "D3"
+    ],
+    "I16": [
+      "C1",
+      "D3"
+    ],
+    "I17": [
+      "B2",
+      "C2"
+    ],
+    "I18": [
+      "B1",
+      "C1"
+    ],
+    "I19": [
+      "C2",
+      "D2"
+    ],
+    "I20": [
+      "C1",
+      "D3"
+    ],
+    "I21": [
+      "C2",
+      "D2"
+    ],
+    "I22": [
+      "C2",
+      "D2"
+    ],
+    "I23": [
+      "B2",
+      "C1"
+    ],
+    "I24": [
+      "B1",
+      "C2",
+      "D2"
+    ],
+    "I25": [
+      "B3",
+      "D3"
+    ],
+    "T23": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T24": [
+      "B2",
+      "C2",
+      "D3"
+    ]
+  }
+}

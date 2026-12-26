@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Sydney Harbour Bridge eastern elevation 北岸",
+    "goal": "先立远岸、桥面和拱形钢结构",
+    "images": [
+      "I10",
+      "I22",
+      "I08"
+    ],
+    "texts": [
+      "T24",
+      "T09",
+      "T10"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "Opera House podium Bennelong Point",
+    "goal": "把基座、岸墙和整组壳顶放到桥前",
+    "images": [
+      "I11",
+      "I29",
+      "I20"
+    ],
+    "texts": [
+      "T23",
+      "T06",
+      "T08"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Farm Cove morning ripples 岸线倒影",
+    "goal": "加近湾水面，分开桥与屋顶的反光",
+    "images": [
+      "I18",
+      "I25",
+      "I12"
+    ],
+    "texts": [
+      "T18",
+      "T03",
+      "T22"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "Sydney Harbour motor launch wake",
+    "goal": "叠加右行小艇，尾波覆盖部分反光",
+    "images": [
+      "I26",
+      "I24",
+      "I27"
+    ],
+    "texts": [
+      "T19",
+      "T20",
+      "T21"
+    ]
+  }
+]

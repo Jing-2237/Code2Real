@@ -1,0 +1,43 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20250521_Liziba_Zhan_(174010).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/20250521_Liziba_Zhan_%28174010%29.jpg/960px-20250521_Liziba_Zhan_%28174010%29.jpg",
+      "date": "2025-05-21 17:40:10",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/66/20250521_Liziba_Zhan_%28174010%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "Junyi Lou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Liziba_Station_with_LED_under_construction.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Liziba_Station_with_LED_under_construction.jpg/960px-Liziba_Station_with_LED_under_construction.jpg",
+      "date": "2020-05-06 12:01:05",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Liziba_Station_with_LED_under_construction.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "重庆轨交18",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E5%AD%90%E5%9D%9D3.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/%E6%9D%8E%E5%AD%90%E5%9D%9D3.jpg/960px-%E6%9D%8E%E5%AD%90%E5%9D%9D3.jpg",
+      "date": "13 April 2026 (according to Exif data)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/17/%E6%9D%8E%E5%AD%90%E5%9D%9D3.jpg",
+      "scope": "public"
+    }
+  ],
+  "further_reading": {
+    "S1": {
+      "label": "重庆市政府 · 2024 沿线实景",
+      "url": "https://cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/ggwh/ly/zxdt/202408/t20240826_13556747.html"
+    }
+  }
+}

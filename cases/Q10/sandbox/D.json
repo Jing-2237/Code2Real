@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Sydney Opera House roof silhouette 东面",
+    "goal": "先画识别度最高的几片壳顶",
+    "images": [
+      "I16",
+      "I11",
+      "I29"
+    ],
+    "texts": [
+      "T23",
+      "T12",
+      "T06"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "歌剧院 临水基座 玻璃幕墙 东侧",
+    "goal": "接入下部玻璃和岸墙，确定水线",
+    "images": [
+      "I15",
+      "I17",
+      "I20"
+    ],
+    "texts": [
+      "T07",
+      "T08",
+      "T18"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Fleet Steps Bridge Opera House alignment",
+    "goal": "从屋顶反查远桥高度和桥拱露出范围",
+    "images": [
+      "I06",
+      "I01",
+      "I02"
+    ],
+    "texts": [
+      "T24",
+      "T01",
+      "T09"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "Farm Cove small launch bow wave",
+    "goal": "向近处展开水面，用艇身和尾流交代方向",
+    "images": [
+      "I26",
+      "I24",
+      "I18"
+    ],
+    "texts": [
+      "T21",
+      "T22",
+      "T17"
+    ]
+  }
+]

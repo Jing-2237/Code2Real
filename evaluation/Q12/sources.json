@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Rennett Stowe from USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Classic_yosemite_valley_(5830287760).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Classic_yosemite_valley_%285830287760%29.jpg/960px-Classic_yosemite_valley_%285830287760%29.jpg",
+      "date": "2011-06-06 18:33",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/81/Classic_yosemite_valley_%285830287760%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "Arian Zwegers",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park,_El_Capitan,_Half_Dome,_and_Bridalveil_Fall,_from_Tunnel_View_(7882617076).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Yosemite_National_Park%2C_El_Capitan%2C_Half_Dome%2C_and_Bridalveil_Fall%2C_from_Tunnel_View_%287882617076%29.jpg/960px-Yosemite_National_Park%2C_El_Capitan%2C_Half_Dome%2C_and_Bridalveil_Fall%2C_from_Tunnel_View_%287882617076%29.jpg",
+      "date": "2012-05-17 15:44",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Yosemite_National_Park%2C_El_Capitan%2C_Half_Dome%2C_and_Bridalveil_Fall%2C_from_Tunnel_View_%287882617076%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "Rachot Moragraan",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tunnel_View_Vista_Point.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Tunnel_View_Vista_Point.jpg/960px-Tunnel_View_Vista_Point.jpg",
+      "date": "2013-04-10",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Tunnel_View_Vista_Point.jpg",
+      "scope": "public"
+    }
+  ]
+}

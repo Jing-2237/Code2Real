@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Bridalveil Fall cataract rock lip",
+    "goal": "先定右侧瀑口、水带与贴崖飘雾",
+    "images": [
+      "I21",
+      "I14",
+      "I20"
+    ],
+    "texts": [
+      "T23",
+      "T12",
+      "T14"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "Cathedral Rocks waterfall cliff profile",
+    "goal": "从瀑口向上和两侧接起所在崖壁",
+    "images": [
+      "I13",
+      "I22",
+      "I10"
+    ],
+    "texts": [
+      "T16",
+      "T13",
+      "T05"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Tunnel View cross valley sightline",
+    "goal": "跨到对面酋长岩，向纵深定位半穹顶",
+    "images": [
+      "I01",
+      "I26",
+      "I06"
+    ],
+    "texts": [
+      "T01",
+      "T11",
+      "T08"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "Yosemite Valley low clouds pine canopy",
+    "goal": "补谷底林海和分层低云，控制远峰露出量",
+    "images": [
+      "I09",
+      "I03",
+      "I18"
+    ],
+    "texts": [
+      "T24",
+      "T17",
+      "T21"
+    ]
+  }
+]

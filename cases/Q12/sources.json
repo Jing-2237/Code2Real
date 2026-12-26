@@ -1,0 +1,622 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Kyle D (talk · contribs)Sharpened by Eeekster (talk · contribs)",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Sharpened-yosemite-valley-100_1325.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Sharpened-yosemite-valley-100_1325.JPG/960px-Sharpened-yosemite-valley-100_1325.JPG",
+      "date": "12 November 2007 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sharpened-yosemite-valley-100_1325.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "sebi ryffel from Los Angeles",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_mountains.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Yosemite_mountains.jpg/960px-Yosemite_mountains.jpg",
+      "date": "2009-03-17 17:13",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Yosemite_mountains.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "l0da_ralta",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park_valley,_CA,_USA_(9537076198).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Yosemite_National_Park_valley%2C_CA%2C_USA_%289537076198%29.jpg/960px-Yosemite_National_Park_valley%2C_CA%2C_USA_%289537076198%29.jpg",
+      "date": "2011-10-10 14:16",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/92/Yosemite_National_Park_valley%2C_CA%2C_USA_%289537076198%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "Davide D'Amico from London, United Kingdom",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_from_the_Tunnel_-_Yosemite_Park_(19586003479).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/View_from_the_Tunnel_-_Yosemite_Park_%2819586003479%29.jpg/960px-View_from_the_Tunnel_-_Yosemite_Park_%2819586003479%29.jpg",
+      "date": "2015-07-16 18:43",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5e/View_from_the_Tunnel_-_Yosemite_Park_%2819586003479%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "Roman Eugeniusz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:California,USA._-_panoramio_(3).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/California%2CUSA._-_panoramio_%283%29.jpg/960px-California%2CUSA._-_panoramio_%283%29.jpg",
+      "date": "1 August 2011 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/California%2CUSA._-_panoramio_%283%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_Nationalpark_Tunnel_View_IMG_20180412_104547.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Yosemite_Nationalpark_Tunnel_View_IMG_20180412_104547.jpg/960px-Yosemite_Nationalpark_Tunnel_View_IMG_20180412_104547.jpg",
+      "date": "Taken on 12 April 2018, 10:45:48",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Yosemite_Nationalpark_Tunnel_View_IMG_20180412_104547.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_Nationalpark_Tunnel_View_IMG_20180412_104904.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Yosemite_Nationalpark_Tunnel_View_IMG_20180412_104904.jpg/960px-Yosemite_Nationalpark_Tunnel_View_IMG_20180412_104904.jpg",
+      "date": "Taken on 12 April 2018, 10:49:05",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/23/Yosemite_Nationalpark_Tunnel_View_IMG_20180412_104904.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "Sebastien Gabriel",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park_Unsplash.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Yosemite_National_Park_Unsplash.jpg/960px-Yosemite_National_Park_Unsplash.jpg",
+      "date": "2016-04-27",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/20/Yosemite_National_Park_Unsplash.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "Alexey Komarov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park_2019-09-16-10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Yosemite_National_Park_2019-09-16-10.jpg/960px-Yosemite_National_Park_2019-09-16-10.jpg",
+      "date": "Taken on 16 September 2019, 18:45:42",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Yosemite_National_Park_2019-09-16-10.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "G. Lamar",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_View_at_Tunnel_View_(49548697971).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/The_View_at_Tunnel_View_%2849548697971%29.jpg/960px-The_View_at_Tunnel_View_%2849548697971%29.jpg",
+      "date": "2019-05-20 14:35",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/The_View_at_Tunnel_View_%2849548697971%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "Hannes Flo from Austria",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tunnel_View_(52245507121).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Tunnel_View_%2852245507121%29.jpg/960px-Tunnel_View_%2852245507121%29.jpg",
+      "date": "2019-08-28 19:34",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Tunnel_View_%2852245507121%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "Sergiy Galyonkin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fog_in_Yosemite_Valley_-_3-2023.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Fog_in_Yosemite_Valley_-_3-2023.jpg/960px-Fog_in_Yosemite_Valley_-_3-2023.jpg",
+      "date": "Taken on 23 March 2023, 16:54",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Fog_in_Yosemite_Valley_-_3-2023.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "Walter Siegmund (talk · contribs)",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Bridalveil_Falls_08183.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bridalveil_Falls_08183.JPG/960px-Bridalveil_Falls_08183.JPG",
+      "date": "Taken on 10 May 2006",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/02/Bridalveil_Falls_08183.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "Daniel Mayer (talk · contribs)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Bridalveil_Fall_Base.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Bridalveil_Fall_Base.jpg",
+      "date": "Taken on 20 May 2002",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/da/Bridalveil_Fall_Base.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "deror_avi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bridalveil_Fall_IMG_4274.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bridalveil_Fall_IMG_4274.JPG/960px-Bridalveil_Fall_IMG_4274.JPG",
+      "date": "2010-09-30",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bridalveil_Fall_IMG_4274.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "deror_avi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:A_view_from_Tunnel_View_IMG_4246.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/A_view_from_Tunnel_View_IMG_4246.JPG/960px-A_view_from_Tunnel_View_IMG_4246.JPG",
+      "date": "2010-09-30",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/19/A_view_from_Tunnel_View_IMG_4246.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "Photo taken November 2004 by (WT/en) Daniel Mayer (All images I own the copyright to can be used by Wikitravel under terms of either the GNU FDL or CC/Att-SA.",
+      "license": "CC BY-SA 1.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_Tunnel_View_in_November_2004.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Yosemite_Tunnel_View_in_November_2004.jpg",
+      "date": "9 December 2006 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/24/Yosemite_Tunnel_View_in_November_2004.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "Samartur",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tunnel_View.jpeg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tunnel_View.jpeg/960px-Tunnel_View.jpeg",
+      "date": "2014-05-19 11:02:06",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Tunnel_View.jpeg",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "Samartur",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Late_evening_at_Tunnel_View.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Late_evening_at_Tunnel_View.jpg/960px-Late_evening_at_Tunnel_View.jpg",
+      "date": "2014-05-25 12:59:33",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Late_evening_at_Tunnel_View.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "Lilyviolet",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bridalveil_Falls.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Bridalveil_Falls.jpg/960px-Bridalveil_Falls.jpg",
+      "date": "2019-07-22 12:31:25",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Bridalveil_Falls.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Bridalveil_Falls_(Yosemite_Valley,_Sierra_Nevada_Mountains,_California,_USA)_9_(19848610670).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Bridalveil_Falls_%28Yosemite_Valley%2C_Sierra_Nevada_Mountains%2C_California%2C_USA%29_9_%2819848610670%29.jpg/960px-Bridalveil_Falls_%28Yosemite_Valley%2C_Sierra_Nevada_Mountains%2C_California%2C_USA%29_9_%2819848610670%29.jpg",
+      "date": "2010-07-08 20:51",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Bridalveil_Falls_%28Yosemite_Valley%2C_Sierra_Nevada_Mountains%2C_California%2C_USA%29_9_%2819848610670%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "ryanwschwark",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park_-_1_of_1_(1).png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Yosemite_National_Park_-_1_of_1_%281%29.png/960px-Yosemite_National_Park_-_1_of_1_%281%29.png",
+      "date": "2025-06-07 13:02:30",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Yosemite_National_Park_-_1_of_1_%281%29.png",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "deror_avi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:A_view_from_Tunnel_View_IMG_4249.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/A_view_from_Tunnel_View_IMG_4249.JPG/960px-A_view_from_Tunnel_View_IMG_4249.JPG",
+      "date": "2010-09-30",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/A_view_from_Tunnel_View_IMG_4249.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "EditorASC",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:6209-265YosemteHalfDome.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/6209-265YosemteHalfDome.jpg/960px-6209-265YosemteHalfDome.jpg",
+      "date": "1962-09",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/6209-265YosemteHalfDome.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I25",
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park_20170304-5.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Yosemite_National_Park_20170304-5.jpg/960px-Yosemite_National_Park_20170304-5.jpg",
+      "date": "2017-03-05 04:56:40",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/50/Yosemite_National_Park_20170304-5.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I26",
+      "author": "Tuxyso",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_Half_Dome_from_Valley_2013.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Yosemite_Half_Dome_from_Valley_2013.jpg/960px-Yosemite_Half_Dome_from_Valley_2013.jpg",
+      "date": "2013-09-16 17:05:40",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Yosemite_Half_Dome_from_Valley_2013.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I27",
+      "author": "Will Langenberg wlangenberg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park,_United_States_(Unsplash_d9qdQiTB32Y).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Yosemite_National_Park%2C_United_States_%28Unsplash_d9qdQiTB32Y%29.jpg/960px-Yosemite_National_Park%2C_United_States_%28Unsplash_d9qdQiTB32Y%29.jpg",
+      "date": "2015-07-19",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Yosemite_National_Park%2C_United_States_%28Unsplash_d9qdQiTB32Y%29.jpg",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S1": {
+      "label": "美国国家公园管理局 · 观景方位",
+      "url": "https://www.nps.gov/yose/learn/nature/scenic-vistas.htm"
+    },
+    "S2": {
+      "label": "美国国家公园管理局 · 瀑布季节",
+      "url": "https://www.nps.gov/yose/planyourvisit/waterfalls.htm"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S1",
+    "T02": "S1",
+    "T03": "S2",
+    "T04": "S2",
+    "T05": "S2",
+    "T06": "V",
+    "T07": "V",
+    "T08": "V",
+    "T09": "V",
+    "T10": "V",
+    "T11": "P",
+    "T12": "V",
+    "T13": "V",
+    "T14": "G",
+    "T15": "G",
+    "T16": "G",
+    "T17": "V",
+    "T18": "V",
+    "T19": "G",
+    "T20": "G",
+    "T21": "G",
+    "T22": "P",
+    "T23": "V",
+    "T24": "V"
+  },
+  "detail_evidence": {
+    "T23": [
+      "I13",
+      "I14",
+      "I21"
+    ],
+    "T24": [
+      "I03",
+      "I08",
+      "I18"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "B2",
+      "C1",
+      "C2",
+      "D3"
+    ],
+    "T02": [
+      "B1",
+      "C2",
+      "C4",
+      "D3"
+    ],
+    "T03": [
+      "B1",
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T04": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T05": [
+      "B1",
+      "B3",
+      "C3",
+      "D1",
+      "D2"
+    ],
+    "T06": [
+      "B1",
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "T07": [
+      "B1",
+      "B2",
+      "C2",
+      "D2",
+      "D3"
+    ],
+    "T08": [
+      "B2",
+      "C1",
+      "D3"
+    ],
+    "T09": [
+      "B1",
+      "B2",
+      "C1",
+      "D3"
+    ],
+    "T10": [
+      "B2",
+      "C1",
+      "D4"
+    ],
+    "T11": [
+      "B1",
+      "B2",
+      "C1",
+      "D3"
+    ],
+    "T12": [
+      "B3",
+      "C3",
+      "D1",
+      "D2"
+    ],
+    "T13": [
+      "B3",
+      "C3",
+      "D1",
+      "D2"
+    ],
+    "T14": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T15": [
+      "B3",
+      "B4",
+      "C3",
+      "D1"
+    ],
+    "T16": [
+      "B1",
+      "C2",
+      "C3",
+      "D2"
+    ],
+    "T17": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "T18": [
+      "B2",
+      "B4",
+      "C2",
+      "C4",
+      "D3"
+    ],
+    "T19": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "T20": [
+      "B4",
+      "C1",
+      "C4",
+      "D4"
+    ],
+    "T21": [
+      "B1",
+      "C4",
+      "D4"
+    ],
+    "T22": [
+      "B3",
+      "C3",
+      "D1",
+      "D4"
+    ],
+    "I01": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "I02": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "I03": [
+      "C4",
+      "D4"
+    ],
+    "I04": [
+      "C4",
+      "B4",
+      "D4"
+    ],
+    "I05": [
+      "B4",
+      "C4"
+    ],
+    "I06": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "I07": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "I08": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "I09": [
+      "C1",
+      "D4"
+    ],
+    "I10": [
+      "B1",
+      "B3",
+      "D2"
+    ],
+    "I11": [
+      "B1",
+      "C4",
+      "D4"
+    ],
+    "I12": [
+      "B4",
+      "C1",
+      "D4"
+    ],
+    "I13": [
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "I14": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "I15": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "I16": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "I17": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "I18": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "I19": [
+      "C1",
+      "B2"
+    ],
+    "I20": [
+      "B3",
+      "D1"
+    ],
+    "I21": [
+      "C3",
+      "D1",
+      "B3"
+    ],
+    "I22": [
+      "B3",
+      "D2",
+      "C3"
+    ],
+    "I23": [
+      "C2",
+      "D3",
+      "B2"
+    ],
+    "I24": [
+      "C1",
+      "D4"
+    ],
+    "I25": [
+      "C2",
+      "B2"
+    ],
+    "I26": [
+      "B2",
+      "C1",
+      "D3"
+    ],
+    "I27": [
+      "B2",
+      "C1"
+    ],
+    "T23": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T24": [
+      "B4",
+      "C4",
+      "D4"
+    ]
+  }
+}

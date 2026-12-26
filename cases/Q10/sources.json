@@ -1,0 +1,647 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Gabi Mann at de.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_und_Harbour_Bridge.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Sydney_Opera_House_und_Harbour_Bridge.jpg",
+      "date": "27 June 2004 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Sydney_Opera_House_und_Harbour_Bridge.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "Tbattram",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:I_Only_Sing_for_Sydney.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/I_Only_Sing_for_Sydney.jpg",
+      "date": "2012-09-30 21:16:22",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/83/I_Only_Sing_for_Sydney.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "Bgabel",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:AUS-sydney-harb-opera-bot-garden.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/AUS-sydney-harb-opera-bot-garden.jpg/960px-AUS-sydney-harb-opera-bot-garden.jpg",
+      "date": "2009-12-02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/AUS-sydney-harb-opera-bot-garden.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "quadrocopter",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:MikroKopter01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/MikroKopter01.jpg/960px-MikroKopter01.jpg",
+      "date": "2011-04-18",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/MikroKopter01.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "sv1ambo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Sydney_Harbour_Bridge_(5106362112).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Sydney_Opera_House_and_Sydney_Harbour_Bridge_%285106362112%29.jpg/960px-Sydney_Opera_House_and_Sydney_Harbour_Bridge_%285106362112%29.jpg",
+      "date": "2004-02-01 00:00",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Sydney_Opera_House_and_Sydney_Harbour_Bridge_%285106362112%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Flemming Ubbesen",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Opera_House_in_front_of_Habour_Bridge_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/The_Opera_House_in_front_of_Habour_Bridge_-_panoramio.jpg/960px-The_Opera_House_in_front_of_Habour_Bridge_-_panoramio.jpg",
+      "date": "Taken on 6 July 2007",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/The_Opera_House_in_front_of_Habour_Bridge_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "photomanthe2nd",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge_and_Opera_House_across_Farm_Cove_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Sydney_Harbour_Bridge_and_Opera_House_across_Farm_Cove_-_panoramio.jpg/960px-Sydney_Harbour_Bridge_and_Opera_House_across_Farm_Cove_-_panoramio.jpg",
+      "date": "Taken on 21 February 2011",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/96/Sydney_Harbour_Bridge_and_Opera_House_across_Farm_Cove_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "David Edwards",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Misty_Midday_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Misty_Midday_-_panoramio.jpg/960px-Misty_Midday_-_panoramio.jpg",
+      "date": "Taken on 8 March 2012",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Misty_Midday_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "David Edwards",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Blues_Pt_Tower_(in_the_background)..._Sydney%27s_least_liked_building_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Blues_Pt_Tower_%28in_the_background%29..._Sydney%27s_least_liked_building_-_panoramio.jpg/960px-Blues_Pt_Tower_%28in_the_background%29..._Sydney%27s_least_liked_building_-_panoramio.jpg",
+      "date": "13 December 2012 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Blues_Pt_Tower_%28in_the_background%29..._Sydney%27s_least_liked_building_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "-wuppertaler",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:AUS_Sydney,_Woollahra,_Sydney_Harbour_005.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/AUS_Sydney%2C_Woollahra%2C_Sydney_Harbour_005.jpg",
+      "date": "2023-02-27 16:15:07",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/AUS_Sydney%2C_Woollahra%2C_Sydney_Harbour_005.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "NotTarts",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_from_the_east.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sydney_Opera_House_from_the_east.jpg/960px-Sydney_Opera_House_from_the_east.jpg",
+      "date": "2012-02-12",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Sydney_Opera_House_from_the_east.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "James Roberts (Jampp…",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Cave_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Sydney_Cave_-_panoramio.jpg/960px-Sydney_Cave_-_panoramio.jpg",
+      "date": "Taken on 16 March 2009",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Sydney_Cave_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "Gary Hermitenter",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_panoramio_(11).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sydney_Opera_House_-_panoramio_%2811%29.jpg/960px-Sydney_Opera_House_-_panoramio_%2811%29.jpg",
+      "date": "20 December 2013 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sydney_Opera_House_-_panoramio_%2811%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "Robert Dimov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Opera_House_II_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Opera_House_II_-_panoramio.jpg/960px-Opera_House_II_-_panoramio.jpg",
+      "date": "Taken on 5 April 2015",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Opera_House_II_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "Robert Dimov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Opera_House_-_panoramio_(2).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Opera_House_-_panoramio_%282%29.jpg/960px-Opera_House_-_panoramio_%282%29.jpg",
+      "date": "Taken on 5 April 2015",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Opera_House_-_panoramio_%282%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "Michelle Corcoran",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Concert_Hall_sails.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Concert_Hall_sails.jpg/960px-Concert_Hall_sails.jpg",
+      "date": "2009-08-15 09:42:04",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Concert_Hall_sails.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "Jorge Láscar from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Precast_concrete_panels_and_concrete_ribs_that_hold_the_roof_-_Sydney_Opera_House_(16634592961).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Precast_concrete_panels_and_concrete_ribs_that_hold_the_roof_-_Sydney_Opera_House_%2816634592961%29.jpg/960px-Precast_concrete_panels_and_concrete_ribs_that_hold_the_roof_-_Sydney_Opera_House_%2816634592961%29.jpg",
+      "date": "Taken on 23 December 2012, 04:12",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Precast_concrete_panels_and_concrete_ribs_that_hold_the_roof_-_Sydney_Opera_House_%2816634592961%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "-wuppertaler",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:AUS_Sydney,_Central_Business_District,_Farm_Cove_006.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/AUS_Sydney%2C_Central_Business_District%2C_Farm_Cove_006.jpg/960px-AUS_Sydney%2C_Central_Business_District%2C_Farm_Cove_006.jpg",
+      "date": "2023-02-25 13:34:39",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/AUS_Sydney%2C_Central_Business_District%2C_Farm_Cove_006.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "-wuppertaler",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:AUS_Sydney,_Central_Business_District,_Mrs_Macquarie%27s_Point_014.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/AUS_Sydney%2C_Central_Business_District%2C_Mrs_Macquarie%27s_Point_014.jpg/960px-AUS_Sydney%2C_Central_Business_District%2C_Mrs_Macquarie%27s_Point_014.jpg",
+      "date": "2023-02-25 13:36:49",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/AUS_Sydney%2C_Central_Business_District%2C_Mrs_Macquarie%27s_Point_014.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "-wuppertaler",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:AUS_Sydney,_Central_Business_District,_Sydney_Opera_House_004.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/AUS_Sydney%2C_Central_Business_District%2C_Sydney_Opera_House_004.jpg/960px-AUS_Sydney%2C_Central_Business_District%2C_Sydney_Opera_House_004.jpg",
+      "date": "2023-02-25 14:06:46",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/AUS_Sydney%2C_Central_Business_District%2C_Sydney_Opera_House_004.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "-wuppertaler",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:AUS_Sydney,_Central_Business_District,_Sydney_Opera_House_013.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/AUS_Sydney%2C_Central_Business_District%2C_Sydney_Opera_House_013.jpg/960px-AUS_Sydney%2C_Central_Business_District%2C_Sydney_Opera_House_013.jpg",
+      "date": "2023-02-25 14:12:41",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/AUS_Sydney%2C_Central_Business_District%2C_Sydney_Opera_House_013.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "Eustaquio Santimano from Singapore",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sydney_Harbour_Bridge.jpg/960px-Sydney_Harbour_Bridge.jpg",
+      "date": "2009-12-17 14:22",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/Sydney_Harbour_Bridge.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Harbour_Bridge_--_2019_--_2154.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sydney_%28AU%29%2C_Harbour_Bridge_--_2019_--_2154.jpg/960px-Sydney_%28AU%29%2C_Harbour_Bridge_--_2019_--_2154.jpg",
+      "date": "Taken on 23 October 2019, 17:14",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Sydney_%28AU%29%2C_Harbour_Bridge_--_2019_--_2154.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "Pavel from Sydney, AU",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Harbor_-_dressed_for_celebration_(4608562216).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sydney_Harbor_-_dressed_for_celebration_%284608562216%29.jpg",
+      "date": "2010-05-15 16:10",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sydney_Harbor_-_dressed_for_celebration_%284608562216%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I25",
+      "author": "Vinko Rajic",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_panoramio_(2).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sydney_Opera_House_-_panoramio_%282%29.jpg/960px-Sydney_Opera_House_-_panoramio_%282%29.jpg",
+      "date": "Taken on 21 February 2005",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Sydney_Opera_House_-_panoramio_%282%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I26",
+      "author": "Balou46",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:AU-sydney-einfahrt-3.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/AU-sydney-einfahrt-3.jpg/960px-AU-sydney-einfahrt-3.jpg",
+      "date": "2017-12-19 20:39:21",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/AU-sydney-einfahrt-3.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I27",
+      "author": "-wuppertaler",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:AUS_Sydney,_Central_Business_District,_Circular_Quay_015.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/AUS_Sydney%2C_Central_Business_District%2C_Circular_Quay_015.jpg/960px-AUS_Sydney%2C_Central_Business_District%2C_Circular_Quay_015.jpg",
+      "date": "2023-02-25 15:34:03",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ae/AUS_Sydney%2C_Central_Business_District%2C_Circular_Quay_015.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I28",
+      "author": "Photograph by Greg O'Beirne",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:SydneyOperaHouse6_gobeirne.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/SydneyOperaHouse6_gobeirne.jpg/960px-SydneyOperaHouse6_gobeirne.jpg",
+      "date": "2006-01-29 10:40",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/SydneyOperaHouse6_gobeirne.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I29",
+      "author": "Hpeterswald",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Ceramic_Tile_Pattern.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Sydney_Opera_House_Ceramic_Tile_Pattern.jpg/960px-Sydney_Opera_House_Ceramic_Tile_Pattern.jpg",
+      "date": "2013-07-27 12:18:19",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Sydney_Opera_House_Ceramic_Tile_Pattern.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I30",
+      "author": "MichaelSpiro",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Tiles_Close_Up.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sydney_Opera_House_Tiles_Close_Up.jpg/960px-Sydney_Opera_House_Tiles_Close_Up.jpg",
+      "date": "2019-08-24",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sydney_Opera_House_Tiles_Close_Up.jpg",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S1": {
+      "label": "悉尼皇家植物园 · Fleet Steps 视线",
+      "url": "https://www.botanicgardens.org.au/venues-and-lawns/all-venues-and-lawns/fleet-steps"
+    },
+    "S2": {
+      "label": "悉尼歌剧院 · 屋面瓷砖",
+      "url": "https://www.sydneyoperahouse.com/sites/default/files/collaborodam_assets/soh-worksheet-3-roof-tile-equations.pdf"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S1",
+    "T02": "V",
+    "T03": "V",
+    "T04": "V",
+    "T05": "V",
+    "T06": "V",
+    "T07": "V",
+    "T08": "V",
+    "T09": "V",
+    "T10": "V",
+    "T11": "G",
+    "T12": "G",
+    "T13": "S2",
+    "T14": "S2",
+    "T15": "S2",
+    "T16": "G",
+    "T17": "V",
+    "T18": "G",
+    "T19": "V",
+    "T20": "P",
+    "T21": "G",
+    "T22": "G",
+    "T23": "V",
+    "T24": "V"
+  },
+  "detail_evidence": {
+    "T23": [
+      "I28",
+      "I29",
+      "I30"
+    ],
+    "T24": [
+      "I22",
+      "I23"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "T02": [
+      "B1",
+      "B3",
+      "C1",
+      "D3"
+    ],
+    "T03": [
+      "B1",
+      "C1",
+      "C3",
+      "D3"
+    ],
+    "T04": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "T05": [
+      "B2",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "T06": [
+      "B2",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "T07": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T08": [
+      "B1",
+      "C2",
+      "C3",
+      "D2"
+    ],
+    "T09": [
+      "B3",
+      "C1",
+      "D3"
+    ],
+    "T10": [
+      "B3",
+      "C1",
+      "D3"
+    ],
+    "T11": [
+      "B1",
+      "B3",
+      "C2",
+      "D3"
+    ],
+    "T12": [
+      "B2",
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "T13": [
+      "B2",
+      "B4",
+      "D1"
+    ],
+    "T14": [
+      "B4",
+      "C2",
+      "D1"
+    ],
+    "T15": [
+      "B2",
+      "B4",
+      "D1"
+    ],
+    "T16": [
+      "B4",
+      "C2",
+      "D1"
+    ],
+    "T17": [
+      "B4",
+      "C3",
+      "D4"
+    ],
+    "T18": [
+      "B1",
+      "C3",
+      "D2",
+      "D4"
+    ],
+    "T19": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "T20": [
+      "B1",
+      "C4",
+      "D4"
+    ],
+    "T21": [
+      "B4",
+      "C3",
+      "C4",
+      "D4"
+    ],
+    "T22": [
+      "B1",
+      "C3",
+      "C4",
+      "D4"
+    ],
+    "I01": [
+      "B1",
+      "D3"
+    ],
+    "I02": [
+      "B3",
+      "D3"
+    ],
+    "I03": [
+      "B2",
+      "D2"
+    ],
+    "I04": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "I05": [
+      "B1",
+      "D3"
+    ],
+    "I06": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "I07": [
+      "B2",
+      "D1"
+    ],
+    "I08": [
+      "C1",
+      "D3"
+    ],
+    "I09": [
+      "B3",
+      "C1"
+    ],
+    "I10": [
+      "C1",
+      "D3"
+    ],
+    "I11": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "I12": [
+      "B1",
+      "C3"
+    ],
+    "I13": [
+      "B4",
+      "D2"
+    ],
+    "I14": [
+      "B2",
+      "D1"
+    ],
+    "I15": [
+      "B4",
+      "D2"
+    ],
+    "I16": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "I17": [
+      "B4",
+      "D2"
+    ],
+    "I18": [
+      "C3",
+      "D4"
+    ],
+    "I19": [
+      "B1",
+      "C3"
+    ],
+    "I20": [
+      "C2",
+      "D2"
+    ],
+    "I21": [
+      "B4",
+      "C2"
+    ],
+    "I22": [
+      "C1",
+      "B3"
+    ],
+    "I23": [
+      "B3",
+      "C1"
+    ],
+    "I24": [
+      "B4",
+      "D4",
+      "C4"
+    ],
+    "I25": [
+      "C3",
+      "D2"
+    ],
+    "I26": [
+      "C4",
+      "D4",
+      "B4"
+    ],
+    "I27": [
+      "C4",
+      "D4"
+    ],
+    "I28": [
+      "B4",
+      "C2",
+      "D1"
+    ],
+    "I29": [
+      "B4",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "I30": [
+      "B4",
+      "D1"
+    ],
+    "T23": [
+      "B4",
+      "C2",
+      "D1"
+    ],
+    "T24": [
+      "B3",
+      "C1",
+      "D3"
+    ]
+  }
+}

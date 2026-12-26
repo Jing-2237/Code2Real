@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Fleet Steps Sydney Opera House Harbour Bridge",
+    "goal": "定桥、屋顶、岸线与艇迹的相对投影",
+    "images": [
+      "I06",
+      "I01",
+      "I05"
+    ],
+    "texts": [
+      "T01",
+      "T20",
+      "T03"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "Bennelong Point shell groups eastern view",
+    "goal": "拆出前后几组壳顶的高低与重叠",
+    "images": [
+      "I11",
+      "I16",
+      "I07"
+    ],
+    "texts": [
+      "T04",
+      "T06",
+      "T12"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Sydney Harbour Bridge arch truss deck",
+    "goal": "核对桥面和桁架在壳顶后消失又出现的位置",
+    "images": [
+      "I22",
+      "I23",
+      "I02"
+    ],
+    "texts": [
+      "T24",
+      "T02",
+      "T09"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "Sydney Opera House ceramic tiles chevron joints morning light wake",
+    "goal": "按隔港距离把拼砖与长缝化为反光分带，保留小艇尾流",
+    "images": [
+      "I29",
+      "I28",
+      "I26"
+    ],
+    "texts": [
+      "T23",
+      "T14",
+      "T21"
+    ]
+  }
+]

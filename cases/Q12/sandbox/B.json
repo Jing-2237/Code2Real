@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Yosemite Tunnel View May valley landmarks",
+    "goal": "锁定两侧崖壁、远峰、谷底林线和云带",
+    "images": [
+      "I16",
+      "I10",
+      "I11"
+    ],
+    "texts": [
+      "T09",
+      "T21",
+      "T01"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "Tunnel View El Capitan Half Dome skyline",
+    "goal": "辨认左崖转角和远处峰顶被云切掉的部位",
+    "images": [
+      "I07",
+      "I26",
+      "I23"
+    ],
+    "texts": [
+      "T18",
+      "T08",
+      "T10"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Bridalveil Fall May wind spray lip",
+    "goal": "沿右侧落差分开上段水带与下段飘雾",
+    "images": [
+      "I13",
+      "I21",
+      "I22"
+    ],
+    "texts": [
+      "T23",
+      "T12",
+      "T14"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "Yosemite rain wet granite pine haze",
+    "goal": "区分湿岩暗斑、针叶林颗粒和空气透视",
+    "images": [
+      "I12",
+      "I18",
+      "I04"
+    ],
+    "texts": [
+      "T24",
+      "T17",
+      "T19"
+    ]
+  }
+]

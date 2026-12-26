@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Half Dome from west cloud break",
+    "goal": "最远处只显出半穹顶上段",
+    "images": [
+      "I09",
+      "I26",
+      "I27"
+    ],
+    "texts": [
+      "T11",
+      "T01",
+      "T08"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "Tunnel View valley walls El Capitan",
+    "goal": "两侧叠入近崖，给远峰留一道谷口",
+    "images": [
+      "I01",
+      "I23",
+      "I07"
+    ],
+    "texts": [
+      "T02",
+      "T06",
+      "T16"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Bridalveil Fall spring mist wind",
+    "goal": "在右崖落入瀑布与下游水雾",
+    "images": [
+      "I13",
+      "I22",
+      "I14"
+    ],
+    "texts": [
+      "T23",
+      "T22",
+      "T13"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "Yosemite valley floor conifers after rain",
+    "goal": "加深谷底林冠和近树，保持远处云隙",
+    "images": [
+      "I03",
+      "I08",
+      "I18"
+    ],
+    "texts": [
+      "T24",
+      "T21",
+      "T17"
+    ]
+  }
+]
