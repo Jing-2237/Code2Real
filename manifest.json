@@ -1,0 +1,206 @@
+{
+  "version": "1.0",
+  "edition": "public",
+  "cases": [
+    {
+      "id": "Q01",
+      "category": "中国古建筑",
+      "title": "应县木塔，数檐不数层",
+      "location": "山西 · 应县",
+      "rounds": 4,
+      "images": 28,
+      "texts": 23,
+      "holdout": 3
+    },
+    {
+      "id": "Q02",
+      "category": "中国古建筑",
+      "title": "赵州桥，水面上的四个小拱",
+      "location": "河北 · 赵县",
+      "rounds": 3,
+      "images": 24,
+      "texts": 22,
+      "holdout": 3
+    },
+    {
+      "id": "Q03",
+      "category": "中国古建筑",
+      "title": "祈年殿，1911 年前后的冬晨",
+      "location": "北京 · 天坛",
+      "rounds": 4,
+      "images": 31,
+      "texts": 23,
+      "holdout": 3
+    },
+    {
+      "id": "Q04",
+      "category": "中国古建筑",
+      "title": "承启楼，从四楼廊柱之间往下看",
+      "location": "福建 · 永定",
+      "rounds": 3,
+      "images": 26,
+      "texts": 23,
+      "holdout": 3
+    },
+    {
+      "id": "Q05",
+      "category": "海外古建筑",
+      "title": "阿布辛拜勒，门旁坍落的巨像",
+      "location": "埃及 · 努比亚",
+      "rounds": 4,
+      "images": 29,
+      "texts": 22,
+      "holdout": 3
+    },
+    {
+      "id": "Q06",
+      "category": "海外古建筑",
+      "title": "罗马万神殿，一束冬日天光",
+      "location": "意大利 · 罗马",
+      "rounds": 3,
+      "images": 29,
+      "texts": 22,
+      "holdout": 4
+    },
+    {
+      "id": "Q07",
+      "category": "海外古建筑",
+      "title": "宫岛，木舟穿过海上大鸟居",
+      "location": "日本 · 广岛",
+      "rounds": 4,
+      "images": 30,
+      "texts": 24,
+      "holdout": 3
+    },
+    {
+      "id": "Q08",
+      "category": "海外古建筑",
+      "title": "埃皮达鲁斯，从横向过道望向圆场",
+      "location": "希腊 · 阿尔戈利斯",
+      "rounds": 3,
+      "images": 26,
+      "texts": 24,
+      "holdout": 3
+    },
+    {
+      "id": "Q09",
+      "category": "城市与自然景点",
+      "title": "李子坝，车头刚驶出楼体",
+      "location": "重庆 · 渝中",
+      "rounds": 4,
+      "images": 33,
+      "texts": 24,
+      "holdout": 3
+    },
+    {
+      "id": "Q10",
+      "category": "城市与自然景点",
+      "title": "悉尼港，桥拱下的白色屋顶",
+      "location": "澳大利亚 · 悉尼",
+      "rounds": 4,
+      "images": 35,
+      "texts": 24,
+      "holdout": 4
+    },
+    {
+      "id": "Q11",
+      "category": "城市与自然景点",
+      "title": "黄山，两只“猴子”只有一只回头",
+      "location": "安徽 · 黄山",
+      "rounds": 3,
+      "images": 28,
+      "texts": 24,
+      "holdout": 3
+    },
+    {
+      "id": "Q12",
+      "category": "城市与自然景点",
+      "title": "优胜美地，雨幕中的三处地标",
+      "location": "美国 · 加利福尼亚",
+      "rounds": 4,
+      "images": 30,
+      "texts": 24,
+      "holdout": 3
+    },
+    {
+      "id": "Q13",
+      "category": "真实人物与纪实",
+      "title": "阿姆斯特朗，扣好样品箱的瞬间",
+      "location": "美国 · 休斯敦",
+      "rounds": 4,
+      "images": 28,
+      "texts": 23,
+      "holdout": 3
+    },
+    {
+      "id": "Q14",
+      "category": "真实人物与纪实",
+      "title": "居里夫人，透过一排玻璃瓶",
+      "location": "法国 · 巴黎",
+      "rounds": 4,
+      "images": 33,
+      "texts": 22,
+      "holdout": 3
+    },
+    {
+      "id": "Q15",
+      "category": "真实人物与纪实",
+      "title": "梅兰芳，临上场前的镜中人",
+      "location": "中国 · 上海",
+      "rounds": 5,
+      "images": 37,
+      "texts": 24,
+      "holdout": 3
+    },
+    {
+      "id": "Q16",
+      "category": "真实人物与纪实",
+      "title": "刘翔，雅典决赛的最后一栏",
+      "location": "希腊 · 雅典",
+      "rounds": 4,
+      "images": 28,
+      "texts": 22,
+      "holdout": 3
+    },
+    {
+      "id": "Q17",
+      "category": "古籍与手稿复原",
+      "title": "《天工开物》竹帘刚刚离水",
+      "location": "明代 · 竹纸作坊",
+      "rounds": 4,
+      "images": 27,
+      "texts": 22,
+      "holdout": 3
+    },
+    {
+      "id": "Q18",
+      "category": "古籍与手稿复原",
+      "title": "《御制耕织图》秧把还在空中",
+      "location": "清代 · 江南水田",
+      "rounds": 4,
+      "images": 27,
+      "texts": 22,
+      "holdout": 3
+    },
+    {
+      "id": "Q19",
+      "category": "古籍与手稿复原",
+      "title": "王祯《农书》筒车怎样把水送上岸",
+      "location": "元代 · 溪岸灌溉",
+      "rounds": 5,
+      "images": 28,
+      "texts": 25,
+      "holdout": 3
+    },
+    {
+      "id": "Q20",
+      "category": "古籍与手稿复原",
+      "title": "达·芬奇手稿，重锤尚未脱扣",
+      "location": "意大利 · 米兰",
+      "rounds": 4,
+      "images": 27,
+      "texts": 24,
+      "holdout": 3
+    }
+  ]
+}

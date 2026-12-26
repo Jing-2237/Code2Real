@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "coder": "GPT-6.2",
+  "style": "white-background-colored-lines-and-points",
+  "brief": {
+    "zh": "你是本轮唯一的草稿代码作者。只使用此题截至本轮收到的提示词、图像、图注、文本及已有实验代码，禁止上网或读取未发放的文件。返回单一可执行的 Python 源文件，使用 Pillow、NumPy 与标准库，运行后在文件旁保存 sketch.png。白色底纸，只画细线、曲线和点，允许彩色。不得以有色面填充、阴影块、密集排线涂面、贴图、文字或嵌图替代结构。遮挡处裁断后方线段，允许用纯白消隐。先确定视点与尺度，再将每个物体写成可独立替换的函数。用有意义的参数和少量中文注释说明控制点、连接和遮挡。按本轮证据和相机能分辨的尺度刻画细节，近处交代接缝、端部、厚度、支承，远处用较疏的线点保留节奏。不得提前添加后续对象。修订时只改变相关函数和参数，返回完整脚本。",
+    "en": "You are the sole sketch-code author for this round. Use only the case prompt, evidence delivered up to now and your own prior trial code. Do not access the network or undisclosed files. Return one runnable Python source file using Pillow, NumPy and the standard library. Write sketch.png next to it. Use only fine lines, curves and dots on white paper. Color is allowed for strokes and dots. No colored fills, solid shadows, dense hatching as fill, textures, text or pasted images. Clip hidden lines or erase them with white. Define the camera and scale, then give each object a replaceable function with clear parameters. Briefly document anchors, connections and occlusion. Draw joints, ends, thickness and supports only at scales visible from this viewpoint. Suggest distant repetitions with sparse lines or points. Do not pre-empt subsequent objects. When revising, change only relevant functions and parameters and return the complete script."
+  },
+  "conditions": {
+    "text": "仅初始提示词",
+    "images": "初始提示词与本题 B 首轮三张图，不附图注或文本",
+    "0": "逐轮检索，不调用代码模型",
+    "1": "GPT-6.2 只在第一轮写代码，之后固定首轮草稿",
+    "2": "GPT-6.2 每轮接续同一路径中上一轮的代码"
+  },
+  "budget_per_round": {"images": 3, "texts": 3},
+  "weights": {"photo": 20, "physics": 30, "fidelity": 35, "prompt": 15}
+}
