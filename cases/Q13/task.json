@@ -1,0 +1,11 @@
+{
+  "id": "Q13",
+  "category": "真实人物与纪实",
+  "title": "阿姆斯特朗，扣好样品箱的瞬间",
+  "location": "美国 · 休斯敦",
+  "rounds": 4,
+  "prompt": {
+    "zh": "请复原 1969 年 4 月尼尔·阿姆斯特朗在休斯敦进行阿波罗 11 号月面作业训练的一刻。相机在设备台前侧，略高于箱盖。样品箱盖已经放平，他低头用厚手套扣紧右侧搭扣。画面要同时看得见头盔、手套和扣件，后面留一点登月舱模型及室内训练场的痕迹。拍成当年的彩色纪实照片。",
+    "en": "Reconstruct Neil Armstrong during Apollo 11 lunar surface training in Houston in April 1969. Photograph him from a front corner of the equipment table, just above lid height. The sample box is closed flat. He looks down, fastening its right-hand latch with a bulky glove. Include his helmet, glove and latch, with hints of the mock lunar module and indoor training space behind. Use the look of a 1960s colour photograph."
+  }
+}

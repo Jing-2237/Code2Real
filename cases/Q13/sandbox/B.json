@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Apollo 11 S69-31076 至 31079",
+    "goal": "定训练场、舱体、宇航员及箱台的遮挡",
+    "images": [
+      "I08",
+      "I09",
+      "I12"
+    ],
+    "texts": [
+      "T01",
+      "T02",
+      "T05"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "Armstrong training suit leaning over MESA",
+    "goal": "缩小到头盔朝向、肩肘弯曲和台面高度",
+    "images": [
+      "I11",
+      "I21",
+      "I18"
+    ],
+    "texts": [
+      "T04",
+      "T11",
+      "T10"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Apollo sample return container lid latch",
+    "goal": "分清合盖与扣紧两个动作，找右扣相对箱角的位置",
+    "images": [
+      "I23",
+      "I24",
+      "I26"
+    ],
+    "texts": [
+      "T23",
+      "T15",
+      "T13"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "Apollo EVA glove latch close-up",
+    "goal": "落实手套压住扣件的边缘和头盔反射",
+    "images": [
+      "I22",
+      "I05",
+      "I16"
+    ],
+    "texts": [
+      "T22",
+      "T16",
+      "T17"
+    ]
+  }
+]

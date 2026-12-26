@@ -1,0 +1,631 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931046",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31046HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "NASA",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931048",
+      "url": "https://images-assets.nasa.gov/image/S69-31048/S69-31048~orig.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "NASA, scan NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931061",
+      "url": "https://www.apollojournals.org/alsj/a11/ap11-S69-31061HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931062",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31062.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931063",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31063.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931073",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31073HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931074",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31074.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "NASA",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931075",
+      "url": "https://images-assets.nasa.gov/image/S69-31075/S69-31075~orig.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "NASA, scan NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931076",
+      "url": "https://www.apollojournals.org/alsj/a11/ap11-S69-31076HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931077",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31077.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931078",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31078HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931079",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31079.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931081",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31081HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931082",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31082HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "NASA, scan courtesy Mike Gentry, Jody Russell and Kathy Strawn, NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931083",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31083.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931087",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31087HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931089",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31089HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931092",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31092HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "NASA, scan NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931049",
+      "url": "https://www.apollojournals.org/alsj/a11/ap11-S69-31049HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931060",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31060HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931091",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31091HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "Steve Jurvetson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Neil_Armstrong_Apollo_A7L_Glove.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Neil_Armstrong_Apollo_A7L_Glove.png/960px-Neil_Armstrong_Apollo_A7L_Glove.png",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "National Air and Space Museum, Smithsonian Institution / DPLA, manufacturer Union Carbide, Nuclear Division",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:ALSRC,_Apollo_Lunar_Sample_Return_Container,_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_(page_2).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/ALSRC%2C_Apollo_Lunar_Sample_Return_Container%2C_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_%28page_2%29.jpg/960px-ALSRC%2C_Apollo_Lunar_Sample_Return_Container%2C_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_%28page_2%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "National Air and Space Museum, Smithsonian Institution / DPLA, manufacturer Union Carbide, Nuclear Division",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:ALSRC,_Apollo_Lunar_Sample_Return_Container,_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_(page_6).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/ALSRC%2C_Apollo_Lunar_Sample_Return_Container%2C_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_%28page_6%29.jpg/960px-ALSRC%2C_Apollo_Lunar_Sample_Return_Container%2C_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_%28page_6%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I25",
+      "author": "National Air and Space Museum, Smithsonian Institution / DPLA, manufacturer Union Carbide, Nuclear Division",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:ALSRC,_Apollo_Lunar_Sample_Return_Container,_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_(page_5).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/ALSRC%2C_Apollo_Lunar_Sample_Return_Container%2C_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_%28page_5%29.jpg/960px-ALSRC%2C_Apollo_Lunar_Sample_Return_Container%2C_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_%28page_5%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I26",
+      "author": "National Air and Space Museum, Smithsonian Institution / DPLA, manufacturer Union Carbide, Nuclear Division",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:ALSRC,_Apollo_Lunar_Sample_Return_Container,_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_(page_4).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/ALSRC%2C_Apollo_Lunar_Sample_Return_Container%2C_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_%28page_4%29.jpg/960px-ALSRC%2C_Apollo_Lunar_Sample_Return_Container%2C_Apollo_11_-_DPLA_-_93048dc9e5c0edba5e7d7f5a0e878c5f_%28page_4%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I27",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931052",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31052HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S2": {
+      "label": "NASA · 训练序列与编号",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S2",
+    "T02": "S2",
+    "T03": "S2",
+    "T04": "S2",
+    "T05": "S2",
+    "T06": "V",
+    "T07": "V",
+    "T08": "V",
+    "T09": "V",
+    "T10": "V",
+    "T11": "V",
+    "T12": "G",
+    "T13": "G",
+    "T14": "G",
+    "T15": "G",
+    "T16": "G",
+    "T17": "V",
+    "T18": "V",
+    "T19": "S2",
+    "T20": "P",
+    "T21": "G",
+    "T22": "V",
+    "T23": "V"
+  },
+  "detail_evidence": {
+    "T22": [
+      "I05",
+      "I22"
+    ],
+    "T23": [
+      "I18",
+      "I23"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "T02": [
+      "B1",
+      "B3",
+      "C3"
+    ],
+    "T03": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "T04": [
+      "B1",
+      "B2",
+      "C2"
+    ],
+    "T05": [
+      "B1",
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T06": [
+      "C1",
+      "D4"
+    ],
+    "T07": [
+      "C1",
+      "D4"
+    ],
+    "T08": [
+      "C1",
+      "C2",
+      "D4"
+    ],
+    "T09": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "T10": [
+      "B2",
+      "C4",
+      "D2"
+    ],
+    "T11": [
+      "B2",
+      "C4",
+      "D2"
+    ],
+    "T12": [
+      "B2",
+      "C4",
+      "D2"
+    ],
+    "T13": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T14": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "T15": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T16": [
+      "B4",
+      "C4",
+      "D1"
+    ],
+    "T17": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "T18": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "T19": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T20": [
+      "B3",
+      "B4",
+      "C3",
+      "D1"
+    ],
+    "T21": [
+      "B2",
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "I01": [
+      "B2",
+      "C1",
+      "D2",
+      "D4"
+    ],
+    "I02": [
+      "B2",
+      "C4",
+      "D2"
+    ],
+    "I03": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "I04": [
+      "C1",
+      "D4"
+    ],
+    "I05": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "I06": [
+      "B1",
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "I07": [
+      "B1",
+      "C1",
+      "C2",
+      "D3",
+      "D4"
+    ],
+    "I08": [
+      "B1",
+      "B3",
+      "C2",
+      "C3",
+      "D3"
+    ],
+    "I09": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "C3",
+      "C4",
+      "D1",
+      "D3"
+    ],
+    "I10": [
+      "B1",
+      "C1",
+      "C2",
+      "D4"
+    ],
+    "I11": [
+      "B1",
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "I12": [
+      "B1",
+      "B2",
+      "B3",
+      "C3",
+      "C4",
+      "D1",
+      "D3",
+      "D4"
+    ],
+    "I13": [
+      "C1",
+      "D4"
+    ],
+    "I14": [
+      "B4",
+      "C4",
+      "D2",
+      "D4"
+    ],
+    "I15": [
+      "B2",
+      "C1",
+      "D2"
+    ],
+    "I16": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "I17": [
+      "B4",
+      "D2",
+      "D4"
+    ],
+    "I18": [
+      "B2",
+      "B3",
+      "B4",
+      "C3",
+      "C4",
+      "D1",
+      "D3"
+    ],
+    "I19": [
+      "B4",
+      "C1",
+      "D2",
+      "D4"
+    ],
+    "I20": [
+      "B1",
+      "C1",
+      "C2",
+      "D3"
+    ],
+    "I21": [
+      "B2",
+      "B3",
+      "B4",
+      "C3",
+      "C4",
+      "D1",
+      "D3"
+    ],
+    "I22": [
+      "B3",
+      "B4",
+      "C4",
+      "D1",
+      "D2"
+    ],
+    "I23": [
+      "B3",
+      "B4",
+      "C3",
+      "D1"
+    ],
+    "I24": [
+      "B3",
+      "C3",
+      "D1",
+      "D3"
+    ],
+    "I25": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I26": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "I27": [
+      "C1",
+      "C2",
+      "D4"
+    ],
+    "T22": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "T23": [
+      "B3",
+      "C3",
+      "D1"
+    ]
+  }
+}

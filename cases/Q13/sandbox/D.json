@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Apollo rock box right latch glove",
+    "goal": "从压扣的手套和箱盖缝隙入手",
+    "images": [
+      "I23",
+      "I22",
+      "I12"
+    ],
+    "texts": [
+      "T23",
+      "T13",
+      "T16"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "Apollo glove wrist joint suit helmet",
+    "goal": "从腕环向上接前臂、肩和低头的头盔",
+    "images": [
+      "I16",
+      "I05",
+      "I14"
+    ],
+    "texts": [
+      "T22",
+      "T10",
+      "T11"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "MESA equipment table rock box support",
+    "goal": "从箱底向外补支承台和舱侧连接",
+    "images": [
+      "I08",
+      "I18",
+      "I11"
+    ],
+    "texts": [
+      "T01",
+      "T03",
+      "T09"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "Apollo 11 indoor training Houston",
+    "goal": "扩至室内场地，让面罩反射与环境相符",
+    "images": [
+      "I10",
+      "I04",
+      "I13"
+    ],
+    "texts": [
+      "T06",
+      "T18",
+      "T07"
+    ]
+  }
+]

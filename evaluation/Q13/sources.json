@@ -1,0 +1,43 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931042",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31042HR.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "NASA",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931080",
+      "url": "https://images-assets.nasa.gov/image/S69-31080/S69-31080~orig.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "NASA, scan courtesy NASA Johnson",
+      "license": "Public Domain (NASA, U.S. Government work)",
+      "license_url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html",
+      "page": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html#S6931088",
+      "url": "https://apollojournals.org/alsj/a11/ap11-S69-31088.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    }
+  ],
+  "further_reading": {
+    "S1": {
+      "label": "NASA · PIA24297 留出图",
+      "url": "https://science.nasa.gov/photojournal/armstrong-and-rock-box/"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Houston Building 9 lunar surface simulation",
+    "goal": "先铺有边界的室内模拟场",
+    "images": [
+      "I10",
+      "I04",
+      "I13"
+    ],
+    "texts": [
+      "T06",
+      "T07",
+      "T08"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "LM mockup MESA deployed table",
+    "goal": "加入舱体和展开的设备台",
+    "images": [
+      "I08",
+      "I11",
+      "I20"
+    ],
+    "texts": [
+      "T01",
+      "T09",
+      "T03"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Apollo rock box outside closed lid",
+    "goal": "在台面加箱体，保留侧扣轮廓",
+    "images": [
+      "I23",
+      "I18",
+      "I26"
+    ],
+    "texts": [
+      "T23",
+      "T14",
+      "T20"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "Armstrong suit glove S69-31087",
+    "goal": "加入俯身操作者，手套落在右扣上",
+    "images": [
+      "I22",
+      "I12",
+      "I16"
+    ],
+    "texts": [
+      "T22",
+      "T11",
+      "T16"
+    ]
+  }
+]
