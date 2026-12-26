@@ -285,6 +285,28 @@
       "date": "",
       "original": "",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "Étienne-Jules Marey，1900",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Hurdling_Marey.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hurdling_Marey.png",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "pjmorse",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:SpikePlate.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/SpikePlate.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -620,6 +642,16 @@
       "B2",
       "C4",
       "D2"
+    ],
+    "I61": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "I62": [
+      "B4",
+      "C4",
+      "D1"
     ]
   }
 }

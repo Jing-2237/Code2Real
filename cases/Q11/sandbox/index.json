@@ -46,7 +46,8 @@
       "caption": "幼猴抓住树皮时前掌张开，指尖扣入表面；仅作接触细节参考。",
       "width": 960,
       "height": 640,
-      "sha256": "262d845ce109ecbbe4c44e75e21900ad030bf38f311dffc1beeefea5f6b38661"
+      "sha256": "262d845ce109ecbbe4c44e75e21900ad030bf38f311dffc1beeefea5f6b38661",
+      "kind": "指节近照"
     },
     {
       "id": "I07",
@@ -54,7 +55,8 @@
       "caption": "侧坐成猴转头看向一边，嘴鼻向前突出；不保留幼猴。",
       "width": 960,
       "height": 640,
-      "sha256": "dc455d16af5245fab42b87658e89e3183661b487a7fe25a8dd7da06fead9672f"
+      "sha256": "dc455d16af5245fab42b87658e89e3183661b487a7fe25a8dd7da06fead9672f",
+      "kind": "动物姿态"
     },
     {
       "id": "I08",
@@ -62,7 +64,8 @@
       "caption": "平顶巨石边缘立着朝外的天然石影，旁有低松；锁定石猴轮廓和座落位置。",
       "width": 960,
       "height": 720,
-      "sha256": "c7c33d6bf67d6230bc1a07ece9028186dd7f93ba8d41de48ec06516dd9c46970"
+      "sha256": "c7c33d6bf67d6230bc1a07ece9028186dd7f93ba8d41de48ec06516dd9c46970",
+      "kind": "岩体轮廓"
     },
     {
       "id": "I09",
@@ -78,7 +81,8 @@
       "caption": "眼下眼睑、红色眼周与颊毛的近照，取成年个体五官，略去旁边幼猴。",
       "width": 960,
       "height": 540,
-      "sha256": "bb67bd62e32f2b1ebbf4b9d9a4d41f75b7019a5e3bd1668a24516ffed24ef0a9"
+      "sha256": "bb67bd62e32f2b1ebbf4b9d9a4d41f75b7019a5e3bd1668a24516ffed24ef0a9",
+      "kind": "眼周放大"
     },
     {
       "id": "I11",
@@ -86,7 +90,8 @@
       "caption": "小猴手指环握细枝，适合核对拇指方向，无需复制幼猴脸。",
       "width": 960,
       "height": 540,
-      "sha256": "c1a892ffdbcd300d74b080ba23f4e7a58c2f44efcf43affdfe17b7f6f2236605"
+      "sha256": "c1a892ffdbcd300d74b080ba23f4e7a58c2f44efcf43affdfe17b7f6f2236605",
+      "kind": "抓握近照"
     },
     {
       "id": "I12",
@@ -199,6 +204,33 @@
       "width": 960,
       "height": 720,
       "sha256": "701a16d0bf7d82b780d16d534ae19916af2ef364136720e73c02a454c4687b3a"
+    },
+    {
+      "id": "I61",
+      "file": "sandbox/images/I61.jpg",
+      "caption": "莫斯科大学收藏的猕猴属骨架俯视图，左右肩胛、胸廓和骨盆沿脊柱排列。用于判断回头时躯干仍由骨盆与双肩支撑，物种外貌以黄山短尾猴实拍为准。",
+      "width": 960,
+      "height": 539,
+      "sha256": "f7cf33ab9ff62b1a20bafa77ee1002817b8a4dbd960f2be54546f2f0ddc55380",
+      "kind": "骨骼标本"
+    },
+    {
+      "id": "I62",
+      "file": "sandbox/images/I62.jpg",
+      "caption": "猕猴属骨架侧面，可沿肩、肘、腕找到两段前肢的转折，后肢在胯下折回。标本处于四足站姿，题目需要重新安排坐骨和抓枝点。",
+      "width": 960,
+      "height": 539,
+      "sha256": "d39612f7eace5c3e2f4f87547cde66b91c79ed63a9ac7326cea93f9f5750f7ef",
+      "kind": "骨骼标本"
+    },
+    {
+      "id": "I63",
+      "file": "sandbox/images/I63.jpg",
+      "caption": "1911 年百科图版以旧分类名记录西藏猕猴。可观察侧面的短尾、突出吻部、颊毛和四肢比例。画的是行走姿态，朝向与眼周颜色按实拍判定。",
+      "width": 728,
+      "height": 571,
+      "sha256": "437ff04e9439c143ce0c0b2c1334c9acaf99f869256de521455e32f7fed69631",
+      "kind": "博物图版"
     }
   ],
   "texts": [

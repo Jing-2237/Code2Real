@@ -81,7 +81,8 @@ class Sandbox:
 
         def rank(records, key):
             def score(row):
-                return 3 * len(keys.intersection(features(row[key]))) + len(keys & tags.get(row["id"], set()))
+                content = row[key] + " " + row.get("kind", "")
+                return 3 * len(keys.intersection(features(content))) + len(keys & tags.get(row["id"], set()))
             matched = [row for row in records.values() if score(row)]
             return sorted(matched, key=lambda x: (-score(x), x["id"]))[:k]
         return {"case": self.id, "query": query, "images": rank(self.images, "caption"), "texts": rank(self.facts, "text")}

@@ -263,6 +263,39 @@
       "date": "",
       "original": "",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "AnonymousUnknown author",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Leiden_University_Library_-_Seikei_Zusetsu_vol._15,_page_022_-_%E4%B8%A1%E7%A9%82%E7%A8%B2_-_Oryza_sativa_L.,_1804.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Leiden_University_Library_-_Seikei_Zusetsu_vol._15%2C_page_022_-_%E4%B8%A1%E7%A9%82%E7%A8%B2_-_Oryza_sativa_L.%2C_1804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "date": "1804date QS:P571,+1804-00-00T00:00:00Z/9",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/70/Leiden_University_Library_-_Seikei_Zusetsu_vol._15%2C_page_022_-_%E4%B8%A1%E7%A9%82%E7%A8%B2_-_Oryza_sativa_L.%2C_1804.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "Debdas Gain",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oryza_sativa_(Asian_rice)-_Root.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Oryza_sativa_%28Asian_rice%29-_Root.jpg/960px-Oryza_sativa_%28Asian_rice%29-_Root.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2022-02-11 12:44:36",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Oryza_sativa_%28Asian_rice%29-_Root.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I63",
+      "author": "Myrmux",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nahaufnahme_von_frisch_gepflanzten_Reissetzlingen_im_Nassreisanbau.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Nahaufnahme_von_frisch_gepflanzten_Reissetzlingen_im_Nassreisanbau.jpg/960px-Nahaufnahme_von_frisch_gepflanzten_Reissetzlingen_im_Nassreisanbau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2012-09-18",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Nahaufnahme_von_frisch_gepflanzten_Reissetzlingen_im_Nassreisanbau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -600,6 +633,21 @@
     "T22": [
       "B4",
       "C4",
+      "D3"
+    ],
+    "I61": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "I62": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "I63": [
+      "B4",
+      "C2",
       "D3"
     ]
   }

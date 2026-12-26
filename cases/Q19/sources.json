@@ -285,6 +285,28 @@
       "date": "",
       "original": "",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "Theosch",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:SchoepfradSchema.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/SchoepfradSchema.svg/960px-SchoepfradSchema.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2024-10-04",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/SchoepfradSchema.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "Arabic Editing: Sandra Hanbo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Undershot_water_wheel_schematic-ar.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Undershot_water_wheel_schematic-ar.svg/960px-Undershot_water_wheel_schematic-ar.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2021-07-07",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Undershot_water_wheel_schematic-ar.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -702,6 +724,18 @@
       "B5",
       "C5",
       "D1"
+    ],
+    "I61": [
+      "B4",
+      "B5",
+      "C5",
+      "D1",
+      "D2"
+    ],
+    "I62": [
+      "B2",
+      "C3",
+      "D4"
     ]
   }
 }

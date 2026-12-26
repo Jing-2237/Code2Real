@@ -252,6 +252,39 @@
       "date": "2014-12-21 13:18",
       "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Chengqi_Lou_DSC5175_%2816011383507%29.jpg",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "E. Colafranceschi, E. Pallottino, P. Porretta (2020)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://isprs-archives.copernicus.org/articles/XLIV-M-1-2020/937/2020/",
+      "url": "https://isprs-archives.copernicus.org/articles/XLIV-M-1-2020/937/2020/isprs-archives-XLIV-M-1-2020-937-2020.pdf#page=5",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "E. Colafranceschi, E. Pallottino, P. Porretta (2020)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://isprs-archives.copernicus.org/articles/XLIV-M-1-2020/937/2020/",
+      "url": "https://isprs-archives.copernicus.org/articles/XLIV-M-1-2020/937/2020/isprs-archives-XLIV-M-1-2020-937-2020.pdf#page=5",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I63",
+      "author": "E. Colafranceschi, E. Pallottino, P. Porretta (2020)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://isprs-archives.copernicus.org/articles/XLIV-M-1-2020/937/2020/",
+      "url": "https://isprs-archives.copernicus.org/articles/XLIV-M-1-2020/937/2020/isprs-archives-XLIV-M-1-2020-937-2020.pdf#page=7",
+      "date": "",
+      "original": "",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -534,6 +567,20 @@
     ],
     "T23": [
       "B3",
+      "C3",
+      "D3"
+    ],
+    "I61": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "I62": [
+      "B2",
+      "C1",
+      "D2"
+    ],
+    "I63": [
       "C3",
       "D3"
     ]

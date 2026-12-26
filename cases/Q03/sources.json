@@ -318,6 +318,28 @@
       "date": "2004-02-01 17:23",
       "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tile_detail_Temple_of_Heaven_%28Beijing%29.jpg",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "William Simpson，《Meeting the Sun》(1874)，British Library 数字化",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven,_Peking_-_Plan_(11107028186).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Temple_of_Heaven%2C_Peking_-_Plan_%2811107028186%29.jpg/960px-Temple_of_Heaven%2C_Peking_-_Plan_%2811107028186%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "J. Hudson Taylor，《China’s Spiritual Need and Claims》，第7版 (1887)，第87页",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_(China%27s_Spiritual_Need_and_Claims,_1887).png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Temple_of_Heaven_%28China%27s_Spiritual_Need_and_Claims%2C_1887%29.png",
+      "date": "",
+      "original": "",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -613,6 +635,17 @@
       "D1"
     ],
     "T23": [
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "I61": [
+      "C1",
+      "C2",
+      "D4"
+    ],
+    "I62": [
+      "B2",
       "B4",
       "C3",
       "D2"

@@ -329,6 +329,61 @@
       "date": "2019-08-24",
       "original": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sydney_Opera_House_Tiles_Close_Up.jpg",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "Photographic Collection from Australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Cross_Section_(Sydney_Opera_House)_(5454627676).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cross_Section_%28Sydney_Opera_House%29_%285454627676%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2011-02-18 08:54",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cross_Section_%28Sydney_Opera_House%29_%285454627676%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "Photographic Collection from Australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Shells_(Sydney_Opera_House)_(5454015005).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Shells_%28Sydney_Opera_House%29_%285454015005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2011-02-18 08:54",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Shells_%28Sydney_Opera_House%29_%285454015005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I63",
+      "author": "Photographic Collection from Australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Model_of_Shells_(Sydney_Opera_House)_(5373921362).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Model_of_Shells_%28Sydney_Opera_House%29_%285373921362%29.jpg/960px-Model_of_Shells_%28Sydney_Opera_House%29_%285373921362%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2011-01-19 10:34",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Model_of_Shells_%28Sydney_Opera_House%29_%285373921362%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I64",
+      "author": "Photographic Collection from Australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Site_Plan_(Sydney_Opera_House)_(5373322823).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Site_Plan_%28Sydney_Opera_House%29_%285373322823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2011-01-19 10:04",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Site_Plan_%28Sydney_Opera_House%29_%285373322823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I65",
+      "author": "Genet (Diskussion)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Joern_Utzon_-_Spherical_Solution.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sydney_Opera_House_-_Joern_Utzon_-_Spherical_Solution.jpg/960px-Sydney_Opera_House_-_Joern_Utzon_-_Spherical_Solution.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2010",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/Sydney_Opera_House_-_Joern_Utzon_-_Spherical_Solution.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -642,6 +697,29 @@
       "B3",
       "C1",
       "D3"
+    ],
+    "I61": [
+      "B2",
+      "D2"
+    ],
+    "I62": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "I63": [
+      "B2",
+      "D1"
+    ],
+    "I64": [
+      "B1",
+      "C3",
+      "D2"
+    ],
+    "I65": [
+      "B2",
+      "C2",
+      "D1"
     ]
   }
 }

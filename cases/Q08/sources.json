@@ -263,6 +263,28 @@
       "date": "2022-03-24 16:40:57",
       "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_%28GR11%29_-_2022-03-24_-_36.jpg",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "Alphonse Defrasse · Wellcome Collection",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Reconstruction;_plan_of_the_theatre_at_Epidaurus_Wellcome_L0011576.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Reconstruction%3B_plan_of_the_theatre_at_Epidaurus_Wellcome_L0011576.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "Alphonse Defrasse · Wellcome Collection",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Plan_of_Epidaurus_in_1890_Wellcome_L0011570.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Plan_of_Epidaurus_in_1890_Wellcome_L0011570.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -539,6 +561,17 @@
     "T24": [
       "B3",
       "C3",
+      "D3"
+    ],
+    "I61": [
+      "B2",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "I62": [
+      "B1",
+      "C1",
       "D3"
     ]
   }

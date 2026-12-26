@@ -263,6 +263,39 @@
       "date": "",
       "original": "",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "Original uploader was Ssawka at pl.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Sheave-technical_drawing.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Sheave-technical_drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "date": "28 January 2005 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Sheave-technical_drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "Rev. Thomas Davidson 1856-1923 (ed.)",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Chambers_1908_Snatchblock.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Chambers_1908_Snatchblock.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "date": "1908",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Chambers_1908_Snatchblock.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I63",
+      "author": "Zunkir",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Poulie_-_Narbo_Via.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Poulie_-_Narbo_Via.jpg/960px-Poulie_-_Narbo_Via.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2021-06-18 11:52:25",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Poulie_-_Narbo_Via.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -592,6 +625,20 @@
       "D1"
     ],
     "T24": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I61": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I62": [
+      "B3",
+      "D3"
+    ],
+    "I63": [
       "B3",
       "C3",
       "D3"

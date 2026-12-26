@@ -296,6 +296,17 @@
       "date": "2013-08-30 12:55:19",
       "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-55-19.jpg",
       "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "Daoru Wang, Stephanie Yanqiu Li, Ruguan Liu, Jianxin Hu, Ang Wang",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://www.mdpi.com/2075-5309/14/8/2464",
+      "url": "https://mdpi-res.com/d_attachment/buildings/buildings-14-02464/article_deploy/html/images/buildings-14-02464-g017.png",
+      "date": "",
+      "original": "",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -595,6 +606,11 @@
       "B3",
       "C3",
       "D2"
+    ],
+    "I62": [
+      "B3",
+      "B4",
+      "D1"
     ]
   }
 }

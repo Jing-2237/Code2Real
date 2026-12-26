@@ -340,6 +340,28 @@
       "date": "",
       "original": "",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "Wellcome Collection，M0011485，1950 年玻璃底片",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://wellcomecollection.org/works/bwq2bm5w",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Original_apparatus_belonging_to_Marie_Curie_Wellcome_M0011485.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "Emil Greiner Company，藏于 Science History Institute",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://digital.sciencehistory.org/works/ng451h549",
+      "url": "https://d3dkjx001zrum8.cloudfront.net/d15dd2a2-7767-48cc-800a-9d008a311733/download_medium/ab14c6c889c6c987ca5487419a20ac82.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -687,6 +709,16 @@
       "B2",
       "C3",
       "D1"
+    ],
+    "I61": [
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "I62": [
+      "B4",
+      "C2",
+      "D4"
     ]
   }
 }

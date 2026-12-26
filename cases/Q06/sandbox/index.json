@@ -62,7 +62,8 @@
       "caption": "十一月记录的阳光跨过几格，亮部内仍能看到由凹格造成的暗三角。",
       "width": 960,
       "height": 1280,
-      "sha256": "83013eef4b11a90a60bc768607b25d5c26ed56a828da8b4e4e7d31bee04a17e0"
+      "sha256": "83013eef4b11a90a60bc768607b25d5c26ed56a828da8b4e4e7d31bee04a17e0",
+      "kind": "光斑局部"
     },
     {
       "id": "I09",
@@ -94,7 +95,8 @@
       "caption": "天窗、格带、檐口同框，以近檐亮斑和其他季节作对照，不沿用其落点。",
       "width": 960,
       "height": 1440,
-      "sha256": "84f65ca7e9d358855e2ac598bb46ab9fd530f08d417579485e2eef3f8918ce2c"
+      "sha256": "84f65ca7e9d358855e2ac598bb46ab9fd530f08d417579485e2eef3f8918ce2c",
+      "kind": "异季对照"
     },
     {
       "id": "I13",
@@ -174,7 +176,8 @@
       "caption": "偏轴近景中内口与外口边线错开，形成有实际厚度的孔壁。",
       "width": 960,
       "height": 640,
-      "sha256": "fc8ea997afb9f179e57a09ddaa4d9bbf2464dbd9c7f78f82daa5d255170e96e3"
+      "sha256": "fc8ea997afb9f179e57a09ddaa4d9bbf2464dbd9c7f78f82daa5d255170e96e3",
+      "kind": "孔壁近照"
     },
     {
       "id": "I23",
@@ -182,7 +185,8 @@
       "caption": "受光凹格内仍有清楚的暗面，亮区与天窗之间有一段未照亮穹面。",
       "width": 960,
       "height": 1440,
-      "sha256": "69c4b89d02baa78ff33e46a1e6a303842671f7d52eb5932f0a27cb981cddf642"
+      "sha256": "69c4b89d02baa78ff33e46a1e6a303842671f7d52eb5932f0a27cb981cddf642",
+      "kind": "格壁受光"
     },
     {
       "id": "I24",
@@ -190,7 +194,8 @@
       "caption": "九月的入口、格带和天窗关系清楚，亮区在入口上沿附近，作为非冬季位置对照。",
       "width": 960,
       "height": 640,
-      "sha256": "b9cb0ee48a20fa8103943a35c7e6896b7e84f9813881fbe121714cb03914d676"
+      "sha256": "b9cb0ee48a20fa8103943a35c7e6896b7e84f9813881fbe121714cb03914d676",
+      "kind": "异季对照"
     },
     {
       "id": "I25",
@@ -215,6 +220,24 @@
       "width": 960,
       "height": 642,
       "sha256": "fb26ef2ed037be5757396b77b1c385196acc7ea0485280e532eb454e17fe25c1"
+    },
+    {
+      "id": "I61",
+      "file": "sandbox/images/I61.jpg",
+      "caption": "维奥莱-勒-迪克把穹顶的单个方格拆开画。顺下图方框往里数层层退入的窄边，确定哪一面能截断亮斑；上图的支模木料只解释成形过程，完工内壁上看不到它。",
+      "width": 669,
+      "height": 1023,
+      "sha256": "94892f333df7aa7edfc8edc63eac1f54af1bbec293d918ce74ac3b4c4a8da167",
+      "kind": "构造详图"
+    },
+    {
+      "id": "I62",
+      "file": "sandbox/images/I62.jpg",
+      "caption": "皮拉内西的纵剖把圆厅、檐口、穹顶与天窗放在同一张图上。可从檐口沿半圆向上推定取景范围。版画阴影服务于剖面阅读，冬至正午光斑的位置要另据太阳方位确定。",
+      "width": 960,
+      "height": 672,
+      "sha256": "bf7b4ce2b83d0128a2008ac49c00c0dc12d8f53b6420449952525feec4afb054",
+      "kind": "建筑剖面"
     }
   ],
   "texts": [

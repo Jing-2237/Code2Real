@@ -285,6 +285,50 @@
       "date": "2009-04-17",
       "original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Torii_de_Miyajima_3.JPG",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "Torii_gate_variation.svg: Mukai derivative work: Urashimataro (talk)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ryoubu_Torii.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ryoubu_Torii.svg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "Utagawa Hiroshige",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Famous_Scenes_of_the_Sixty_States_50_Aki.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/The_Famous_Scenes_of_the_Sixty_States_50_Aki.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I63",
+      "author": "Katsushika Hokusai · The Metropolitan Museum of Art (JP2991)",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://www.metmuseum.org/art/collection/search/56392",
+      "url": "https://images.metmuseum.org/CRDImages/as/original/DP141090.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I64",
+      "author": "Katsushika Hokusai · The Metropolitan Museum of Art",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://www.metmuseum.org/art/collection/search/37362",
+      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/37362/140327/main-image",
+      "date": "",
+      "original": "",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -577,6 +621,26 @@
       "D3"
     ],
     "T24": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "I61": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "I62": [
+      "B2",
+      "C4",
+      "D4"
+    ],
+    "I63": [
+      "B4",
+      "C3",
+      "D4"
+    ],
+    "I64": [
       "B3",
       "C3",
       "D1"

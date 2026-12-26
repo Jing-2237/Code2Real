@@ -296,6 +296,39 @@
       "date": "2015-07-19",
       "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Yosemite_National_Park%2C_United_States_%28Unsplash_d9qdQiTB32Y%29.jpg",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "U.S. National Park Service, restoration/cleanup by National Park Maps (https://npmaps.com)",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:NPS_yosemite-valley-map.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/NPS_yosemite-valley-map.jpg/960px-NPS_yosemite-valley-map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2013-10-22",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/NPS_yosemite-valley-map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "U.S. National Park Service, restoration/cleanup by National Park Maps (https://npmaps.com)",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:NPS_yosemite-valley-hiking-map.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/NPS_yosemite-valley-hiking-map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2013-10-29",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/NPS_yosemite-valley-hiking-map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I63",
+      "author": "U.S. National Park Service, restoration/cleanup by National Park Maps (https://npmaps.com)",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:NPS_yosemite-valley-geologic-map.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/NPS_yosemite-valley-geologic-map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2017-01-09",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f1/NPS_yosemite-valley-geologic-map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -617,6 +650,21 @@
       "B4",
       "C4",
       "D4"
+    ],
+    "I61": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "I62": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "I63": [
+      "B2",
+      "C2",
+      "D2"
     ]
   }
 }

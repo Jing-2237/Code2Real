@@ -296,6 +296,28 @@
       "date": "2011-05-14 11:07",
       "original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Pantheon_dome_%285832909418%29.jpg",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "Eugène Viollet le Duc",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Detail.voute.Pantheon.Rome.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Detail.voute.Pantheon.Rome.png",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "Francesco Piranesi",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Piranesi-6033.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Piranesi-6033.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -593,6 +615,16 @@
       "B2",
       "C1",
       "D2"
+    ],
+    "I61": [
+      "B2",
+      "B3",
+      "D1"
+    ],
+    "I62": [
+      "B1",
+      "C3",
+      "D3"
     ]
   }
 }

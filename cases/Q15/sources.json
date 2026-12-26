@@ -395,6 +395,17 @@
       "date": "",
       "original": "",
       "scope": "public"
+    },
+    {
+      "id": "I64",
+      "author": "原摄影者未详，九州大学附属图书馆藏；密歇根大学出版社 Fulcrum 收录",
+      "license": "Public domain",
+      "license_url": "https://www.fulcrum.org/concern/file_sets/sn00b0412",
+      "page": "https://www.fulcrum.org/concern/file_sets/sn00b0412",
+      "url": "https://www.fulcrum.org/image-service/sn00b0412/full/1200,/0/default.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -801,6 +812,11 @@
       "B5",
       "C4",
       "D2"
+    ],
+    "I64": [
+      "B3",
+      "C3",
+      "D1"
     ]
   }
 }

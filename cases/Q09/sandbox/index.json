@@ -126,7 +126,8 @@
       "caption": "后期记录的列车侧面，车窗中的天光与车身印花明暗不同，不照搬整车广告。",
       "width": 960,
       "height": 640,
-      "sha256": "f6e73215406f60d92adea120a1e20fc8baafdd9f6d24038bab7de20b68ae1177"
+      "sha256": "f6e73215406f60d92adea120a1e20fc8baafdd9f6d24038bab7de20b68ae1177",
+      "kind": "连续影像"
     },
     {
       "id": "I17",
@@ -134,7 +135,8 @@
       "caption": "后期连拍中仅露一小段车头，轮廓被站楼边缘截断，取车底与出楼口关系。",
       "width": 960,
       "height": 640,
-      "sha256": "00bb008cca3286becffbee2bfc992a20d3296013739cfa5de94032cd2f843710"
+      "sha256": "00bb008cca3286becffbee2bfc992a20d3296013739cfa5de94032cd2f843710",
+      "kind": "连续影像"
     },
     {
       "id": "I18",
@@ -142,7 +144,8 @@
       "caption": "旧型 2 号线车头上部，深色前窗内上沿嵌有目的地显示，勿照抄站名。",
       "width": 960,
       "height": 640,
-      "sha256": "10674b6dbbb2effc48f96c78473d7047c8c8fcc74381cbb8fa50049bc41d3a51"
+      "sha256": "10674b6dbbb2effc48f96c78473d7047c8c8fcc74381cbb8fa50049bc41d3a51",
+      "kind": "车头近照"
     },
     {
       "id": "I19",
@@ -150,7 +153,8 @@
       "caption": "站内看旧型车头的双窗、下裙和梁顶，参照跨座结构，不锁定题设车型配色。",
       "width": 960,
       "height": 640,
-      "sha256": "d873f8a25c602aec3de870950a81b7c9b230d2b34bdb3c9abfb05ebae2513825"
+      "sha256": "d873f8a25c602aec3de870950a81b7c9b230d2b34bdb3c9abfb05ebae2513825",
+      "kind": "车体近照"
     },
     {
       "id": "I20",
@@ -206,7 +210,8 @@
       "caption": "游人抬臂将手机横举，对准上方建筑，手肘分向两侧；异地手势，取手机下缘位置。",
       "width": 960,
       "height": 1279,
-      "sha256": "6238585a8025d2f098a1eaf8aa56a21c20168ca7aa92a5847cb4322c0ed3afc2"
+      "sha256": "6238585a8025d2f098a1eaf8aa56a21c20168ca7aa92a5847cb4322c0ed3afc2",
+      "kind": "仰拍手势"
     },
     {
       "id": "I27",
@@ -214,7 +219,8 @@
       "caption": "近看拇指抵在屏幕边，余指托住手机背面，仅取接触关系，向下的机位需调整。",
       "width": 960,
       "height": 1280,
-      "sha256": "faade3d26a9326d9c324ba89d04858dcfc0099747271759ebdef344866199efa"
+      "sha256": "faade3d26a9326d9c324ba89d04858dcfc0099747271759ebdef344866199efa",
+      "kind": "手势近照"
     },
     {
       "id": "I28",
@@ -223,6 +229,51 @@
       "width": 960,
       "height": 1438,
       "sha256": "99cd29f0a251bcfcb0b6cc4efd14c1106f812a7c9f47bde35ac1d3e4aff3b00f"
+    },
+    {
+      "id": "I61",
+      "file": "sandbox/images/I61.png",
+      "caption": "单轨轮组截面。上方走行轮压在梁顶，侧向小轮从两边夹住梁；把它套回车头下方，先定位梁被裙板遮住的高度。通用图不提供重庆车辆外壳尺寸。",
+      "width": 960,
+      "height": 912,
+      "sha256": "7810f7c34518f62b2e358b3952988c8f9a1506d4630e93536bd308954f04c756",
+      "kind": "技术示意"
+    },
+    {
+      "id": "I62",
+      "file": "sandbox/images/I62.png",
+      "caption": "三种跨座布局并排，取中间 ALWEG 图。车体下缘从梁侧包下，梁从车底中央伸出。左右两种轨道形式只作辨别，剖开的轮组不能露在街景里。",
+      "width": 1650,
+      "height": 700,
+      "sha256": "58a29a8ec17a5866b8c7b4bd1c4481a0ee23ba5e69b6f66cb877e3ff3031cc42",
+      "kind": "跨座剖面"
+    },
+    {
+      "id": "I63",
+      "file": "sandbox/images/I63.jpg",
+      "caption": "昭和岛车辆基地保存的早期东京单轨转向架，从端部可见承重部分高、下方中间留空。仅帮助理解梁穿过的位置，成片不露出整套机构。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "6fac99a355a4ad37bd937a683e62f19855ba1658a6fc7e60f96791984a73b418",
+      "kind": "部件实物"
+    },
+    {
+      "id": "I64",
+      "file": "sandbox/images/I64.jpg",
+      "caption": "从另一角度看东京单轨的两只大轮与下方侧轮。用车底横向尺度推算梁两侧要留的空间，不能在李子坝画上外露铁路钢轮。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "164dfc24bac23a4c1e0f4057c161cf98bff4267a70874af21cb1a1e99c4b785f",
+      "kind": "部件实物"
+    },
+    {
+      "id": "I65",
+      "file": "sandbox/images/I65.jpg",
+      "caption": "东京单轨设备舱内两侧的轮件藏在护板之后，参照车体对机器的遮挡程度。只用来理解内部层次。",
+      "width": 960,
+      "height": 641,
+      "sha256": "fe1bf2c26e6bfe28c26525b06e9dba33e8cb571872bf74ee6e9ec0520229eb38",
+      "kind": "机构近照"
     }
   ],
   "texts": [

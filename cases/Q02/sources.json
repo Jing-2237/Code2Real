@@ -252,6 +252,17 @@
       "date": "1988-02-18",
       "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/1955_Dodge_La_Femme_Umbrella_Closed.jpg",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "Xianglei Liu, Zhao Lu, Wanxin Yang, Ming Huang, Xiaohua Tong",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://www.mdpi.com/2072-4292/10/5/770",
+      "url": "https://mdpi-res.com/d_attachment/remotesensing/remotesensing-10-00770/article_deploy/html/images/remotesensing-10-00770-g001.png",
+      "date": "",
+      "original": "",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -506,6 +517,12 @@
       "B3",
       "C3",
       "D3"
+    ],
+    "I61": [
+      "B1",
+      "B2",
+      "C2",
+      "D2"
     ]
   }
 }

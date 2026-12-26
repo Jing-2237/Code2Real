@@ -38,7 +38,8 @@
       "caption": "高角度向下看，阶道以短而窄的踏步穿过宽深的坐席。",
       "width": 960,
       "height": 640,
-      "sha256": "39674f003d978230c00b03185ef1f05eab515a173bfbe3ad8b286d8b19594b4b"
+      "sha256": "39674f003d978230c00b03185ef1f05eab515a173bfbe3ad8b286d8b19594b4b",
+      "kind": "踏面局部"
     },
     {
       "id": "I06",
@@ -46,7 +47,8 @@
       "caption": "石座近景，承坐面和竖向石面之间有斑驳磨损与不齐的接缝。",
       "width": 960,
       "height": 640,
-      "sha256": "ffe1ea1aa39e577651033afc6eafaad5260da908233b1222f9b4c9af5c91d797"
+      "sha256": "ffe1ea1aa39e577651033afc6eafaad5260da908233b1222f9b4c9af5c91d797",
+      "kind": "石座近照"
     },
     {
       "id": "I07",
@@ -102,7 +104,8 @@
       "caption": "旧照可清楚分辨环形坐席与下方表演场的同心关系，只取平面结构。",
       "width": 960,
       "height": 602,
-      "sha256": "e9c44825a854f4d6f154196d4e8f7d1e1333c8023508d4316fae1e84cd6eb436"
+      "sha256": "e9c44825a854f4d6f154196d4e8f7d1e1333c8023508d4316fae1e84cd6eb436",
+      "kind": "历史照片"
     },
     {
       "id": "I14",
@@ -182,7 +185,8 @@
       "caption": "磨损座沿和阶道并排，可见石块间草缝和局部崩边。",
       "width": 960,
       "height": 640,
-      "sha256": "e13f7f19c54e6a5c74833a816bbad5ebcf5de9379c98223fd207ff1c09bccafc"
+      "sha256": "e13f7f19c54e6a5c74833a816bbad5ebcf5de9379c98223fd207ff1c09bccafc",
+      "kind": "磨损细节"
     },
     {
       "id": "I24",
@@ -191,6 +195,24 @@
       "width": 960,
       "height": 720,
       "sha256": "abd2ad0714b1d0f1ddaa54a7dd3559508ccfc1dfa77b7ebc0bb1fd91e9a185d6"
+    },
+    {
+      "id": "I61",
+      "file": "sandbox/images/I61.jpg",
+      "caption": "德弗拉斯的剧场复原平面把环形过道、放射状阶梯和圆场轮廓放在同一尺度。把视点标在偏轴的过道上，沿阶道找向圆场的方向。图上复原的舞台房屋不能加入今天的遗址。",
+      "width": 1478,
+      "height": 1242,
+      "sha256": "4e78f5a88b6dc08859dee1b098ae3e3e965833c18189ccf22a113217a0894ba3",
+      "kind": "建筑平面"
+    },
+    {
+      "id": "I62",
+      "file": "sandbox/images/I62.jpg",
+      "caption": "1890 年遗址总平面右下角标有剧场。顺看台背后的坡地和圆场前方的缓地，判断远景应从哪一侧展开。总平面给不出今天林冠的高度或每棵树的位置。",
+      "width": 1504,
+      "height": 1268,
+      "sha256": "860fa726d880e80d593a49cac55a72a0dbbae609bdb11a96d752b4e9e91aff53",
+      "kind": "历史地图"
     }
   ],
   "texts": [

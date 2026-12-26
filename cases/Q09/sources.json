@@ -307,6 +307,61 @@
       "date": "2018-10-06 16:28:55",
       "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/Human_taking_a_picture_in_Westduinpark%2C_The_Hague_%28DSCF1474%29.jpg",
       "scope": "public"
+    },
+    {
+      "id": "I61",
+      "author": "en:User:HeadMouse, traced by User:Stannered",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Monorail_diagram_tires.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Monorail_diagram_tires.svg/960px-Monorail_diagram_tires.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2007-05-14; 2008-01-08",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Monorail_diagram_tires.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I62",
+      "author": "Nekosuki600 at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Monorail-straddle.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Monorail-straddle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "5 May 2009 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Monorail-straddle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I63",
+      "author": "PekePON",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Showajima_depot_2015-03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Showajima_depot_2015-03.jpg/960px-Showajima_depot_2015-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2015-02-22 10:50:16",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Showajima_depot_2015-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I64",
+      "author": "PekePON",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Showajima_depot_2015-02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Showajima_depot_2015-02.jpg/960px-Showajima_depot_2015-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2015-02-22 10:46:42",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/de/Showajima_depot_2015-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
+    },
+    {
+      "id": "I65",
+      "author": "PekePON",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Showajima_depot_2015-06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Showajima_depot_2015-06.jpg/960px-Showajima_depot_2015-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2015-02-22 11:10:11",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/Showajima_depot_2015-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -625,6 +680,29 @@
       "B4",
       "C3",
       "D2"
+    ],
+    "I61": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "I62": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "I63": [
+      "B3",
+      "D1"
+    ],
+    "I64": [
+      "B3",
+      "D1",
+      "D2"
+    ],
+    "I65": [
+      "B3",
+      "D1"
     ]
   }
 }

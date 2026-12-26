@@ -296,6 +296,17 @@
       "date": "",
       "original": "",
       "scope": "public"
+    },
+    {
+      "id": "I63",
+      "author": "NASA Manned Spacecraft Center，Apollo 17，图纸 9.1",
+      "license": "Public domain (U.S. Government work)",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "page": "https://www.apollojournals.org/alsj/LRVSysHndbkA17.pdf#page=73",
+      "url": "https://www.apollojournals.org/alsj/LRVSysHndbkA17.pdf#page=73",
+      "date": "",
+      "original": "",
+      "scope": "public"
     }
   ],
   "documents": {
@@ -626,6 +637,11 @@
       "B3",
       "C3",
       "D1"
+    ],
+    "I63": [
+      "B1",
+      "C2",
+      "D3"
     ]
   }
 }

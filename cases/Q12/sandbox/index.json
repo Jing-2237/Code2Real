@@ -70,7 +70,8 @@
       "caption": "一条低云横过谷底，上方仍露出远处山峰，观察云层的遮挡顺序。",
       "width": 960,
       "height": 640,
-      "sha256": "28a07725386626a34461742326ebbc0f19fc5fa8796e5953751cf18c144d0743"
+      "sha256": "28a07725386626a34461742326ebbc0f19fc5fa8796e5953751cf18c144d0743",
+      "kind": "云层遮挡"
     },
     {
       "id": "I10",
@@ -166,7 +167,8 @@
       "caption": "瀑口到水雾的连续落差，底部可见虹彩；阴天题目不照搬彩虹。",
       "width": 960,
       "height": 638,
-      "sha256": "a784815c5f224b0a01c1145d1e485c104f833b83a8234aea87720c5be634cdbb"
+      "sha256": "a784815c5f224b0a01c1145d1e485c104f833b83a8234aea87720c5be634cdbb",
+      "kind": "瀑口近照"
     },
     {
       "id": "I22",
@@ -182,7 +184,8 @@
       "caption": "左侧花岗岩崖近照，纵向岩缝贯穿较亮受光面。",
       "width": 960,
       "height": 1280,
-      "sha256": "d4262f4bc7101924b9c5b125569c9ec95ea3275c259d7140814dd5c70d9fda6d"
+      "sha256": "d4262f4bc7101924b9c5b125569c9ec95ea3275c259d7140814dd5c70d9fda6d",
+      "kind": "岩面纹理"
     },
     {
       "id": "I24",
@@ -206,7 +209,8 @@
       "caption": "从谷底看半穹顶，一侧陡直、另一侧平缓弯下；只取轮廓，不沿用近距比例。",
       "width": 960,
       "height": 636,
-      "sha256": "9b9231f9934783bb6702bf24ec3ccd1066f0db4a924b4c63fd59099693fa3294"
+      "sha256": "9b9231f9934783bb6702bf24ec3ccd1066f0db4a924b4c63fd59099693fa3294",
+      "kind": "地貌细部"
     },
     {
       "id": "I27",
@@ -215,6 +219,33 @@
       "width": 960,
       "height": 636,
       "sha256": "0939ad6df09befa8f00d321541f43e1ec2b8350dc931797c3234ba1c5f6cf136"
+    },
+    {
+      "id": "I61",
+      "file": "sandbox/images/I61.jpg",
+      "caption": "美国国家公园管理局谷地图。先从左下角 Tunnel View 向谷内连线，北侧的 El Capitan 与南侧的 Bridalveil Fall 分居两边，Half Dome 更远。地图朝向不能直接当画面左右。",
+      "width": 960,
+      "height": 388,
+      "sha256": "665a62504fc2bc2d8b24e2c0da8c4aa6a94c0dc11f1f912d7e3f3cbd991fc0d9",
+      "kind": "地形定位"
+    },
+    {
+      "id": "I62",
+      "file": "sandbox/images/I62.jpg",
+      "caption": "步道图上的明暗起伏标出谷底夹在陡壁之间的位置。先读地形遮挡，再用实景确认崖顶相对林线的高度，公路线不需绘入远景。",
+      "width": 2799,
+      "height": 1567,
+      "sha256": "31df3632fa9df37da94ac4eb094102ddbb307dab49ea473b4b6de5436a6da8b7",
+      "kind": "地形图"
+    },
+    {
+      "id": "I63",
+      "file": "sandbox/images/I63.jpg",
+      "caption": "谷地岩性分区叠在山体起伏底图上，适合追踪谷壁转向和支谷切口。底图色彩是地质图例，岩石的干湿颜色以现场照片为准。",
+      "width": 4900,
+      "height": 2704,
+      "sha256": "01a174663010f4f4199eafd21389b8b08005dcdd0683fa3d30e2737da5eaf222",
+      "kind": "地质图"
     }
   ],
   "texts": [
