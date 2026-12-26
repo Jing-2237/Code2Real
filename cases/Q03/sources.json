@@ -1,0 +1,621 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Rowanwindwhistler",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:RedactoresDeLaConstituci%C3%B3nChina1913TemploDelCielo.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/RedactoresDeLaConstituci%C3%B3nChina1913TemploDelCielo.jpg",
+      "date": "circa 1917date QS:P,+1917-00-00T00:00:00Z/9,P148",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ef/RedactoresDeLaConstituci%C3%B3nChina1913TemploDelCielo.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "Sanshichiro Yamamoto",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven,_from_Peking_(1906).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Temple_of_Heaven%2C_from_Peking_%281906%29.jpg/960px-Temple_of_Heaven%2C_from_Peking_%281906%29.jpg",
+      "date": "before 1906date QS:P,+1906-00-00T00:00:00Z/7,P13",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/92/Temple_of_Heaven%2C_from_Peking_%281906%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "Scan by NYPL",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven,_Pekin_(NYPL_Hades-2359357-4043713).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Temple_of_Heaven%2C_Pekin_%28NYPL_Hades-2359357-4043713%29.jpg/960px-Temple_of_Heaven%2C_Pekin_%28NYPL_Hades-2359357-4043713%29.jpg",
+      "date": "1907",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Temple_of_Heaven%2C_Pekin_%28NYPL_Hades-2359357-4043713%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "thierrytutin",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2010_CHINE_(4548429704).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2010_CHINE_%284548429704%29.jpg/960px-2010_CHINE_%284548429704%29.jpg",
+      "date": "2010-04-07 09:07:36",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/be/2010_CHINE_%284548429704%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "Scorewith German",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_-_panoramio_(6).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_-_panoramio_%286%29.jpg/960px-Temple_of_Heaven_-_panoramio_%286%29.jpg",
+      "date": "Taken on 23 May 2014",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Temple_of_Heaven_-_panoramio_%286%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Beijing_-_Temple_of_Heaven_Park_IMG_5086_Hall_of_Prayer_for_Good_Harvest.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Beijing_-_Temple_of_Heaven_Park_IMG_5086_Hall_of_Prayer_for_Good_Harvest.jpg/960px-Beijing_-_Temple_of_Heaven_Park_IMG_5086_Hall_of_Prayer_for_Good_Harvest.jpg",
+      "date": "2017-07-13 11:12:34",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/Beijing_-_Temple_of_Heaven_Park_IMG_5086_Hall_of_Prayer_for_Good_Harvest.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Rijksmuseum",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Altaar_des_Hemels_te_Peking,_RP-F-2005-21-52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Altaar_des_Hemels_te_Peking%2C_RP-F-2005-21-52.jpg/960px-Altaar_des_Hemels_te_Peking%2C_RP-F-2005-21-52.jpg",
+      "date": "ca. 1915 - in of voor 1920",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Altaar_des_Hemels_te_Peking%2C_RP-F-2005-21-52.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "capitaine Plaisant",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_du_Ciel_%C3%A0_P%C3%A9kin.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Temple_du_Ciel_%C3%A0_P%C3%A9kin.jpg/960px-Temple_du_Ciel_%C3%A0_P%C3%A9kin.jpg",
+      "date": "between 1900 and 1901date QS:P,+1900-00-00T00:00",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Temple_du_Ciel_%C3%A0_P%C3%A9kin.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "Charles A WIlson",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Wilson_-_Voyage_autour_du_monde,_1923_(page_173_crop).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Wilson_-_Voyage_autour_du_monde%2C_1923_%28page_173_crop%29.jpg/960px-Wilson_-_Voyage_autour_du_monde%2C_1923_%28page_173_crop%29.jpg",
+      "date": "1923",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Wilson_-_Voyage_autour_du_monde%2C_1923_%28page_173_crop%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "White, Herbert C.",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%A3%87%E5%85%A8%E6%99%AF.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/%E5%A4%A9%E5%A3%87%E5%85%A8%E6%99%AF.jpg/960px-%E5%A4%A9%E5%A3%87%E5%85%A8%E6%99%AF.jpg",
+      "date": "between 1922 and 1927date QS:P,+1922-00-00T00:00",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%E5%A4%A9%E5%A3%87%E5%85%A8%E6%99%AF.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "Vera Buhl",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:China_peking1_(13).JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/China_peking1_%2813%29.JPG/960px-China_peking1_%2813%29.JPG",
+      "date": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0b/China_peking1_%2813%29.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_China-6939.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Flickr_-_archer10_%28Dennis%29_-_China-6939.jpg/960px-Flickr_-_archer10_%28Dennis%29_-_China-6939.jpg",
+      "date": "2006-11-25 10:55",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Flickr_-_archer10_%28Dennis%29_-_China-6939.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "yeowatzup",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiantan_(Temple_of_Heaven),_Beijing_(149187725).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Tiantan_%28Temple_of_Heaven%29%2C_Beijing_%28149187725%29.jpg/960px-Tiantan_%28Temple_of_Heaven%29%2C_Beijing_%28149187725%29.jpg",
+      "date": "2006-05-01 00:00",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Tiantan_%28Temple_of_Heaven%29%2C_Beijing_%28149187725%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "Francisco Anzola",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:TempleHeaven_(6840099208).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/TempleHeaven_%286840099208%29.jpg/960px-TempleHeaven_%286840099208%29.jpg",
+      "date": "2011-10-11 01:50",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/TempleHeaven_%286840099208%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "Hermann Luyken",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:2014.09.29.170014_Temple_of_Heaven_Bejing.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2014.09.29.170014_Temple_of_Heaven_Bejing.jpg/960px-2014.09.29.170014_Temple_of_Heaven_Bejing.jpg",
+      "date": "2014-09-29 17:00:14",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/15/2014.09.29.170014_Temple_of_Heaven_Bejing.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "PIERRE ANDRE LECLERCQ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pekin_(229).JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Pekin_%28229%29.JPG/960px-Pekin_%28229%29.JPG",
+      "date": "2011-09-11 07:33:09",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/24/Pekin_%28229%29.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "Dino Quinzani from Brescia, Italy",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tempio_della_pace_celeste_(7949626930).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Tempio_della_pace_celeste_%287949626930%29.jpg/960px-Tempio_della_pace_celeste_%287949626930%29.jpg",
+      "date": "2012-08-12 14:59",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Tempio_della_pace_celeste_%287949626930%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "thierrytutin",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2010_CHINE_(4548540388).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2010_CHINE_%284548540388%29.jpg/960px-2010_CHINE_%284548540388%29.jpg",
+      "date": "2010-04-07 09:17:47",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/2010_CHINE_%284548540388%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "Kuan Li",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dongcheng,_Beijing,_China_-_panoramio_(71).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Dongcheng%2C_Beijing%2C_China_-_panoramio_%2871%29.jpg/960px-Dongcheng%2C_Beijing%2C_China_-_panoramio_%2871%29.jpg",
+      "date": "6 January 2015 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Dongcheng%2C_Beijing%2C_China_-_panoramio_%2871%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "Zhou Guanhuai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A4%A9%E5%9D%9B%E7%A5%88%E5%B9%B4%E6%AE%BF.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A4%A9%E5%9D%9B%E7%A5%88%E5%B9%B4%E6%AE%BF.jpg/960px-%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A4%A9%E5%9D%9B%E7%A5%88%E5%B9%B4%E6%AE%BF.jpg",
+      "date": "2008-08-22 13:05:13",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/28/%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A4%A9%E5%9D%9B%E7%A5%88%E5%B9%B4%E6%AE%BF.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "Tony Bertolino tonybert89",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Beijing_(Unsplash).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Beijing_%28Unsplash%29.jpg/960px-Beijing_%28Unsplash%29.jpg",
+      "date": "2015-08-07",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Beijing_%28Unsplash%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "Nikolaj Potanin from Russia",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%A5%88%E5%B9%B4%E6%AE%BF_-_Hall_of_Prayer_for_Good_Harvests_(8006744566).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%E7%A5%88%E5%B9%B4%E6%AE%BF_-_Hall_of_Prayer_for_Good_Harvests_%288006744566%29.jpg/960px-%E7%A5%88%E5%B9%B4%E6%AE%BF_-_Hall_of_Prayer_for_Good_Harvests_%288006744566%29.jpg",
+      "date": "2012-07-22 15:28",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%E7%A5%88%E5%B9%B4%E6%AE%BF_-_Hall_of_Prayer_for_Good_Harvests_%288006744566%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "Hermann Luyken",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:2014.09.29.165806_Ornaments_Temple_of_Heaven_Bejing.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2014.09.29.165806_Ornaments_Temple_of_Heaven_Bejing.jpg/960px-2014.09.29.165806_Ornaments_Temple_of_Heaven_Bejing.jpg",
+      "date": "2014-09-29 16:58:06",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b4/2014.09.29.165806_Ornaments_Temple_of_Heaven_Bejing.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "Hermann Luyken",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:2014.09.29.170221_Temple_of_Heaven_Bejing.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2014.09.29.170221_Temple_of_Heaven_Bejing.jpg/960px-2014.09.29.170221_Temple_of_Heaven_Bejing.jpg",
+      "date": "2014-09-29 17:02:21",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/2014.09.29.170221_Temple_of_Heaven_Bejing.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I25",
+      "author": "黃逸樂（世界首窮）",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_-_panoramio_(8).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Temple_of_Heaven_-_panoramio_%288%29.jpg/960px-Temple_of_Heaven_-_panoramio_%288%29.jpg",
+      "date": "Taken on 26 August 2014",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Temple_of_Heaven_-_panoramio_%288%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I26",
+      "author": "SieDa",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Himmelstempel_100_2969.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Himmelstempel_100_2969.jpg/960px-Himmelstempel_100_2969.jpg",
+      "date": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Himmelstempel_100_2969.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I27",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:VM_Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvests_-_building_details_4547.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/VM_Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvests_-_building_details_4547.jpg/960px-VM_Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvests_-_building_details_4547.jpg",
+      "date": "2009-07-04",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/VM_Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvests_-_building_details_4547.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I28",
+      "author": "Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Roof_detail_(2916138737).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Roof_detail_%282916138737%29.jpg/960px-Roof_detail_%282916138737%29.jpg",
+      "date": "2008-10-02 07:02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/Roof_detail_%282916138737%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I29",
+      "author": "No machine-readable author provided. Mr. Tickle assumed (based on copyright claims).",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:Tile_detail_Temple_of_Heaven_(Beijing).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Tile_detail_Temple_of_Heaven_%28Beijing%29.jpg/960px-Tile_detail_Temple_of_Heaven_%28Beijing%29.jpg",
+      "date": "2004-02-01 17:23",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tile_detail_Temple_of_Heaven_%28Beijing%29.jpg",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S1": {
+      "label": "布里斯托大学 · Sw16-013 旧影",
+      "url": "https://hpcbristol.net/visual/sw16-013"
+    },
+    "S2": {
+      "label": "北京市公园管理中心 · 祈年殿",
+      "url": "https://gygl.beijing.gov.cn/mlgy/mlgy_gyjg01/201912/t20191211_1048233.html"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S1",
+    "T02": "V",
+    "T03": "V",
+    "T04": "P",
+    "T05": "S2",
+    "T06": "S2",
+    "T07": "S2",
+    "T08": "S2",
+    "T09": "V",
+    "T10": "S2",
+    "T11": "V",
+    "T12": "S2",
+    "T13": "S2",
+    "T14": "V",
+    "T15": "S2",
+    "T16": "V",
+    "T17": "G",
+    "T18": "G",
+    "T19": "G",
+    "T20": "V",
+    "T21": "V",
+    "T22": "V",
+    "T23": "V"
+  },
+  "detail_evidence": {
+    "T21": [
+      "I05",
+      "I28",
+      "I29"
+    ],
+    "T22": [
+      "I15",
+      "I21",
+      "I28"
+    ],
+    "T23": [
+      "I05",
+      "I27",
+      "I28"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T02": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T03": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T04": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T05": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "T06": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "T07": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "T08": [
+      "B3",
+      "C2",
+      "D4"
+    ],
+    "T09": [
+      "B3",
+      "C2",
+      "D3"
+    ],
+    "T10": [
+      "B3",
+      "C4",
+      "D3"
+    ],
+    "T11": [
+      "B3",
+      "C4",
+      "D3"
+    ],
+    "T12": [
+      "B2",
+      "C3",
+      "D2"
+    ],
+    "T13": [
+      "B4",
+      "C3",
+      "D1"
+    ],
+    "T14": [
+      "B4",
+      "C3",
+      "D1"
+    ],
+    "T15": [
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "T16": [
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "T17": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "T18": [
+      "B3",
+      "C4",
+      "D4"
+    ],
+    "T19": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "T20": [
+      "B1",
+      "C2",
+      "D4"
+    ],
+    "I01": [
+      "B1",
+      "D4"
+    ],
+    "I02": [
+      "B1",
+      "B3",
+      "C2",
+      "D4"
+    ],
+    "I03": [
+      "C1",
+      "D4"
+    ],
+    "I04": [
+      "C1"
+    ],
+    "I05": [
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "I06": [
+      "B2",
+      "C4",
+      "D3"
+    ],
+    "I07": [
+      "B1",
+      "C1",
+      "C2"
+    ],
+    "I08": [
+      "B3",
+      "C2",
+      "D4",
+      "B1"
+    ],
+    "I09": [
+      "B3",
+      "D3"
+    ],
+    "I10": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "I11": [
+      "C4"
+    ],
+    "I12": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "I13": [
+      "B4",
+      "C4"
+    ],
+    "I14": [
+      "B2",
+      "C2"
+    ],
+    "I15": [
+      "B4",
+      "D1"
+    ],
+    "I16": [
+      "C2",
+      "D3"
+    ],
+    "I17": [
+      "C3",
+      "D2"
+    ],
+    "I18": [
+      "B2",
+      "D3"
+    ],
+    "I19": [
+      "C4",
+      "B3"
+    ],
+    "I20": [
+      "C3",
+      "D1"
+    ],
+    "I21": [
+      "B4",
+      "D1",
+      "D2"
+    ],
+    "I22": [
+      "C1"
+    ],
+    "I23": [
+      "B4"
+    ],
+    "I24": [
+      "C4",
+      "B4"
+    ],
+    "I25": [
+      "B3",
+      "D3"
+    ],
+    "I26": [
+      "B2",
+      "C3",
+      "D2"
+    ],
+    "I27": [
+      "B4",
+      "D2"
+    ],
+    "I28": [
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "I29": [
+      "B4",
+      "D1"
+    ],
+    "T21": [
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "T22": [
+      "B4",
+      "C3",
+      "D1"
+    ],
+    "T23": [
+      "B4",
+      "C3",
+      "D2"
+    ]
+  }
+}

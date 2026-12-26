@@ -1,0 +1,600 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Peellden",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:TheWoodenTowerOfYing1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/TheWoodenTowerOfYing1.jpg",
+      "date": "2007-07-14",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c2/TheWoodenTowerOfYing1.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "Zeus1234",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Muta_4.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Muta_4.jpg/960px-Muta_4.jpg",
+      "date": "2009-05-29",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Muta_4.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-48-04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-48-04.jpg/960px-Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-48-04.jpg",
+      "date": "2013-08-30 12:48:04",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-48-04.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-58-45.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-58-45.jpg/960px-Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-58-45.jpg",
+      "date": "2013-08-30 12:58:45",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-58-45.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-02-15.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-02-15.jpg/960px-Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-02-15.jpg",
+      "date": "2013-08-30 13:02:15",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-02-15.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Antigng",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%94%E5%8D%97%E9%9D%A2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%94%E5%8D%97%E9%9D%A2.jpg/960px-%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%94%E5%8D%97%E9%9D%A2.jpg",
+      "date": "2015-07-13 16:49:20",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%94%E5%8D%97%E9%9D%A2.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Antigng",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%94%E5%8C%97%E9%9D%A2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%94%E5%8C%97%E9%9D%A2.jpg/960px-%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%94%E5%8C%97%E9%9D%A2.jpg",
+      "date": "2015-07-13 17:05:22",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c1/%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%94%E5%8C%97%E9%9D%A2.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "林高志",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F394.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F394.jpg/960px-%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F394.jpg",
+      "date": "2008-10-14 14:33:41",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F394.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "林高志",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F570.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F570.jpg/960px-%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F570.jpg",
+      "date": "2008-10-14 15:36:36",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F570.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "亜東印画協会",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_12_095_%22%E6%87%89%E7%B8%A3%EF%BC%88%E6%99%89%E5%8C%97%EF%BC%89%22.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_12_095_%22%E6%87%89%E7%B8%A3%EF%BC%88%E6%99%89%E5%8C%97%EF%BC%89%22.jpg",
+      "date": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_12_095_%22%E6%87%89%E7%B8%A3%EF%BC%88%E6%99%89%E5%8C%97%EF%BC%89%22.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20250604_Ying_Xian_Muta_(080826).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/20250604_Ying_Xian_Muta_%28080826%29.jpg/960px-20250604_Ying_Xian_Muta_%28080826%29.jpg",
+      "date": "2025-06-04 08:08:26",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2c/20250604_Ying_Xian_Muta_%28080826%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "Gisling",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fogong_temple_corner_dougong.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Fogong_temple_corner_dougong.JPG/960px-Fogong_temple_corner_dougong.JPG",
+      "date": "2007-10",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Fogong_temple_corner_dougong.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-54-25.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-54-25.jpg/960px-Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-54-25.jpg",
+      "date": "2013-08-30 12:54:25",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-54-25.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-56-39.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-56-39.jpg/960px-Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-56-39.jpg",
+      "date": "2013-08-30 12:56:39",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-56-39.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-08-52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-08-52.jpg/960px-Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-08-52.jpg",
+      "date": "2013-08-30 13:08:52",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-08-52.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "林高志",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F375.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F375.jpg/960px-%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F375.jpg",
+      "date": "2008-10-14 14:25:22",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F375.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "林高志",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F395.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F395.jpg/960px-%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F395.jpg",
+      "date": "2008-10-14 14:33:52",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/92/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F395.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "林高志",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F564.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F564.jpg/960px-%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F564.jpg",
+      "date": "2008-10-14 15:28:01",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F564.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "Charlie fong",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pagodaoffogongtemple2019.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Pagodaoffogongtemple2019.jpg/960px-Pagodaoffogongtemple2019.jpg",
+      "date": "2019-09-28 17:06:03",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Pagodaoffogongtemple2019.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-38-24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-38-24.jpg/960px-Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-38-24.jpg",
+      "date": "2013-08-30 12:38:24",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-38-24.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-43-06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-43-06.jpg/960px-Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-43-06.jpg",
+      "date": "2013-08-30 12:43:06",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-43-06.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-02-09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-02-09.jpg/960px-Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-02-09.jpg",
+      "date": "2013-08-30 13:02:09",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_13-02-09.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "林高志",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F419.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F419.jpg/960px-%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F419.jpg",
+      "date": "2008-10-14 15:02:06",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/59/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F419.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "林高志",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F561.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F561.jpg/960px-%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F561.jpg",
+      "date": "2008-10-14 15:23:24",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%E4%B8%AD%E5%9C%8B%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E5%8F%A4%E8%B9%9F561.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I25",
+      "author": "ScareCriterion12",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%942020_(5).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%942020_%285%29.jpg/960px-%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%942020_%285%29.jpg",
+      "date": "2020-07-19 11:07:21",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%E5%BA%94%E5%8E%BF%E6%9C%A8%E5%A1%942020_%285%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I26",
+      "author": "Dquai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pedestrians_in_Wangfujing.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Pedestrians_in_Wangfujing.jpg/960px-Pedestrians_in_Wangfujing.jpg",
+      "date": "2000sdate QS:P,+2000-00-00T00:00:00Z/8",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Pedestrians_in_Wangfujing.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I27",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-55-19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-55-19.jpg/960px-Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-55-19.jpg",
+      "date": "2013-08-30 12:55:19",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Yingxian_Fogong_Si_Shijia_Ta_2013.08.30_12-55-19.jpg",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S1": {
+      "label": "合肥工业大学 · 木塔实景",
+      "url": "https://civil.hfut.edu.cn/2025/0104/c12292a309748/page.htm"
+    },
+    "S2": {
+      "label": "广东工业大学 · 建筑史",
+      "url": "https://jianzhushi.gdut.edu.cn/info/1182/1311.htm"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S2",
+    "T02": "S1",
+    "T03": "S1",
+    "T04": "V",
+    "T05": "V",
+    "T06": "S1",
+    "T07": "S2",
+    "T08": "S1",
+    "T09": "S2",
+    "T10": "S2",
+    "T11": "V",
+    "T12": "V",
+    "T13": "V",
+    "T14": "V",
+    "T15": "V",
+    "T16": "S1",
+    "T17": "V",
+    "T18": "G",
+    "T19": "G",
+    "T20": "G",
+    "T21": "V",
+    "T22": "V",
+    "T23": "V"
+  },
+  "detail_evidence": {
+    "T21": [
+      "I21",
+      "I22",
+      "I25"
+    ],
+    "T22": [
+      "I12",
+      "I25"
+    ],
+    "T23": [
+      "I13",
+      "I21",
+      "I22"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T02": [
+      "B1",
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "T03": [
+      "B1",
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "T04": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T05": [
+      "B1",
+      "C1",
+      "C4",
+      "D4"
+    ],
+    "T06": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "T07": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "T08": [
+      "B2",
+      "C2",
+      "C3",
+      "D1"
+    ],
+    "T09": [
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "T10": [
+      "B3",
+      "C2",
+      "D2"
+    ],
+    "T11": [
+      "B3",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "T12": [
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "T13": [
+      "B3",
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "T14": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "T15": [
+      "B4",
+      "C3",
+      "D3"
+    ],
+    "T16": [
+      "B4",
+      "D1"
+    ],
+    "T17": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "T18": [
+      "B1",
+      "C4",
+      "D4"
+    ],
+    "T19": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "T20": [
+      "B1",
+      "C4",
+      "D4"
+    ],
+    "I01": [
+      "B1",
+      "C4",
+      "D4"
+    ],
+    "I02": [
+      "C1",
+      "D4"
+    ],
+    "I03": [
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "I04": [
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "I05": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I06": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "I07": [
+      "B2",
+      "D1"
+    ],
+    "I08": [
+      "B3",
+      "B4",
+      "D2"
+    ],
+    "I09": [
+      "C1",
+      "D4"
+    ],
+    "I10": [
+      "B1",
+      "D3"
+    ],
+    "I11": [
+      "B2",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "I12": [
+      "B4",
+      "D1"
+    ],
+    "I13": [
+      "B3",
+      "B4",
+      "D2"
+    ],
+    "I14": [
+      "B3",
+      "D2"
+    ],
+    "I15": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "I16": [
+      "C4",
+      "D4"
+    ],
+    "I17": [
+      "B4",
+      "D2"
+    ],
+    "I18": [
+      "C1",
+      "C2"
+    ],
+    "I19": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "I20": [
+      "B1",
+      "D3"
+    ],
+    "I21": [
+      "B3",
+      "C3",
+      "D3",
+      "B4"
+    ],
+    "I22": [
+      "B4",
+      "D2"
+    ],
+    "I23": [
+      "C2",
+      "D1"
+    ],
+    "I24": [
+      "C1"
+    ],
+    "I25": [
+      "B4",
+      "C3"
+    ],
+    "I26": [
+      "C4",
+      "D4"
+    ],
+    "I27": [
+      "B3",
+      "B4",
+      "D2"
+    ],
+    "T21": [
+      "B4",
+      "C3",
+      "D3"
+    ],
+    "T22": [
+      "B4",
+      "C2",
+      "D1"
+    ],
+    "T23": [
+      "B3",
+      "C3",
+      "D2"
+    ]
+  }
+}

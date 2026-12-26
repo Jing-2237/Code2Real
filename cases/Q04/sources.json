@@ -1,0 +1,541 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Popolon",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Fujian-Chengqi_lou.Great_world.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Fujian-Chengqi_lou.Great_world.jpg/960px-Fujian-Chengqi_lou.Great_world.jpg",
+      "date": "2012-05-06",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Fujian-Chengqi_lou.Great_world.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_-_inside_-_DSCF3223.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Chengqi_Lou_-_inside_-_DSCF3223.JPG/960px-Chengqi_Lou_-_inside_-_DSCF3223.JPG",
+      "date": "2012-03-02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chengqi_Lou_-_inside_-_DSCF3223.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_-_inside_-_ground_level_walkway_-_DSCF3233.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chengqi_Lou_-_inside_-_ground_level_walkway_-_DSCF3233.JPG/960px-Chengqi_Lou_-_inside_-_ground_level_walkway_-_DSCF3233.JPG",
+      "date": "2012-03-02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Chengqi_Lou_-_inside_-_ground_level_walkway_-_DSCF3233.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "Hiroki Ogawa",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_(7).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%287%29.jpg/960px-Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%287%29.jpg",
+      "date": "24 April 2016 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/38/Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%287%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "Hiroki Ogawa",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_(10).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%2810%29.jpg/960px-Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%2810%29.jpg",
+      "date": "24 April 2016 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%2810%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Hiroki Ogawa",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_(12).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%2812%29.jpg/960px-Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%2812%29.jpg",
+      "date": "24 April 2016 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%2812%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Motohiro Sunouchi",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_DSC5158_(16197094475).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Chengqi_Lou_DSC5158_%2816197094475%29.jpg/960px-Chengqi_Lou_DSC5158_%2816197094475%29.jpg",
+      "date": "2014-12-21 12:55",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Chengqi_Lou_DSC5158_%2816197094475%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "Motohiro Sunouchi",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_DSC5159_ff_(16197099665).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Chengqi_Lou_DSC5159_ff_%2816197099665%29.jpg/960px-Chengqi_Lou_DSC5159_ff_%2816197099665%29.jpg",
+      "date": "2014-12-21 13:02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/Chengqi_Lou_DSC5159_ff_%2816197099665%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_-_inside_-_walkway_-_DSCF3200.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Chengqi_Lou_-_inside_-_walkway_-_DSCF3200.JPG/960px-Chengqi_Lou_-_inside_-_walkway_-_DSCF3200.JPG",
+      "date": "2012-03-02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Chengqi_Lou_-_inside_-_walkway_-_DSCF3200.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_-_inside_-_roof_element_-_DSCF3219.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Chengqi_Lou_-_inside_-_roof_element_-_DSCF3219.JPG/960px-Chengqi_Lou_-_inside_-_roof_element_-_DSCF3219.JPG",
+      "date": "2012-03-02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Chengqi_Lou_-_inside_-_roof_element_-_DSCF3219.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_-_inside_-_DSCF3224.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Chengqi_Lou_-_inside_-_DSCF3224.JPG/960px-Chengqi_Lou_-_inside_-_DSCF3224.JPG",
+      "date": "2012-03-02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Chengqi_Lou_-_inside_-_DSCF3224.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_-_inside_-_ground_level_walkway_-_DSCF3234.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Chengqi_Lou_-_inside_-_ground_level_walkway_-_DSCF3234.JPG/960px-Chengqi_Lou_-_inside_-_ground_level_walkway_-_DSCF3234.JPG",
+      "date": "2012-03-02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Chengqi_Lou_-_inside_-_ground_level_walkway_-_DSCF3234.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "张元柏",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2012_%E6%B0%B8%E5%AE%9A%E3%80%81%E5%8D%97%E9%9D%96_%E5%9C%9F%E6%A5%BC_%E6%89%BF%E5%90%AF%E6%A5%BC%E5%86%85%E9%83%A8_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2012_%E6%B0%B8%E5%AE%9A%E3%80%81%E5%8D%97%E9%9D%96_%E5%9C%9F%E6%A5%BC_%E6%89%BF%E5%90%AF%E6%A5%BC%E5%86%85%E9%83%A8_-_panoramio.jpg/960px-2012_%E6%B0%B8%E5%AE%9A%E3%80%81%E5%8D%97%E9%9D%96_%E5%9C%9F%E6%A5%BC_%E6%89%BF%E5%90%AF%E6%A5%BC%E5%86%85%E9%83%A8_-_panoramio.jpg",
+      "date": "Taken on 2 May 2012",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/2012_%E6%B0%B8%E5%AE%9A%E3%80%81%E5%8D%97%E9%9D%96_%E5%9C%9F%E6%A5%BC_%E6%89%BF%E5%90%AF%E6%A5%BC%E5%86%85%E9%83%A8_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%89%BF%E5%95%9F%E6%A8%93_Chengqi_Lou_-_panoramio_(2).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%E6%89%BF%E5%95%9F%E6%A8%93_Chengqi_Lou_-_panoramio_%282%29.jpg/960px-%E6%89%BF%E5%95%9F%E6%A8%93_Chengqi_Lou_-_panoramio_%282%29.jpg",
+      "date": "Taken on 22 May 2014",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%E6%89%BF%E5%95%9F%E6%A8%93_Chengqi_Lou_-_panoramio_%282%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "Hiroki Ogawa",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_(6).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%286%29.jpg/960px-Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%286%29.jpg",
+      "date": "24 April 2016 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Chengqilou_Hakka_Houses_Yongding_Fujian_China_%E7%A6%8F%E5%BB%BA%E7%9C%81_%E6%B0%B8%E5%AE%9A%E5%9C%9F%E6%A8%93%E7%BE%A4_%E5%AE%A2%E5%AE%B6%E6%B0%91%E5%B1%85_%E6%89%BF%E5%90%AF%E6%A5%BC_-_panoramio_%286%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "Motohiro Sunouchi",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_DSC5164_(16197124225).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Chengqi_Lou_DSC5164_%2816197124225%29.jpg/960px-Chengqi_Lou_DSC5164_%2816197124225%29.jpg",
+      "date": "2014-12-21 13:05",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/23/Chengqi_Lou_DSC5164_%2816197124225%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "Motohiro Sunouchi",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_DSC5196_(15577428743).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chengqi_Lou_DSC5196_%2815577428743%29.jpg/960px-Chengqi_Lou_DSC5196_%2815577428743%29.jpg",
+      "date": "2014-12-21 13:44",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Chengqi_Lou_DSC5196_%2815577428743%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_-_inside_-_DSCF3199.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Chengqi_Lou_-_inside_-_DSCF3199.JPG/960px-Chengqi_Lou_-_inside_-_DSCF3199.JPG",
+      "date": "2012-03-02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/70/Chengqi_Lou_-_inside_-_DSCF3199.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_-_inside_-_roof_element_-_DSCF3208.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Chengqi_Lou_-_inside_-_roof_element_-_DSCF3208.JPG/960px-Chengqi_Lou_-_inside_-_roof_element_-_DSCF3208.JPG",
+      "date": "2012-03-02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/70/Chengqi_Lou_-_inside_-_roof_element_-_DSCF3208.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_-_inside_-_walkway_-_DSCF3216.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Chengqi_Lou_-_inside_-_walkway_-_DSCF3216.JPG/960px-Chengqi_Lou_-_inside_-_walkway_-_DSCF3216.JPG",
+      "date": "2012-03-02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Chengqi_Lou_-_inside_-_walkway_-_DSCF3216.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_-_inside_-_DSCF3228.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chengqi_Lou_-_inside_-_DSCF3228.JPG/960px-Chengqi_Lou_-_inside_-_DSCF3228.JPG",
+      "date": "2012-03-02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Chengqi_Lou_-_inside_-_DSCF3228.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_06106-Fujian_(32121553564).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Chengqi_Lou_06106-Fujian_%2832121553564%29.jpg/960px-Chengqi_Lou_06106-Fujian_%2832121553564%29.jpg",
+      "date": "2017-01-01 11:09",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Chengqi_Lou_06106-Fujian_%2832121553564%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "Motohiro Sunouchi",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_DSC5175_(16011383507).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Chengqi_Lou_DSC5175_%2816011383507%29.jpg/960px-Chengqi_Lou_DSC5175_%2816011383507%29.jpg",
+      "date": "2014-12-21 13:18",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Chengqi_Lou_DSC5175_%2816011383507%29.jpg",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S1": {
+      "label": "厦门大学 · 承启楼形制",
+      "url": "https://arch.xmu.edu.cn/info/1161/17744.htm"
+    },
+    "S2": {
+      "label": "实景照片 · 四楼机位说明",
+      "url": "https://commons.wikimedia.org/wiki/File:Chengqi-Lou-DSCF3211-DSCF3214.jpg"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S1",
+    "T02": "S2",
+    "T03": "V",
+    "T04": "S1",
+    "T05": "S1",
+    "T06": "V",
+    "T07": "V",
+    "T08": "V",
+    "T09": "V",
+    "T10": "S1",
+    "T11": "V",
+    "T12": "V",
+    "T13": "V",
+    "T14": "G",
+    "T15": "G",
+    "T16": "V",
+    "T17": "V",
+    "T18": "G",
+    "T19": "G",
+    "T20": "G",
+    "T21": "V",
+    "T22": "V",
+    "T23": "V"
+  },
+  "detail_evidence": {
+    "T21": [
+      "I11",
+      "I18",
+      "I21"
+    ],
+    "T22": [
+      "I17",
+      "I21",
+      "I23"
+    ],
+    "T23": [
+      "I09",
+      "I19",
+      "I20"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "C1",
+      "D2"
+    ],
+    "T02": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "T03": [
+      "B1",
+      "C1",
+      "D2"
+    ],
+    "T04": [
+      "B2",
+      "C1",
+      "D2"
+    ],
+    "T05": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "T06": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "T07": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "T08": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T09": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T10": [
+      "B1",
+      "C1",
+      "D2"
+    ],
+    "T11": [
+      "B3",
+      "C1",
+      "D3"
+    ],
+    "T12": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "T13": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "T14": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "T15": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "T16": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "T17": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "T18": [
+      "B3",
+      "C2",
+      "D3"
+    ],
+    "T19": [
+      "B3",
+      "C2",
+      "D3"
+    ],
+    "T20": [
+      "B1",
+      "C1",
+      "D2"
+    ],
+    "I01": [
+      "B2",
+      "C1"
+    ],
+    "I02": [
+      "B1",
+      "B2",
+      "C1",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "I03": [
+      "B3",
+      "D2"
+    ],
+    "I04": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "I05": [
+      "B3",
+      "D1"
+    ],
+    "I06": [
+      "B2",
+      "D1"
+    ],
+    "I07": [
+      "B3",
+      "C1",
+      "D2",
+      "D3"
+    ],
+    "I08": [
+      "B2",
+      "D2"
+    ],
+    "I09": [
+      "B1",
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I10": [
+      "B3",
+      "C3"
+    ],
+    "I11": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "I12": [
+      "B2",
+      "D1"
+    ],
+    "I13": [
+      "C1",
+      "D2"
+    ],
+    "I14": [
+      "B3",
+      "C2",
+      "D3"
+    ],
+    "I15": [
+      "C3",
+      "D3"
+    ],
+    "I16": [
+      "C1",
+      "C2",
+      "D3"
+    ],
+    "I17": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "I18": [
+      "B1",
+      "C2",
+      "D1",
+      "B2"
+    ],
+    "I19": [
+      "B3",
+      "C3"
+    ],
+    "I20": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I21": [
+      "B3",
+      "C2",
+      "D2"
+    ],
+    "I22": [
+      "C1",
+      "D2"
+    ],
+    "I23": [
+      "B3",
+      "C2",
+      "D3"
+    ],
+    "T21": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "T22": [
+      "B3",
+      "C2",
+      "D2"
+    ],
+    "T23": [
+      "B3",
+      "C3",
+      "D3"
+    ]
+  }
+}

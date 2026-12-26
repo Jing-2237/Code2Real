@@ -1,0 +1,11 @@
+{
+  "id": "Q01",
+  "category": "中国古建筑",
+  "title": "应县木塔，数檐不数层",
+  "location": "山西 · 应县",
+  "rounds": 4,
+  "prompt": {
+    "zh": "在山西应县佛宫寺南院，拍一张秋天下午的木塔竖照。站在中轴线稍偏西的位置，退到石台和塔刹都能入画。让两名穿浅色外套的游客从塔前擦肩而过，斜阳照亮塔身的一面，背光那面仍能看见木构。我要一眼能分清底层回廊和上面几层的出檐。",
+    "en": "Take a vertical photograph of the Wooden Pagoda of Yingxian on an autumn afternoon. Stand just west of the axis in the south courtyard of Fogong Temple, far enough back to include the stone base and finial. Two visitors in light jackets pass one another. Let the sun catch one face, retaining timber detail in the shade. Keep the lower gallery distinct from the eaves above it."
+  }
+}

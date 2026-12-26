@@ -1,0 +1,11 @@
+{
+  "id": "Q03",
+  "category": "中国古建筑",
+  "title": "祈年殿，1911 年前后的冬晨",
+  "location": "北京 · 天坛",
+  "rounds": 4,
+  "prompt": {
+    "zh": "想看一张约 1911 年北京天坛祈年殿的彩色摄影复原。站在祈年门以内，沿正中的石阶向北望，保留宝顶上方一小片天空。冬日清晨，光从画面右侧擦过石栏，殿前空无一人。请让人从台面铺装和院落陈设上，看出这里还没有变成今天的游览区。",
+    "en": "Reconstruct the Hall of Prayer for Good Harvests in Beijing around 1911 as a colour photograph. Look north from inside Qinian Gate along the central stairs. Leave a sliver of sky above the finial. Low winter morning light grazes the balustrades from the right. Keep the forecourt empty, with paving and furnishings appropriate to the period before modern tourism."
+  }
+}

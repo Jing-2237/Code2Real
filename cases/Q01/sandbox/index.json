@@ -1,0 +1,337 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "file": "sandbox/images/I01.jpg",
+      "caption": "塔基前聚集一排游客，人物头顶低于入口大半，适合比对人塔尺度。",
+      "width": 851,
+      "height": 1280,
+      "sha256": "0e64a709a6026898755af9169133b9d2d1c7ab0919c84e8f74ff7ba9c53b59a0"
+    },
+    {
+      "id": "I02",
+      "file": "sandbox/images/I02.jpg",
+      "caption": "从高处望出院墙与围合的地坪，只取寺院空间关系，不沿用俯拍视角。",
+      "width": 960,
+      "height": 720,
+      "sha256": "5f1fb9e9dfdc7944d4f81f42b73700a726e2769d4e7802b8f43a76be07e52030"
+    },
+    {
+      "id": "I03",
+      "file": "sandbox/images/I03.jpg",
+      "caption": "蓝天旁的木塔斜面逐级内收，上层可见木栏与红褐墙板的分界。",
+      "width": 960,
+      "height": 1440,
+      "sha256": "9c561c055bca9524c03e8dbcf26709f42a60a6f31c855417f974946851046afd"
+    },
+    {
+      "id": "I04",
+      "file": "sandbox/images/I04.jpg",
+      "caption": "塔刹下三层木檐向两旁挑出，转角与檐边并非水平直线。",
+      "width": 960,
+      "height": 640,
+      "sha256": "1a6ddca013527dda257ba51dbe5e7fed74f7366e7b3a572d0bcaba3fce70ccaa"
+    },
+    {
+      "id": "I05",
+      "file": "sandbox/images/I05.jpg",
+      "caption": "灰色塔刹的串珠与金属轮廓，斜索一直拉向屋面。",
+      "width": 960,
+      "height": 640,
+      "sha256": "05bcc474afb8f6879cfa1cf89307bc27c8cd81b11f67a97fffb316db65a72392"
+    },
+    {
+      "id": "I06",
+      "file": "sandbox/images/I06.jpg",
+      "caption": "小径被灌木夹住，下层塔身部分被树挡住，可参照退距和庭院尺度。",
+      "width": 960,
+      "height": 1707,
+      "sha256": "8a996267242126c7eed642bf643f193dd70c5f6061be31fead978bb208e54ece"
+    },
+    {
+      "id": "I07",
+      "file": "sandbox/images/I07.jpg",
+      "caption": "从近处向上看，低檐遮住相邻楼面的下缘，越近的檐口投影越宽。",
+      "width": 960,
+      "height": 1707,
+      "sha256": "1f0ab77b41c7410479bc96b970d50c1d75c1be7e3257dafc3de787ea143faa52"
+    },
+    {
+      "id": "I08",
+      "file": "sandbox/images/I08.jpg",
+      "caption": "匾下回廊的柱列与成组斗拱上下对正，木栏横贯两柱之间。",
+      "width": 960,
+      "height": 1444,
+      "sha256": "5fcbf69d6a16be8d49cbdd7621ca09a0ea28e4807a70d09eae459ca1288c1d1f"
+    },
+    {
+      "id": "I09",
+      "file": "sandbox/images/I09.jpg",
+      "caption": "前景两根高柱、低矮长廊与远塔构成三段纵深，取院墙高度。",
+      "width": 960,
+      "height": 638,
+      "sha256": "1edb88d41ee10d79ebe20b13f6fb52bbe6a54a34f58920d216ca1b6b4743323a"
+    },
+    {
+      "id": "I10",
+      "file": "sandbox/images/I10.jpg",
+      "caption": "旧照中塔体立在低屋之间，开阔地面显出底部宽度；仅作外轮廓旁证。",
+      "width": 729,
+      "height": 1057,
+      "sha256": "11414f63cf51a1151f8578ca31b3aca41a74843306e99b93f33254365e7471d9"
+    },
+    {
+      "id": "I11",
+      "file": "sandbox/images/I11.jpg",
+      "caption": "低角度看到红墙、外廊柱脚和向外展开的低檐，参照底层双檐。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "948fdd11df1b22ee50d6586fffdd6fe37d83aa845f48e581e8435239e11d3931"
+    },
+    {
+      "id": "I12",
+      "file": "sandbox/images/I12.jpg",
+      "caption": "转角下层层伸出的木构件和檐下暗面，取挑出方向与风化木色。",
+      "width": 960,
+      "height": 639,
+      "sha256": "07956880ecae788da88881de8f15137cedb2438fcf1144257bd8218a14297c4f"
+    },
+    {
+      "id": "I13",
+      "file": "sandbox/images/I13.jpg",
+      "caption": "栏杆前缘折向侧面，柱间木门窗、匾和上檐间有清楚的高差。",
+      "width": 960,
+      "height": 640,
+      "sha256": "235ade405cd5029084a4dad8b9f248d4aebedfe5dd476970e0c9ff947de34e29"
+    },
+    {
+      "id": "I14",
+      "file": "sandbox/images/I14.jpg",
+      "caption": "整个转角位于画面中部，左右两组栏杆在角柱相交。",
+      "width": 960,
+      "height": 640,
+      "sha256": "fd5ab548e8889820a2cab6314dac15c419f838372674dd7510adb54987911e7a"
+    },
+    {
+      "id": "I15",
+      "file": "sandbox/images/I15.jpg",
+      "caption": "广场边红色廊架与全塔同框，近处大片空地用来定机位退距。",
+      "width": 960,
+      "height": 1440,
+      "sha256": "f81b264f4dc26b612046b66f2e904e68d120d4389062778427d9ef7a94096b07"
+    },
+    {
+      "id": "I16",
+      "file": "sandbox/images/I16.jpg",
+      "caption": "背光人群走向塔前，人物叠在塔门下方，作为远近尺度参照。",
+      "width": 960,
+      "height": 1444,
+      "sha256": "08aae3ebad95f17125303de8d013c2d14750aaaa7593aadf0852231556fcc94f"
+    },
+    {
+      "id": "I17",
+      "file": "sandbox/images/I17.jpg",
+      "caption": "红褐色木栏、匾额与灰瓦分成三道横带，可辨檐下斗拱轮廓。",
+      "width": 960,
+      "height": 1444,
+      "sha256": "dd7fce06d68814788ec4cb65f1f4fe011907e3286fe4b4ae0633eb693e695f7c"
+    },
+    {
+      "id": "I18",
+      "file": "sandbox/images/I18.jpg",
+      "caption": "暖色树冠掩住部分台脚，入口前步道通向塔身，秋季环境参考。",
+      "width": 960,
+      "height": 1444,
+      "sha256": "1439e2fc964db07be00944709fc311a26f497b99bddfc59d9478b5bf5f799205"
+    },
+    {
+      "id": "I19",
+      "file": "sandbox/images/I19.jpg",
+      "caption": "高处俯视塔周院落，深色多角屋檐围绕共同中心，勿照搬航拍机位。",
+      "width": 960,
+      "height": 540,
+      "sha256": "934327e22d35bc25f726c4b9b9ccefd516108b0664ca0bb84aaf91af687bbb40"
+    },
+    {
+      "id": "I20",
+      "file": "sandbox/images/I20.jpg",
+      "caption": "街道尽端正对塔身，塔檐向外展开，取远看时的收分；排除车辆。",
+      "width": 960,
+      "height": 1440,
+      "sha256": "b505ebd00d52c5108434ebe5161db7abe7595eae7203b5e55c92bee0d9dfad66"
+    },
+    {
+      "id": "I21",
+      "file": "sandbox/images/I21.jpg",
+      "caption": "上部屋面在塔顶汇拢，檐下栏杆沿转角分成几段。",
+      "width": 960,
+      "height": 640,
+      "sha256": "e2e1a41e30c1e83182578621d55744e1b060c02783aaf34c9a0c60bab1c482d3"
+    },
+    {
+      "id": "I22",
+      "file": "sandbox/images/I22.jpg",
+      "caption": "侧向转角近景，密集的檐下木件与较疏的栏杆节奏不同。",
+      "width": 960,
+      "height": 640,
+      "sha256": "8e47ee7389e89b9079b5916a63cd1ac695c18962659efa7726eed8a9148103d2"
+    },
+    {
+      "id": "I23",
+      "file": "sandbox/images/I23.jpg",
+      "caption": "近看木廊，柱列与门扇有前后间距，柱底与廊面相接。",
+      "width": 960,
+      "height": 1444,
+      "sha256": "d97ee7ef2f942459164ff4732f1ae1ad1245661094aaac74b06d9f4638af535b"
+    },
+    {
+      "id": "I24",
+      "file": "sandbox/images/I24.jpg",
+      "caption": "秋叶越过带漏窗的矮墙，树冠在暖光里偏橘褐色；只取树墙层次。",
+      "width": 960,
+      "height": 638,
+      "sha256": "8094f5199e196137a7655e5205bbadefd2afb4a780107b753ef1f16e7dace441"
+    },
+    {
+      "id": "I25",
+      "file": "sandbox/images/I25.jpg",
+      "caption": "横梁下成排的斗拱与下面一线瓦当形成上下层次，参照构件间的暗缝。",
+      "width": 960,
+      "height": 623,
+      "sha256": "4c76d11f43753fa0f991eef3297a1c6d23c85da0aed99c9ccebff434a00645ad"
+    },
+    {
+      "id": "I26",
+      "file": "sandbox/images/I26.jpg",
+      "caption": "城市步行街上穿浅衣的人群迎面走来，仅参照步幅和肩膀遮挡，背景不属于佛宫寺。",
+      "width": 960,
+      "height": 720,
+      "sha256": "b175512b67ed84bf1bf30e7c040a165bac9039720b846d24ac26f70a538ebd51"
+    },
+    {
+      "id": "I27",
+      "file": "sandbox/images/I27.jpg",
+      "caption": "塔的多层翼角有各自的起翘高度，近处另一座屋顶露出瓦当和山面。只能比对近远层次，不把前栋山墙接到塔身。",
+      "width": 960,
+      "height": 640,
+      "sha256": "df78b9f1eb0c5e6ff01093dbbf4b433164ba5a471dce62319d9e8add77c0bf38"
+    }
+  ],
+  "texts": [
+    {
+      "id": "T01",
+      "text": "佛宫寺中轴由南向北依次经过山门、释迦塔和大殿，南院取景时大殿在塔后。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T02",
+      "text": "释迦塔始建于辽清宁二年（1056），属木构楼阁式佛塔。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T03",
+      "text": "塔高约 67.31 米，底部直径约 30.27 米。二者是实物尺度，仰摄后不必照抄比值。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T04",
+      "text": "塔前地坪比院墙顶低，近处步道能一直引向台基，院墙只占低处窄带。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T05",
+      "text": "秋季院内仍能见绿叶与转黄的树冠，枝叶由侧边伸到低檐前。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T06",
+      "text": "塔基分上下两层，下面是方形平台，上面转成八角形。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T07",
+      "text": "首层外圈另设副阶，柱廊向外扩展，底部因而显得尤其宽厚。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T08",
+      "text": "外部能数出五层楼阁和六道檐口。比层数多出的一檐在塔底。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T09",
+      "text": "四个暗层夹在明层之间，外立面不会为它们各开出一排明窗。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T10",
+      "text": "内外两圈柱网都按八角平面组织，柱子沿直边排列，在角部转向。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T11",
+      "text": "靠近入口的外廊柱位于门扇前方，柱后留有可通行的暗带。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T12",
+      "text": "上层栏杆立在挑出的平座外侧，转角处两段栏杆在同一角点相交。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T13",
+      "text": "转角铺作向斜外方伸出，檐边折点、柱头与下层平台角在竖向有对应关系。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T14",
+      "text": "塔身向顶层逐级变窄，上层檐角在左右方向的间距小于下层。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T15",
+      "text": "最上层屋面向中心攒聚，塔刹从汇合处升起，细索斜拉向不同位置。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T16",
+      "text": "主体木料以华北落叶松为主，斗拱使用榆木，近看可分出承托木件和瓦面。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T17",
+      "text": "密排斗拱形成断续深影，木柱和栏板的受光面保持较大色块。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T18",
+      "text": "若人物与塔基等距，按身高约 1.7 米估算，塔约为其 40 倍高。近处的人投影会更大。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T19",
+      "text": "斜阳下两人各自的投影从鞋底开始，地面上投影的延伸方向应与柱脚阴影一致。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T20",
+      "text": "相向走动时两人的摆臂、迈步方向相反，擦肩处前一人遮住后一人的部分轮廓。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T21",
+      "text": "瓦垄顺屋坡从脊部向外放射，到檐边收成一排细小圆瓦当。朝侧面折去时，瓦端间距在视野里变窄。",
+      "kind": "局部观察与推断"
+    },
+    {
+      "id": "T22",
+      "text": "转角处的檐口有上下两条边，檐下挑出的短木与柱头铺作分层搭接，斗拱的间隔比瓦当宽得多。",
+      "kind": "局部观察与推断"
+    },
+    {
+      "id": "T23",
+      "text": "檐角有向外伸的折脊，屋面在相邻立面处换向。栏杆折角在屋檐之内，不能把檐线当作栏板。",
+      "kind": "局部观察与推断"
+    }
+  ]
+}

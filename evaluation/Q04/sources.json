@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi-Lou-DSCF3211-DSCF3214.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chengqi-Lou-DSCF3211-DSCF3214.jpg/960px-Chengqi-Lou-DSCF3211-DSCF3214.jpg",
+      "date": "2012-03-03",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Chengqi-Lou-DSCF3211-DSCF3214.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "Motohiro Sunouchi",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengqi_Lou_DSC5169_(16196329122).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Chengqi_Lou_DSC5169_%2816196329122%29.jpg/960px-Chengqi_Lou_DSC5169_%2816196329122%29.jpg",
+      "date": "2014-12-21 13:10",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Chengqi_Lou_DSC5169_%2816196329122%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "rheins",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%89%BF%E5%90%AF%E6%A5%BC_-_Chengqi_Lou,_the_King_of_Tulous_-_2010.07_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/%E6%89%BF%E5%90%AF%E6%A5%BC_-_Chengqi_Lou%2C_the_King_of_Tulous_-_2010.07_-_panoramio.jpg/960px-%E6%89%BF%E5%90%AF%E6%A5%BC_-_Chengqi_Lou%2C_the_King_of_Tulous_-_2010.07_-_panoramio.jpg",
+      "date": "Taken on 24 July 2010",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%E6%89%BF%E5%90%AF%E6%A5%BC_-_Chengqi_Lou%2C_the_King_of_Tulous_-_2010.07_-_panoramio.jpg",
+      "scope": "public"
+    }
+  ]
+}

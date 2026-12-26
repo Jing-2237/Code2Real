@@ -1,0 +1,43 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Anji_Bridge,_Zhao_County,_2020-09-06_05.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Anji_Bridge%2C_Zhao_County%2C_2020-09-06_05.jpg/960px-Anji_Bridge%2C_Zhao_County%2C_2020-09-06_05.jpg",
+      "date": "2020-09-06 08:56:02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Anji_Bridge%2C_Zhao_County%2C_2020-09-06_05.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "crazlei",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Anji_(Zhaozhou)_Bridge_2011.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Anji_%28Zhaozhou%29_Bridge_2011.jpg/960px-Anji_%28Zhaozhou%29_Bridge_2011.jpg",
+      "date": "2011-01-16 15:45:24",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Anji_%28Zhaozhou%29_Bridge_2011.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20251026_Stone_Balustrade_Panel_from_Anji_Bridge_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/20251026_Stone_Balustrade_Panel_from_Anji_Bridge_01.jpg/960px-20251026_Stone_Balustrade_Panel_from_Anji_Bridge_01.jpg",
+      "date": "2025-10-26 17:14:42",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/20251026_Stone_Balustrade_Panel_from_Anji_Bridge_01.jpg",
+      "scope": "public"
+    }
+  ],
+  "further_reading": {
+    "S2": {
+      "label": "石家庄市文旅局 · 桥面实景",
+      "url": "https://wglj.sjz.gov.cn/columns/4bccb071-c987-46a8-9718-77801cb4eb16/202405/29/960f3812-2763-408a-ac8f-17213a09bb9a.html"
+    }
+  }
+}
