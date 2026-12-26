@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Marie Curie 1921 laboratoire de chimie",
+    "goal": "由同年工作照排人物、台面、窗与三件玻璃器皿",
+    "images": [
+      "I04",
+      "I12",
+      "I17"
+    ],
+    "texts": [
+      "T02",
+      "T10",
+      "T01"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "Marie Curie profil 1921 chignon",
+    "goal": "细化额头、眼窝、发髻与持杯视线",
+    "images": [
+      "I07",
+      "I08",
+      "I11"
+    ],
+    "texts": [
+      "T22",
+      "T03",
+      "T07"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "1920s laboratory glass vessel pinch grip",
+    "goal": "核对手指环握、瓶沿椭圆和透过玻璃的轮廓",
+    "images": [
+      "I22",
+      "I26",
+      "I29"
+    ],
+    "texts": [
+      "T21",
+      "T12",
+      "T13"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "verrerie lumière latérale portrait flou",
+    "goal": "区分手中细亮边与前景虚化光斑",
+    "images": [
+      "I21",
+      "I30",
+      "I20"
+    ],
+    "texts": [
+      "T19",
+      "T16",
+      "T18"
+    ]
+  }
+]

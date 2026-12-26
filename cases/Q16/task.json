@@ -1,0 +1,11 @@
+{
+  "id": "Q16",
+  "category": "真实人物与纪实",
+  "title": "刘翔，雅典决赛的最后一栏",
+  "location": "希腊 · 雅典",
+  "rounds": 4,
+  "prompt": {
+    "zh": "复原 2004 年雅典奥运会男子 110 米栏决赛，刘翔跨越最后一栏的瞬间。用赛道前方偏侧的低机位长焦拍摄，画面以第四道的他为主，前腿已经越过横板，后腿仍屈膝向外。让相邻赛道的选手只占画面边缘。保留夜场灯光下比赛服的颜色，定格鞋钉、横板和身体之间的空隙。",
+    "en": "Reconstruct Liu Xiang clearing the final hurdle in the men’s 110 m hurdles final at the 2004 Athens Olympics. Use a low telephoto viewpoint from ahead and to one side. Centre him in lane four, lead leg beyond the bar and trailing knee still folded outwards. Keep adjacent runners at the margins. Preserve the colours of his kit under the stadium lights and freeze the clearances between spikes, hurdle and body."
+  }
+}

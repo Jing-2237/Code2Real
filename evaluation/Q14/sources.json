@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Bain News Service, publisher",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Mme._Curie_LCCN2014712465.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mme._Curie_LCCN2014712465.jpg/960px-Mme._Curie_LCCN2014712465.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "Van Der Meulen Christofle",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Laboratoire_de_Marie_Curie.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Laboratoire_de_Marie_Curie.jpg/960px-Laboratoire_de_Marie_Curie.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:M.Curie_1925.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/M.Curie_1925.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    }
+  ]
+}

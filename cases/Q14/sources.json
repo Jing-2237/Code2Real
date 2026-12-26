@@ -1,0 +1,692 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Maria_Sk%C5%82odowska-Curie_i_Pierre_Curie_w_laboratorium_(1900).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Maria_Sk%C5%82odowska-Curie_i_Pierre_Curie_w_laboratorium_%281900%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_in_her_laboratory.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Marie_Curie_in_her_laboratory.jpg/960px-Marie_Curie_in_her_laboratory.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "Wellcome Collection (photographer uncredited)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pierre_and_Marie_Curie_at_work_in_laboratory_Wellcome_L0001761.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Pierre_and_Marie_Curie_at_work_in_laboratory_Wellcome_L0001761.jpg/960px-Pierre_and_Marie_Curie_at_work_in_laboratory_Wellcome_L0001761.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "unattributed",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_in_her_Paris_Laboratory,_1912.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Marie_Curie_in_her_Paris_Laboratory%2C_1912.jpg/960px-Marie_Curie_in_her_Paris_Laboratory%2C_1912.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Marie_and_Ir%C3%A8ne_Curie_at_the_Institute_of_Radium,_1919.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Marie_and_Ir%C3%A8ne_Curie_at_the_Institute_of_Radium%2C_1919.jpg/960px-Marie_and_Ir%C3%A8ne_Curie_at_the_Institute_of_Radium%2C_1919.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_-_Standard_Chemical_Company.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Marie_Curie_-_Standard_Chemical_Company.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Henri Manuel",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Marie_Curie_c._1920s.jpg/960px-Marie_Curie_c._1920s.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "Agence Rol. Agence photographique",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Mme_Curie_1921,_BNF_Gallica.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mme_Curie_1921%2C_BNF_Gallica.jpg/960px-Mme_Curie_1921%2C_BNF_Gallica.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "Bain News Service, publisher",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Mme._Curie_LCCN2014712464.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mme._Curie_LCCN2014712464.jpg/960px-Mme._Curie_LCCN2014712464.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "Bain News Service, publisher",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Mme._Curie_LCCN2014712477.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Mme._Curie_LCCN2014712477.jpg/960px-Mme._Curie_LCCN2014712477.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "Wellcome Images, photographer unknown",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Irene_and_Marie_Curie_1925.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Irene_and_Marie_Curie_1925.jpg/960px-Irene_and_Marie_Curie_1925.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "Unknown photographer",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_on_a_chair_in_her_laboratory.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Marie_Curie_on_a_chair_in_her_laboratory.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie-Laboratory.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Marie_Curie-Laboratory.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "No photographer credited",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:MarieCurieMarthaTracy1921.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/MarieCurieMarthaTracy1921.png",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "Van Der Meulen Christofle",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Bureau_de_Marie_Curie.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bureau_de_Marie_Curie.jpg/960px-Bureau_de_Marie_Curie.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "Van Der Meulen Christofle",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Instruments_scientifiques_(Mus%C3%A9e_Curie).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Instruments_scientifiques_%28Mus%C3%A9e_Curie%29.jpg/960px-Instruments_scientifiques_%28Mus%C3%A9e_Curie%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "The wub",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie%27s_chemistry_lab,_Mus%C3%A9e_Curie.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Marie_Curie%27s_chemistry_lab%2C_Mus%C3%A9e_Curie.jpg/960px-Marie_Curie%27s_chemistry_lab%2C_Mus%C3%A9e_Curie.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "Musée Curie (coll. ACJC), photographer unknown",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:MCP1642.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/MCP1642.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "Wellcome Collection (photographer uncredited)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Measurement_of_Radium_tubes_at_the_Raduim_Institute._Wellcome_M0015305.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Measurement_of_Radium_tubes_at_the_Raduim_Institute._Wellcome_M0015305.jpg/960px-Measurement_of_Radium_tubes_at_the_Raduim_Institute._Wellcome_M0015305.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "GFreihalter",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paris_5e_Mus%C3%A9e_Curie_759.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Paris_5e_Mus%C3%A9e_Curie_759.jpg/960px-Paris_5e_Mus%C3%A9e_Curie_759.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "Anders Sandberg from Oxford, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Glassware_(1393778254).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Glassware_%281393778254%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "Esther8807",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hand_holding_250ml_Erlenmeyer_flask_with_pink_liquid.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Hand_holding_250ml_Erlenmeyer_flask_with_pink_liquid.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "PhotoCave",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Laboratory_Glassware_(Medilab_Exports_Consortium).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Laboratory_Glassware_%28Medilab_Exports_Consortium%29.jpg/960px-Laboratory_Glassware_%28Medilab_Exports_Consortium%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "Ajay Kumar Chaurasiya",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Laboratory_Glasswares.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Laboratory_Glasswares.jpg/960px-Laboratory_Glasswares.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I25",
+      "author": "LukaszKatlewa",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glassware_at_Chemical_Faculty,_Gdansk_University_of_Technology,_Poland.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Vintage_laboratory_glassware_at_Chemical_Faculty%2C_Gdansk_University_of_Technology%2C_Poland.jpg/960px-Vintage_laboratory_glassware_at_Chemical_Faculty%2C_Gdansk_University_of_Technology%2C_Poland.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I26",
+      "author": "J.N. Eskra",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Holding_glass_test_tube.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Holding_glass_test_tube.jpg/960px-Holding_glass_test_tube.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I27",
+      "author": "J.N. Eskra",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Test_tubes_in_rack.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Test_tubes_in_rack.jpg/960px-Test_tubes_in_rack.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I28",
+      "author": "Agriculture And Stock Department, Information Branch, Photography Section",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_1870_Dairy_research_coliform_test_in_test_tubes_April_1953.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Queensland_State_Archives_1870_Dairy_research_coliform_test_in_test_tubes_April_1953.png",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I29",
+      "author": "Science Museum London / Science and Society Picture Library",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Glass_flask_used_by_Marie_Curie,_late_19th-early_20th_century._(9663810698).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Glass_flask_used_by_Marie_Curie%2C_late_19th-early_20th_century._%289663810698%29.jpg/960px-Glass_flask_used_by_Marie_Curie%2C_late_19th-early_20th_century._%289663810698%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I30",
+      "author": "LukaszKatlewa",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glassware.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Vintage_laboratory_glassware.jpg/960px-Vintage_laboratory_glassware.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I31",
+      "author": "Wellcome Collection (photographer uncredited)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Marie_and_Pierre_Curie_(centre)_in_their_laboratory,_Paris_Wellcome_V0030700.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Marie_and_Pierre_Curie_%28centre%29_in_their_laboratory%2C_Paris_Wellcome_V0030700.jpg/960px-Marie_and_Pierre_Curie_%28centre%29_in_their_laboratory%2C_Paris_Wellcome_V0030700.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S1": {
+      "label": "居里博物馆 · MCP173_01",
+      "url": "https://curiotheque.musee.curie.fr/s/fr/item/19695"
+    },
+    "S2": {
+      "label": "居里博物馆 · MCP174",
+      "url": "https://curiotheque.musee.curie.fr/s/fr/item/19704"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S1",
+    "T02": "S2",
+    "T03": "S1",
+    "T04": "V",
+    "T05": "V",
+    "T06": "V",
+    "T07": "V",
+    "T08": "V",
+    "T09": "V",
+    "T10": "V",
+    "T11": "G",
+    "T12": "G",
+    "T13": "G",
+    "T14": "V",
+    "T15": "V",
+    "T16": "G",
+    "T17": "G",
+    "T18": "G",
+    "T19": "P",
+    "T20": "G",
+    "T21": "V",
+    "T22": "V"
+  },
+  "detail_evidence": {
+    "T21": [
+      "I22",
+      "I26"
+    ],
+    "T22": [
+      "I07",
+      "I08"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "T02": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T03": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "T04": [
+      "B1",
+      "C1",
+      "C2",
+      "D3"
+    ],
+    "T05": [
+      "B1",
+      "C2",
+      "D4"
+    ],
+    "T06": [
+      "C1",
+      "C2",
+      "D4"
+    ],
+    "T07": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "T08": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "T09": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "T10": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "T11": [
+      "B2",
+      "C3",
+      "D2"
+    ],
+    "T12": [
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "T13": [
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "T14": [
+      "B3",
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "T15": [
+      "B3",
+      "C2",
+      "C4",
+      "D4"
+    ],
+    "T16": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "T17": [
+      "B1",
+      "C4",
+      "D4"
+    ],
+    "T18": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "T19": [
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "T20": [
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "I01": [
+      "B1",
+      "B3",
+      "C2",
+      "C3",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "I02": [
+      "B1",
+      "B2",
+      "C3",
+      "D2",
+      "D3"
+    ],
+    "I03": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "I04": [
+      "B1",
+      "C1",
+      "C2",
+      "D4"
+    ],
+    "I05": [
+      "B1",
+      "C1",
+      "C2",
+      "D3"
+    ],
+    "I06": [
+      "B2",
+      "B3",
+      "C3",
+      "D1",
+      "D2"
+    ],
+    "I07": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "I08": [
+      "B2",
+      "B4",
+      "C3",
+      "D1"
+    ],
+    "I09": [
+      "B2",
+      "C3",
+      "D2"
+    ],
+    "I10": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "I11": [
+      "B1",
+      "B2",
+      "C3",
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "I12": [
+      "B1",
+      "C2",
+      "D3",
+      "D4"
+    ],
+    "I13": [
+      "C1",
+      "C2",
+      "D4"
+    ],
+    "I14": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "I15": [
+      "C1",
+      "D4"
+    ],
+    "I16": [
+      "B4",
+      "C2",
+      "D4"
+    ],
+    "I17": [
+      "B1",
+      "B4",
+      "C1",
+      "C2",
+      "C4",
+      "D4"
+    ],
+    "I18": [
+      "C1"
+    ],
+    "I19": [
+      "C1",
+      "C2",
+      "D3"
+    ],
+    "I20": [
+      "B4",
+      "C2",
+      "C4",
+      "D4"
+    ],
+    "I21": [
+      "B3",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "I22": [
+      "B3",
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "I23": [
+      "B3",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "I24": [
+      "B3",
+      "C4",
+      "D4"
+    ],
+    "I25": [
+      "B3",
+      "B4",
+      "C2",
+      "C4",
+      "D4"
+    ],
+    "I26": [
+      "B3",
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "I27": [
+      "B3",
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "I28": [
+      "B3",
+      "C4"
+    ],
+    "I29": [
+      "B3",
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "I30": [
+      "B3",
+      "B4",
+      "C2",
+      "C4",
+      "D4"
+    ],
+    "I31": [
+      "B1",
+      "B4",
+      "C2",
+      "C4",
+      "D3",
+      "D4"
+    ],
+    "T21": [
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "T22": [
+      "B2",
+      "C3",
+      "D1"
+    ]
+  }
+}

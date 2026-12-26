@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Marie Curie 1921 visage trois quarts",
+    "goal": "先锚定五十多岁的脸、发髻和垂下的目光",
+    "images": [
+      "I07",
+      "I08",
+      "I11"
+    ],
+    "texts": [
+      "T22",
+      "T03",
+      "T08"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "main tenant un flacon sous les yeux",
+    "goal": "在视线落点放器皿，由指尖接至前臂",
+    "images": [
+      "I22",
+      "I26",
+      "I29"
+    ],
+    "texts": [
+      "T21",
+      "T13",
+      "T19"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Marie Curie blouse paillasse Institut",
+    "goal": "扩展肩背、袖口和台沿，确定坐标关系",
+    "images": [
+      "I12",
+      "I05",
+      "I31"
+    ],
+    "texts": [
+      "T01",
+      "T10",
+      "T20"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "laboratoire fenêtre verrerie bokeh",
+    "goal": "补窗边背景和前方瓶身，保持脸在焦内",
+    "images": [
+      "I17",
+      "I21",
+      "I30"
+    ],
+    "texts": [
+      "T18",
+      "T15",
+      "T02"
+    ]
+  }
+]

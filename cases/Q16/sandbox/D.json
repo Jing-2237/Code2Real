@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "刘翔 攻栏 末栏 侧前方 分解动作",
+    "goal": "从左脚、右膝和横板的三角关系开始",
+    "images": [
+      "I06",
+      "I26",
+      "I24"
+    ],
+    "texts": [
+      "T21",
+      "T11",
+      "T10"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "刘翔 雅典 摆臂 压肩 过栏表情",
+    "goal": "沿骨盆接出躯干、对侧摆臂和头部",
+    "images": [
+      "I03",
+      "I02",
+      "I20"
+    ],
+    "texts": [
+      "T22",
+      "T12",
+      "T13"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Athens 2004 start list lane 4 hurdles",
+    "goal": "补全栏架支脚、道线以及左右邻栏",
+    "images": [
+      "I14",
+      "I22",
+      "I05"
+    ],
+    "texts": [
+      "T02",
+      "T03",
+      "T06"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "Athens final adjacent athletes floodlights",
+    "goal": "加入边缘选手与看台，保持各人相位独立",
+    "images": [
+      "I07",
+      "I08",
+      "I13"
+    ],
+    "texts": [
+      "T05",
+      "T20",
+      "T01"
+    ]
+  }
+]

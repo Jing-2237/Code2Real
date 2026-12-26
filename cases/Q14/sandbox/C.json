@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Institut du Radium pavillon Curie 1921",
+    "goal": "布置实验室后墙、架子和窗侧光",
+    "images": [
+      "I18",
+      "I17",
+      "I05"
+    ],
+    "texts": [
+      "T06",
+      "T01",
+      "T02"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "Paris laboratoire paillasse historique",
+    "goal": "加长台与远端少量旧式器具",
+    "images": [
+      "I12",
+      "I04",
+      "I19"
+    ],
+    "texts": [
+      "T05",
+      "T04",
+      "T10"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Marie Curie 1921 portrait verrerie",
+    "goal": "把人物、抬起的手和小器皿放在同一清晰层",
+    "images": [
+      "I07",
+      "I14",
+      "I29"
+    ],
+    "texts": [
+      "T21",
+      "T22",
+      "T13"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "flacons laboratoire premier plan flou",
+    "goal": "在镜头前分置两瓶，给眼与器皿留缝",
+    "images": [
+      "I30",
+      "I21",
+      "I23"
+    ],
+    "texts": [
+      "T16",
+      "T18",
+      "T17"
+    ]
+  }
+]

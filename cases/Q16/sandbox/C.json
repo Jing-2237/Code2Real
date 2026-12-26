@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Athens Olympic Stadium 2004 night track",
+    "goal": "铺虚化看台、灯光和直道透视",
+    "images": [
+      "I07",
+      "I08",
+      "I10"
+    ],
+    "texts": [
+      "T08",
+      "T01",
+      "T05"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "110米栏 终点前 第十栏 分道排布",
+    "goal": "每道放独立栏架，保留跑道线",
+    "images": [
+      "I22",
+      "I14",
+      "I15"
+    ],
+    "texts": [
+      "T06",
+      "T07",
+      "T02"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "雅典决赛 邻道 过栏先后 连拍",
+    "goal": "在左右边缘加不同进度的运动员",
+    "images": [
+      "I13",
+      "I18",
+      "I24"
+    ],
+    "texts": [
+      "T09",
+      "T03",
+      "T14"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "Liu Xiang Athens 2004 hurdle technique",
+    "goal": "最后将刘翔落在第四道栏板上方，保持主体清晰",
+    "images": [
+      "I06",
+      "I03",
+      "I02"
+    ],
+    "texts": [
+      "T21",
+      "T22",
+      "T10"
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Los Angeles Daily News Photographic Collection, UCLA Library, photographer uncredited, cropped by Holly Cheng",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Actress_Carmen_Miranda_at_dressing_table_with_her_fruit_hat,_Los_Angeles,_Calif.,_circa_1941.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Actress_Carmen_Miranda_at_dressing_table_with_her_fruit_hat%2C_Los_Angeles%2C_Calif.%2C_circa_1941.jpg/960px-Actress_Carmen_Miranda_at_dressing_table_with_her_fruit_hat%2C_Los_Angeles%2C_Calif.%2C_circa_1941.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "老丁呀",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%B1%E8%99%B9%E3%80%8A%E9%9C%B8%E7%8E%8B%E5%88%AB%E5%A7%AC%E3%80%8B%E6%A2%85%E5%85%B0%E8%8A%B3%E5%A4%A7%E5%89%A7%E9%99%A2_2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/%E6%9C%B1%E8%99%B9%E3%80%8A%E9%9C%B8%E7%8E%8B%E5%88%AB%E5%A7%AC%E3%80%8B%E6%A2%85%E5%85%B0%E8%8A%B3%E5%A4%A7%E5%89%A7%E9%99%A2_2.jpg/960px-%E6%9C%B1%E8%99%B9%E3%80%8A%E9%9C%B8%E7%8E%8B%E5%88%AB%E5%A7%AC%E3%80%8B%E6%A2%85%E5%85%B0%E8%8A%B3%E5%A4%A7%E5%89%A7%E9%99%A2_2.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "Krisztina.Konczos",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Breda_carnival_(13013217155).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Breda_carnival_%2813013217155%29.jpg/960px-Breda_carnival_%2813013217155%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    }
+  ],
+  "further_reading": {
+    "S1": {
+      "label": "北京西城 · 剧目与服饰考证",
+      "url": "https://www.bjxch.gov.cn/f/160829/69676.pdf#page=54"
+    }
+  }
+}

@@ -1,0 +1,806 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Hand_of_Mei_Lanfang.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Hand_of_Mei_Lanfang.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Hand_of_Mei_Lanfang1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Hand_of_Mei_Lanfang1.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Mei_Lanfang_as_Yang_Guifei,_Liangyou,_1928-04-30.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Mei_Lanfang_as_Yang_Guifei%2C_Liangyou%2C_1928-04-30.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Mei_Lanfang_performing_at_Tianchan_Theatre.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Mei_Lanfang_performing_at_Tianchan_Theatre.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Mei_Lanfang,_Liangyou_1928-12-30.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Mei_Lanfang%2C_Liangyou_1928-12-30.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E5%85%B0%E8%8A%B3.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/%E6%A2%85%E5%85%B0%E8%8A%B3.png",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E8%98%AD%E8%8A%B3.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/%E6%A2%85%E8%98%AD%E8%8A%B3.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "ウィキ太郎(WikiTaro)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Caps_and_Props_Peking_Opera_backstage_2022-08-07.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Caps_and_Props_Peking_Opera_backstage_2022-08-07.jpg/960px-Caps_and_Props_Peking_Opera_backstage_2022-08-07.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "yue",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Peking_opera_IMG_2209_(4643401497).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Peking_opera_IMG_2209_%284643401497%29.jpg/960px-Peking_opera_IMG_2209_%284643401497%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "yue",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Peking_opera_IMG_2182_(4643398239).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Peking_opera_IMG_2182_%284643398239%29.jpg/960px-Peking_opera_IMG_2182_%284643398239%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "阿登不是拉登",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%96%E5%8C%97%E7%9C%81%E4%BA%AC%E5%89%A7%E9%99%A2%E5%B9%95%E5%90%8E_5.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%E6%B9%96%E5%8C%97%E7%9C%81%E4%BA%AC%E5%89%A7%E9%99%A2%E5%B9%95%E5%90%8E_5.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "阿登不是拉登",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%96%E5%8C%97%E7%9C%81%E4%BA%AC%E5%89%A7%E9%99%A2%E5%B9%95%E5%90%8E_6.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E6%B9%96%E5%8C%97%E7%9C%81%E4%BA%AC%E5%89%A7%E9%99%A2%E5%B9%95%E5%90%8E_6.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "阿登不是拉登",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%96%E5%8C%97%E7%9C%81%E4%BA%AC%E5%89%A7%E9%99%A2%E5%B9%95%E5%90%8E_4.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/%E6%B9%96%E5%8C%97%E7%9C%81%E4%BA%AC%E5%89%A7%E9%99%A2%E5%B9%95%E5%90%8E_4.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "Jnzl's Photos",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mirror_portrait,_Pulau_Ubin_Teochew_Opera_(14209889572).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Mirror_portrait%2C_Pulau_Ubin_Teochew_Opera_%2814209889572%29.jpg/960px-Mirror_portrait%2C_Pulau_Ubin_Teochew_Opera_%2814209889572%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "Jnzl's Photos",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Makeup_and_mirror,_Pulau_Ubin_Teochew_Opera_(14209882862).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Makeup_and_mirror%2C_Pulau_Ubin_Teochew_Opera_%2814209882862%29.jpg/960px-Makeup_and_mirror%2C_Pulau_Ubin_Teochew_Opera_%2814209882862%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "Jnzl's Photos",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Lipstick_and_mirror,_Teochew_Opera_%22An_Bang_Ding_Guo%22_(%E5%AE%89%E9%82%A6%E5%AE%9A%E5%9B%BD)_on_Pulau_Ubin_(14043068078).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Lipstick_and_mirror%2C_Teochew_Opera_%22An_Bang_Ding_Guo%22_%28%E5%AE%89%E9%82%A6%E5%AE%9A%E5%9B%BD%29_on_Pulau_Ubin_%2814043068078%29.jpg/960px-Lipstick_and_mirror%2C_Teochew_Opera_%22An_Bang_Ding_Guo%22_%28%E5%AE%89%E9%82%A6%E5%AE%9A%E5%9B%BD%29_on_Pulau_Ubin_%2814043068078%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "Emily Doyle Moore",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Anthony_Michaels-Moore_backstage_at_Op%C3%A9ra_de_Montr%C3%A9al_as_Rigoletto._October_2010.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Anthony_Michaels-Moore_backstage_at_Op%C3%A9ra_de_Montr%C3%A9al_as_Rigoletto._October_2010.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "William P. Gottlieb",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Billie_Holiday_and_Mister,_New_York,_N.Y.,_ca._June_1946_(William_P._Gottlieb_04271).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Billie_Holiday_and_Mister%2C_New_York%2C_N.Y.%2C_ca._June_1946_%28William_P._Gottlieb_04271%29.jpg/960px-Billie_Holiday_and_Mister%2C_New_York%2C_N.Y.%2C_ca._June_1946_%28William_P._Gottlieb_04271%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "Valenzuela400",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ebony_Shubi_combs31.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ebony_Shubi_combs31.jpg/960px-Ebony_Shubi_combs31.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "Valenzuela400",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Four_Peach_wood_%E6%A2%B3%E7%AF%A6_Chinese_combs12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Four_Peach_wood_%E6%A2%B3%E7%AF%A6_Chinese_combs12.jpg/960px-Four_Peach_wood_%E6%A2%B3%E7%AF%A6_Chinese_combs12.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "Valenzuela400",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hu%C4%81_M%C3%B9l%C3%A1n_Yellow_willow_wood_hair_%E6%A0%89_combs_three24.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Hu%C4%81_M%C3%B9l%C3%A1n_Yellow_willow_wood_hair_%E6%A0%89_combs_three24.jpg/960px-Hu%C4%81_M%C3%B9l%C3%A1n_Yellow_willow_wood_hair_%E6%A0%89_combs_three24.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Frederick_macmanus,_cameretta,_1930-33,_03_tavolo_da_teoletta_di_betty_joel.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Frederick_macmanus%2C_cameretta%2C_1930-33%2C_03_tavolo_da_teoletta_di_betty_joel.jpg/960px-Frederick_macmanus%2C_cameretta%2C_1930-33%2C_03_tavolo_da_teoletta_di_betty_joel.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "Photographer uncredited, Library of Congress Prints and Photographs Division, LCCN 2005683748",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Drew,_1853-1927,_full_length,_seated_at_dressing_table,_facing_left;_in_Empire_Theatre_LCCN2005683748.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/John_Drew%2C_1853-1927%2C_full_length%2C_seated_at_dressing_table%2C_facing_left%3B_in_Empire_Theatre_LCCN2005683748.jpg/960px-John_Drew%2C_1853-1927%2C_full_length%2C_seated_at_dressing_table%2C_facing_left%3B_in_Empire_Theatre_LCCN2005683748.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "Seattle Municipal Archives",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Woman_at_mirror,_circa_1930s.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Woman_at_mirror%2C_circa_1930s.jpg/960px-Woman_at_mirror%2C_circa_1930s.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I25",
+      "author": "Martin Lewison from Forest Hills, NY, U.S.A.",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Beijing_Opera_Farewell_My_Concubine_Star_(8005251605).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Beijing_Opera_Farewell_My_Concubine_Star_%288005251605%29.jpg/960px-Beijing_Opera_Farewell_My_Concubine_Star_%288005251605%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I26",
+      "author": "Xavier Serra from Cardedeu, Spain",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Beijing_opera_(7677013914).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Beijing_opera_%287677013914%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I27",
+      "author": "寒秋",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%9C%B8%E7%8E%8B%E5%88%AB%E5%A7%AC.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%E9%9C%B8%E7%8E%8B%E5%88%AB%E5%A7%AC.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I28",
+      "author": "寒秋",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%89%A7_%E7%85%A7.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/%E5%89%A7_%E7%85%A7.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I29",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Sichuan_Opera_Backstage,_Chengdu_1991_(10564546675).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Sichuan_Opera_Backstage%2C_Chengdu_1991_%2810564546675%29.jpg/960px-Sichuan_Opera_Backstage%2C_Chengdu_1991_%2810564546675%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I30",
+      "author": "Jürgen Eissink",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengdu_Opera_dressing_room_1992.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Chengdu_Opera_dressing_room_1992.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I31",
+      "author": "istolethetv from Hong Kong, China",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chinese_make_up_(121512751).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Chinese_make_up_%28121512751%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I32",
+      "author": "Keith Yahl",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Opera_Prep_(11475240645).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Opera_Prep_%2811475240645%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I33",
+      "author": "Jim van de Burgt from Langbroek, Netherlands",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:2009,_Beijing,_Beijing_opera,_China_-_7072216_(54581442347).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2009%2C_Beijing%2C_Beijing_opera%2C_China_-_7072216_%2854581442347%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I34",
+      "author": "Enrico Carcasci carca",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Mirror_(Unsplash).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Mirror_%28Unsplash%29.jpg/960px-Mirror_%28Unsplash%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I35",
+      "author": "Boris Carmi",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Aharon_Meskin_(997009453213405171).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Aharon_Meskin_%28997009453213405171%29.jpg/960px-Aharon_Meskin_%28997009453213405171%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I36",
+      "author": "Bea Represa",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Touch_of_Pink.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Touch_of_Pink.jpg/960px-Touch_of_Pink.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S2": {
+      "label": "《十日戏剧》组照转载 · 辅证",
+      "url": "https://www.sohu.com/a/387751439_488214"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S2",
+    "T02": "S2",
+    "T03": "S2",
+    "T04": "V",
+    "T05": "V",
+    "T06": "G",
+    "T07": "G",
+    "T08": "G",
+    "T09": "G",
+    "T10": "V",
+    "T11": "V",
+    "T12": "P",
+    "T13": "V",
+    "T14": "V",
+    "T15": "G",
+    "T16": "G",
+    "T17": "G",
+    "T18": "V",
+    "T19": "G",
+    "T20": "G",
+    "T21": "G",
+    "T22": "V",
+    "T23": "V",
+    "T24": "V"
+  },
+  "detail_evidence": {
+    "T23": [
+      "I25",
+      "I27"
+    ],
+    "T24": [
+      "I12",
+      "I36"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "B3",
+      "C1",
+      "D5"
+    ],
+    "T02": [
+      "B3",
+      "B4",
+      "C3",
+      "D1"
+    ],
+    "T03": [
+      "B1",
+      "C1",
+      "D5"
+    ],
+    "T04": [
+      "B1",
+      "C1",
+      "C2",
+      "D4"
+    ],
+    "T05": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "T06": [
+      "B1",
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "T07": [
+      "B2",
+      "B5",
+      "C3",
+      "D3"
+    ],
+    "T08": [
+      "B2",
+      "B5",
+      "C3",
+      "D3"
+    ],
+    "T09": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "T10": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T11": [
+      "B3",
+      "C3",
+      "D5"
+    ],
+    "T12": [
+      "B4",
+      "C3",
+      "D1"
+    ],
+    "T13": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "T14": [
+      "B2",
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "T15": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "T16": [
+      "B5",
+      "C4",
+      "D2"
+    ],
+    "T17": [
+      "B5",
+      "C2",
+      "D3"
+    ],
+    "T18": [
+      "C1",
+      "C5",
+      "D4"
+    ],
+    "T19": [
+      "C5",
+      "D4"
+    ],
+    "T20": [
+      "B5",
+      "C5",
+      "D4"
+    ],
+    "T21": [
+      "B1",
+      "C1",
+      "D5"
+    ],
+    "T22": [
+      "B4",
+      "C3",
+      "D5"
+    ],
+    "I01": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "I02": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "I03": [
+      "B3",
+      "C3",
+      "D1",
+      "D5"
+    ],
+    "I04": [
+      "C3",
+      "D5"
+    ],
+    "I05": [
+      "B3",
+      "D1"
+    ],
+    "I06": [
+      "B3",
+      "D1"
+    ],
+    "I07": [
+      "B3",
+      "D1"
+    ],
+    "I08": [
+      "B4",
+      "C1",
+      "C3",
+      "D4",
+      "D5"
+    ],
+    "I09": [
+      "B1",
+      "C1",
+      "C3",
+      "D5"
+    ],
+    "I10": [
+      "C3",
+      "D5"
+    ],
+    "I11": [
+      "B2",
+      "C2",
+      "C4",
+      "D2"
+    ],
+    "I12": [
+      "B2",
+      "B4",
+      "C4",
+      "D2",
+      "D5"
+    ],
+    "I13": [
+      "B1",
+      "B2",
+      "C1",
+      "C2",
+      "D2",
+      "D5"
+    ],
+    "I14": [
+      "B1",
+      "B5",
+      "C2",
+      "C3",
+      "D3"
+    ],
+    "I15": [
+      "B1",
+      "C1",
+      "C2",
+      "D4",
+      "D5"
+    ],
+    "I16": [
+      "B2",
+      "C1",
+      "C4",
+      "D2",
+      "D5"
+    ],
+    "I17": [
+      "B1",
+      "B2",
+      "B5",
+      "C2",
+      "C3",
+      "D3",
+      "D5"
+    ],
+    "I18": [
+      "B1",
+      "B5",
+      "C1",
+      "C2",
+      "D3",
+      "D4"
+    ],
+    "I19": [
+      "C5",
+      "D4"
+    ],
+    "I20": [
+      "C5",
+      "D4"
+    ],
+    "I21": [
+      "C5",
+      "D4"
+    ],
+    "I22": [
+      "C1",
+      "C2",
+      "C5",
+      "D4"
+    ],
+    "I23": [
+      "B1",
+      "B5",
+      "C1",
+      "C2",
+      "C5",
+      "D3",
+      "D4"
+    ],
+    "I24": [
+      "B1",
+      "B5",
+      "C1",
+      "C2",
+      "C3",
+      "D3",
+      "D4"
+    ],
+    "I25": [
+      "B3",
+      "B4",
+      "C3",
+      "D1"
+    ],
+    "I26": [
+      "B3",
+      "B4",
+      "C3",
+      "C4",
+      "D1",
+      "D5"
+    ],
+    "I27": [
+      "B4",
+      "C3",
+      "D1",
+      "D5"
+    ],
+    "I28": [
+      "B3",
+      "B4",
+      "C3",
+      "C4",
+      "D1",
+      "D2"
+    ],
+    "I29": [
+      "B2",
+      "C1",
+      "C2",
+      "C4",
+      "D4",
+      "D5"
+    ],
+    "I30": [
+      "C1",
+      "C2",
+      "C5",
+      "D4"
+    ],
+    "I31": [
+      "B3",
+      "B4",
+      "C1",
+      "C3",
+      "D5"
+    ],
+    "I32": [
+      "B2",
+      "C4",
+      "D1",
+      "D2"
+    ],
+    "I33": [
+      "B2",
+      "C1",
+      "C2",
+      "C4",
+      "D2",
+      "D4"
+    ],
+    "I34": [
+      "B1",
+      "B2",
+      "B5",
+      "C2",
+      "D3"
+    ],
+    "I35": [
+      "B1",
+      "B2",
+      "B5",
+      "C1",
+      "C2",
+      "C4",
+      "D3",
+      "D4"
+    ],
+    "I36": [
+      "B2",
+      "B5",
+      "C4",
+      "D2",
+      "D3"
+    ],
+    "T23": [
+      "B4",
+      "C3",
+      "D1"
+    ],
+    "T24": [
+      "B5",
+      "C4",
+      "D2"
+    ]
+  }
+}
