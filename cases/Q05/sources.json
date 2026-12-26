@@ -1,0 +1,593 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Jean.cloarec",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_temple_d%27Abou_simbel.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Grand_temple_d%27Abou_simbel.jpg/960px-Grand_temple_d%27Abou_simbel.jpg",
+      "date": "2005-04-28",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Grand_temple_d%27Abou_simbel.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "Sayedhussien89",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:VID_20150812_094552(18-59-31).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/VID_20150812_094552%2818-59-31%29.jpg/960px-VID_20150812_094552%2818-59-31%29.jpg",
+      "date": "2015-08-12",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/VID_20150812_094552%2818-59-31%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "Sayedhussien89",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:VID_20150812_094552(19-03-06).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/VID_20150812_094552%2819-03-06%29.jpg/960px-VID_20150812_094552%2819-03-06%29.jpg",
+      "date": "2015-08-12",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/VID_20150812_094552%2819-03-06%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Great_Temple_of_Ramses_II,_Abu_Simbel,_AG,_EGY_(48017148538).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848017148538%29.jpg/960px-The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848017148538%29.jpg",
+      "date": "2019-05-17 07:59",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d7/The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848017148538%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_of_Ramesses_II_(9794454494).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Abu_Simbel_Temple_of_Ramesses_II_%289794454494%29.jpg/960px-Abu_Simbel_Temple_of_Ramesses_II_%289794454494%29.jpg",
+      "date": "2002-06-12 17:51",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Abu_Simbel_Temple_of_Ramesses_II_%289794454494%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:D%C3%B4me_Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_6.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/D%C3%B4me_Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_6.jpg/960px-D%C3%B4me_Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_6.jpg",
+      "date": "2025-12-08 13:43:21",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/D%C3%B4me_Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_6.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_17.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_17.jpg/960px-Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_17.jpg",
+      "date": "2025-12-08 13:53:20",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_17.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_27.jpg/960px-Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_27.jpg",
+      "date": "2025-12-08 13:54:34",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_27.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_30.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_30.jpg/960px-Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_30.jpg",
+      "date": "2025-12-08 13:54:49",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_30.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_47.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_47.jpg/960px-Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_47.jpg",
+      "date": "2025-12-08 14:24:45",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_47.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_5.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_5.jpg/960px-Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_5.jpg",
+      "date": "2025-12-08 13:50:56",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_5.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_52.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_52.jpg/960px-Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_52.jpg",
+      "date": "2025-12-08 14:25:48",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_52.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_77.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_77.jpg/960px-Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_77.jpg",
+      "date": "2025-12-08 15:09:04",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_77.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_88.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_88.jpg/960px-Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_88.jpg",
+      "date": "2025-12-08 15:20:03",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_88.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "Steve F-E-Cameron (Merlin-UK)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:SFEC_EGYPT_ABUSIMBEL_2006-001.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/SFEC_EGYPT_ABUSIMBEL_2006-001.JPG/960px-SFEC_EGYPT_ABUSIMBEL_2006-001.JPG",
+      "date": "2006",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/SFEC_EGYPT_ABUSIMBEL_2006-001.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "Brian Snelson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:StatuesofRamesesIIAbu_SimbelEgypt.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/StatuesofRamesesIIAbu_SimbelEgypt.jpg/960px-StatuesofRamesesIIAbu_SimbelEgypt.jpg",
+      "date": "1993-03-01 00:00:00",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/69/StatuesofRamesesIIAbu_SimbelEgypt.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "The original uploader was Jolle at Catalan Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Abusimbel-detall2.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Abusimbel-detall2.png",
+      "date": "9 December 2004 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Abusimbel-detall2.png",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "isawnyu",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Temple_to_Ramesses_II_at_Abu_Simbel_(III).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/The_Temple_to_Ramesses_II_at_Abu_Simbel_%28III%29.jpg/960px-The_Temple_to_Ramesses_II_at_Abu_Simbel_%28III%29.jpg",
+      "date": "2010-02-27 00:00:01",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/19/The_Temple_to_Ramesses_II_at_Abu_Simbel_%28III%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "isawnyu",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Exterior_Details_at_Abu_Simbel_(I).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Exterior_Details_at_Abu_Simbel_%28I%29.jpg/960px-Exterior_Details_at_Abu_Simbel_%28I%29.jpg",
+      "date": "2010-02-27 00:00:01",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Exterior_Details_at_Abu_Simbel_%28I%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "isawnyu",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Exterior_Details_at_Abu_Simbel_(VII).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Exterior_Details_at_Abu_Simbel_%28VII%29.jpg/960px-Exterior_Details_at_Abu_Simbel_%28VII%29.jpg",
+      "date": "2009-02-28 00:00:01",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/df/Exterior_Details_at_Abu_Simbel_%28VII%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Great_Temple_of_Ramses_II,_Abu_Simbel,_AG,_EGY_(48017216407).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848017216407%29.jpg/960px-The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848017216407%29.jpg",
+      "date": "2019-05-17 08:20",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848017216407%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Entryway,_The_Great_Temple_of_Ramses_II,_Abu_Simbel,_AG,_EGY_(48017126073).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Entryway%2C_The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848017126073%29.jpg/960px-Entryway%2C_The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848017126073%29.jpg",
+      "date": "2019-05-17 08:22",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Entryway%2C_The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848017126073%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "Daniel Csörföly",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:AbuSimbelTempleEgypt_2007jan9-51_byDanielCsorfoly.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/AbuSimbelTempleEgypt_2007jan9-51_byDanielCsorfoly.JPG/960px-AbuSimbelTempleEgypt_2007jan9-51_byDanielCsorfoly.JPG",
+      "date": "2007",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/AbuSimbelTempleEgypt_2007jan9-51_byDanielCsorfoly.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Great_Temple_of_Ramses_II,_Abu_Simbel,_AG,_EGY_(48016956897).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848016956897%29.jpg/960px-The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848016956897%29.jpg",
+      "date": "2019-05-17 08:54",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/78/The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848016956897%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I25",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_of_Ramesses_II_(9794455334).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Abu_Simbel_Temple_of_Ramesses_II_%289794455334%29.jpg/960px-Abu_Simbel_Temple_of_Ramesses_II_%289794455334%29.jpg",
+      "date": "2002-06-12 17:51",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Abu_Simbel_Temple_of_Ramesses_II_%289794455334%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I26",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_26.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_26.jpg/960px-Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_26.jpg",
+      "date": "2025-12-08 13:54:30",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_26.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I27",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_50.jpg/960px-Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_50.jpg",
+      "date": "2025-12-08 14:25:20",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_50.jpg",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S1": {
+      "label": "埃及旅游与文物部 · 大神庙",
+      "url": "https://egymonuments.gov.eg/archaeological-sites/abu-simbel/"
+    },
+    "S2": {
+      "label": "孟菲斯大学 · 残像位置",
+      "url": "https://www.memphis.edu/egypt/resources/colortour/abusimbel-gtr2.php"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S1",
+    "T02": "S1",
+    "T03": "S2",
+    "T04": "S1",
+    "T05": "S2",
+    "T06": "S2",
+    "T07": "V",
+    "T08": "V",
+    "T09": "V",
+    "T10": "V",
+    "T11": "V",
+    "T12": "V",
+    "T13": "V",
+    "T14": "S2",
+    "T15": "V",
+    "T16": "V",
+    "T17": "G",
+    "T18": "G",
+    "T19": "G",
+    "T20": "G",
+    "T21": "V",
+    "T22": "V"
+  },
+  "detail_evidence": {
+    "T21": [
+      "I15",
+      "I20"
+    ],
+    "T22": [
+      "I04",
+      "I18",
+      "I26"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T02": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T03": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "T04": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "T05": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "T06": [
+      "B2",
+      "C3",
+      "D1"
+    ],
+    "T07": [
+      "B2",
+      "C4",
+      "D1"
+    ],
+    "T08": [
+      "B2",
+      "C4",
+      "D1"
+    ],
+    "T09": [
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "T10": [
+      "B3",
+      "C2",
+      "D2"
+    ],
+    "T11": [
+      "B3",
+      "C2",
+      "D4"
+    ],
+    "T12": [
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "T13": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "T14": [
+      "B4",
+      "C1",
+      "D4"
+    ],
+    "T15": [
+      "B4",
+      "C2",
+      "D2"
+    ],
+    "T16": [
+      "B4",
+      "C4",
+      "D1"
+    ],
+    "T17": [
+      "B1",
+      "C4",
+      "D2"
+    ],
+    "T18": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "T19": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "T20": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "I01": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "I02": [
+      "C1",
+      "D4"
+    ],
+    "I03": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "I04": [
+      "B2",
+      "C4",
+      "D1"
+    ],
+    "I05": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I06": [
+      "C1",
+      "D4"
+    ],
+    "I07": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I08": [
+      "B4",
+      "C3",
+      "D2"
+    ],
+    "I09": [
+      "B4",
+      "C2"
+    ],
+    "I10": [
+      "B3",
+      "C2",
+      "D4"
+    ],
+    "I11": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "I12": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I13": [
+      "B4",
+      "C3"
+    ],
+    "I14": [
+      "B4",
+      "C2",
+      "D2"
+    ],
+    "I15": [
+      "B3",
+      "C2",
+      "D2"
+    ],
+    "I16": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I17": [
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "I18": [
+      "B2",
+      "C4",
+      "D1"
+    ],
+    "I19": [
+      "B3",
+      "C2",
+      "D4"
+    ],
+    "I20": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "I21": [
+      "C1",
+      "D4"
+    ],
+    "I22": [
+      "B4",
+      "C4",
+      "D2"
+    ],
+    "I23": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "I24": [
+      "B1",
+      "C4",
+      "D4"
+    ],
+    "I25": [
+      "B2",
+      "C4",
+      "D1"
+    ],
+    "I26": [
+      "B4",
+      "C4",
+      "D1"
+    ],
+    "I27": [
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "T21": [
+      "B3",
+      "C2",
+      "D2"
+    ],
+    "T22": [
+      "B4",
+      "C4",
+      "D1"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "Q06",
+  "category": "海外古建筑",
+  "title": "罗马万神殿，一束冬日天光",
+  "location": "意大利 · 罗马",
+  "rounds": 3,
+  "prompt": {
+    "zh": "冬至前后一个晴朗的正午，站在罗马万神殿圆厅中心稍偏南的位置，朝入口方向仰拍。让天窗和阳光投在穹顶内壁上的亮斑同时入镜。画面下沿只需带到一段环形檐口。希望能从明暗变化中看出方形凹格向顶部收小的深度，保留真实的高光和暗部。",
+    "en": "On a clear day near the winter solstice at solar noon, stand just south of the centre of Rome’s Pantheon and look up towards the entrance. Include both the oculus and the patch of sunlight on the inner dome. Allow a short arc of cornice at the bottom. Use natural highlights and shadows to reveal the depth of the coffers as they diminish towards the top."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_03.jpg/960px-Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_03.jpg",
+      "date": "2022-04-02 07:02:43",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/54/Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_03.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_Abou_Simbel_-_Assouan_(EG)_-_2025-12-08_-_16.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_16.jpg/960px-Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_16.jpg",
+      "date": "2025-12-08 13:53:16",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/78/Grand_Temple_Abou_Simbel_-_Assouan_%28EG%29_-_2025-12-08_-_16.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "Diego Tirira from Quito, Ecuador",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:EG_Abu_Simbel_0204_001_(17229522121).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/EG_Abu_Simbel_0204_001_%2817229522121%29.jpg",
+      "date": "2002-05-01 00:00",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/df/EG_Abu_Simbel_0204_001_%2817229522121%29.jpg",
+      "scope": "public"
+    }
+  ]
+}

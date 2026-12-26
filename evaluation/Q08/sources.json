@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "George E. Koronaios",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Great_Theatre_of_Epidaurus_on_23_May_2019.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/View_of_the_Great_Theatre_of_Epidaurus_on_23_May_2019.jpg/960px-View_of_the_Great_Theatre_of_Epidaurus_on_23_May_2019.jpg",
+      "date": "2019-05-23 11:24:57",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/71/View_of_the_Great_Theatre_of_Epidaurus_on_23_May_2019.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "OleWeb",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Epidauros_theater_77777.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Epidauros_theater_77777.jpg/960px-Epidauros_theater_77777.jpg",
+      "date": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Epidauros_theater_77777.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "Hugo PETITJEAN",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_d%27Epidaure_Gr%C3%A8ce.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Th%C3%A9%C3%A2tre_d%27Epidaure_Gr%C3%A8ce.jpg/960px-Th%C3%A9%C3%A2tre_d%27Epidaure_Gr%C3%A8ce.jpg",
+      "date": "2015-03-22 09:53:50",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/30/Th%C3%A9%C3%A2tre_d%27Epidaure_Gr%C3%A8ce.jpg",
+      "scope": "public"
+    }
+  ]
+}

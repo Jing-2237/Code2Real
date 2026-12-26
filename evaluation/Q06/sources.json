@@ -1,0 +1,48 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Bewahrerderwerte",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2019_03_12_AIDA_Rom_(49).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2019_03_12_AIDA_Rom_%2849%29.jpg/960px-2019_03_12_AIDA_Rom_%2849%29.jpg",
+      "date": "2019-03-12 12:28:43",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/83/2019_03_12_AIDA_Rom_%2849%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "Mariordo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon_Rome_04_2024_1105.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Pantheon_Rome_04_2024_1105.jpg/960px-Pantheon_Rome_04_2024_1105.jpg",
+      "date": "2024-04-04 15:28:31",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Pantheon_Rome_04_2024_1105.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "The original uploader was Gestrait at English Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Oculus_of_the_Pantheon.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Oculus_of_the_Pantheon.jpg",
+      "date": "5 June 2004 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/17/Oculus_of_the_Pantheon.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H04",
+      "author": "Photographed by: Per Palmkvist Knudsen",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:OCULUS_IN_THE_PANTHEON.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/OCULUS_IN_THE_PANTHEON.JPG/960px-OCULUS_IN_THE_PANTHEON.JPG",
+      "date": "30 May 2004 (according to Exif data)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/OCULUS_IN_THE_PANTHEON.JPG",
+      "scope": "public"
+    }
+  ]
+}

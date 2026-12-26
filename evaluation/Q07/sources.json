@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Jaienviedunburger",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Touristic_boat_crossing_Itsukuhima_shrine%27s_Torii.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Touristic_boat_crossing_Itsukuhima_shrine%27s_Torii.jpg/960px-Touristic_boat_crossing_Itsukuhima_shrine%27s_Torii.jpg",
+      "date": "2025-08-14 04:11:15",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/12/Touristic_boat_crossing_Itsukuhima_shrine%27s_Torii.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "RuinDig/Yuki Uchida",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:055_Hiroshima-Japan_2008-10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/055_Hiroshima-Japan_2008-10.jpg/960px-055_Hiroshima-Japan_2008-10.jpg",
+      "date": "2008-10-21 03:38:47",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/ff/055_Hiroshima-Japan_2008-10.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "William Henry Jackson",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Miyajima_-_Itsukushima_Jinja_(shrine),_dock_and_moored_boat_at_low_tide_LCCN2004707506.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Miyajima_-_Itsukushima_Jinja_%28shrine%29%2C_dock_and_moored_boat_at_low_tide_LCCN2004707506.jpg/960px-Miyajima_-_Itsukushima_Jinja_%28shrine%29%2C_dock_and_moored_boat_at_low_tide_LCCN2004707506.jpg",
+      "date": "1895",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Miyajima_-_Itsukushima_Jinja_%28shrine%29%2C_dock_and_moored_boat_at_low_tide_LCCN2004707506.jpg",
+      "scope": "public"
+    }
+  ]
+}

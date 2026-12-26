@@ -1,0 +1,585 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Daderot",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_(Miyajima)_-_DSC02252.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Itsukushima-jinja_torii_%28Miyajima%29_-_DSC02252.JPG/960px-Itsukushima-jinja_torii_%28Miyajima%29_-_DSC02252.JPG",
+      "date": "2011-12-10 20:38:57",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Itsukushima-jinja_torii_%28Miyajima%29_-_DSC02252.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "Dariusz Jemielniak (\"Pundit\")",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tori_gate_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Tori_gate_01.jpg/960px-Tori_gate_01.jpg",
+      "date": "2014-07-03 03:32:55",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Tori_gate_01.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "Vanvelthem Cédric",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Japan_-_Miyajima_-_O-Torii_-_Coins.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Japan_-_Miyajima_-_O-Torii_-_Coins.jpg/960px-Japan_-_Miyajima_-_O-Torii_-_Coins.jpg",
+      "date": "2014-08-08 08:40:29",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/24/Japan_-_Miyajima_-_O-Torii_-_Coins.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "yofukashi",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_1_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Itsukushima_Shrine_1_-_panoramio.jpg/960px-Itsukushima_Shrine_1_-_panoramio.jpg",
+      "date": "Taken on 14 August 2006",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/Itsukushima_Shrine_1_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_torii_of_Itsukushima_Shrine_in_a_cloudy_day_1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Grand_torii_of_Itsukushima_Shrine_in_a_cloudy_day_1.jpg/960px-Grand_torii_of_Itsukushima_Shrine_in_a_cloudy_day_1.jpg",
+      "date": "2017-10-01 13:51:03",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Grand_torii_of_Itsukushima_Shrine_in_a_cloudy_day_1.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Mikel Santamaria",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Itsukushima_Miyajima_(223389899).jpeg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Itsukushima_Miyajima_%28223389899%29.jpeg",
+      "date": "18 July 2015, 16:46:53 (UTC)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Itsukushima_Miyajima_%28223389899%29.jpeg",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Elbert Alias",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Floating_Torii_Gate_Itsukushima_Shrine_(111096511).jpeg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Floating_Torii_Gate_Itsukushima_Shrine_%28111096511%29.jpeg/960px-Floating_Torii_Gate_Itsukushima_Shrine_%28111096511%29.jpeg",
+      "date": "11 June 2012, 18:15:12 (UTC)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/51/Floating_Torii_Gate_Itsukushima_Shrine_%28111096511%29.jpeg",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "RuinDig/Yuki Uchida",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:054_Hiroshima-Japan_2008-10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/054_Hiroshima-Japan_2008-10.jpg/960px-054_Hiroshima-Japan_2008-10.jpg",
+      "date": "2008-10-21 03:38:18",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/054_Hiroshima-Japan_2008-10.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "Naokijp",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Itsukushima_Island,_Mt_Misen,_Torii_of_Itsukushima_Shrine_and_Ferry_for_Miyajima_Route_001.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Itsukushima_Island%2C_Mt_Misen%2C_Torii_of_Itsukushima_Shrine_and_Ferry_for_Miyajima_Route_001.jpg/960px-Itsukushima_Island%2C_Mt_Misen%2C_Torii_of_Itsukushima_Shrine_and_Ferry_for_Miyajima_Route_001.jpg",
+      "date": "2023-05-02 17:12:43",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Itsukushima_Island%2C_Mt_Misen%2C_Torii_of_Itsukushima_Shrine_and_Ferry_for_Miyajima_Route_001.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "Hyppolyte de Saint-Rambert",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Itsukushima_(Miyajima_Hiroshima)_hdsr_Shrine_S5_06.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Itsukushima_%28Miyajima_Hiroshima%29_hdsr_Shrine_S5_06.jpg/960px-Itsukushima_%28Miyajima_Hiroshima%29_hdsr_Shrine_S5_06.jpg",
+      "date": "2024-01-12 03:11:54",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Itsukushima_%28Miyajima_Hiroshima%29_hdsr_Shrine_S5_06.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Torii_of_Itsukushima_Jinja_09.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Torii_of_Itsukushima_Jinja_09.jpg/960px-Torii_of_Itsukushima_Jinja_09.jpg",
+      "date": "2025-09-21 13:44:08",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/50/Torii_of_Itsukushima_Jinja_09.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "Tomi Mäkitalo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Floating_Torii_during_low_tide_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Floating_Torii_during_low_tide_-_panoramio.jpg/960px-Floating_Torii_during_low_tide_-_panoramio.jpg",
+      "date": "Taken on 3 April 2007",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Floating_Torii_during_low_tide_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Itsukushima_shrine_(11246565405).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Itsukushima_shrine_%2811246565405%29.jpg/960px-Itsukushima_shrine_%2811246565405%29.jpg",
+      "date": "2013-10-28 10:11:29",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Itsukushima_shrine_%2811246565405%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Itsukushima_shrine_(11246609854).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Itsukushima_shrine_%2811246609854%29.jpg/960px-Itsukushima_shrine_%2811246609854%29.jpg",
+      "date": "2013-10-28 10:12:39",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/Itsukushima_shrine_%2811246609854%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Itsukushima_shrine_(11246618865).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Itsukushima_shrine_%2811246618865%29.jpg/960px-Itsukushima_shrine_%2811246618865%29.jpg",
+      "date": "2013-10-28 11:08:33",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Itsukushima_shrine_%2811246618865%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Miyajima_2011-04_(5831631676).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Miyajima_2011-04_%285831631676%29.jpg/960px-Miyajima_2011-04_%285831631676%29.jpg",
+      "date": "2011-04-11 09:15:18",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/de/Miyajima_2011-04_%285831631676%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Miyajima_3_(4177978498).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Miyajima_3_%284177978498%29.jpg/960px-Miyajima_3_%284177978498%29.jpg",
+      "date": "2009-11-19 16:24:52",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/78/Miyajima_3_%284177978498%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "KimonBerlin",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Miyajima_1_(4173809338).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Miyajima_1_%284173809338%29.jpg/960px-Miyajima_1_%284173809338%29.jpg",
+      "date": "2009-11-19 19:19:58",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Miyajima_1_%284173809338%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Miyajima_%E5%AE%AE%E5%B3%B6_-_panoramio_(1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Miyajima_%E5%AE%AE%E5%B3%B6_-_panoramio_%281%29.jpg/960px-Miyajima_%E5%AE%AE%E5%B3%B6_-_panoramio_%281%29.jpg",
+      "date": "Taken on 21 October 2014",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Miyajima_%E5%AE%AE%E5%B3%B6_-_panoramio_%281%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_grand_torii_of_Itsukushima_Shrine_7.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/View_of_grand_torii_of_Itsukushima_Shrine_7.jpg/960px-View_of_grand_torii_of_Itsukushima_Shrine_7.jpg",
+      "date": "2017-03-10 14:30:49",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/69/View_of_grand_torii_of_Itsukushima_Shrine_7.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Coins_on_grand_torii_of_Itsukushima_Shrine.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Coins_on_grand_torii_of_Itsukushima_Shrine.jpg/960px-Coins_on_grand_torii_of_Itsukushima_Shrine.jpg",
+      "date": "2017-10-01 13:31:41",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Coins_on_grand_torii_of_Itsukushima_Shrine.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "decade_null",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Trip_to_Miyajima;_October_2008_(12).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Trip_to_Miyajima%3B_October_2008_%2812%29.jpg/960px-Trip_to_Miyajima%3B_October_2008_%2812%29.jpg",
+      "date": "2008-10-12 06:42:10",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Trip_to_Miyajima%3B_October_2008_%2812%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "RuinDig/Yuki Uchida",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:057_Hiroshima-Japan_2008-10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/057_Hiroshima-Japan_2008-10.jpg/960px-057_Hiroshima-Japan_2008-10.jpg",
+      "date": "2008-10-21 03:39:33",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/057_Hiroshima-Japan_2008-10.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "Azurfrog",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Torii_de_Miyajima_2.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Torii_de_Miyajima_2.JPG/960px-Torii_de_Miyajima_2.JPG",
+      "date": "2009-04-17",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/Torii_de_Miyajima_2.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I25",
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_at_sunset,_Miyajima,_Japan,_20240816_1808_4123.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Itsukushima-jinja_torii_at_sunset%2C_Miyajima%2C_Japan%2C_20240816_1808_4123.jpg/960px-Itsukushima-jinja_torii_at_sunset%2C_Miyajima%2C_Japan%2C_20240816_1808_4123.jpg",
+      "date": "2024-08-16 18:08:03",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Itsukushima-jinja_torii_at_sunset%2C_Miyajima%2C_Japan%2C_20240816_1808_4123.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I26",
+      "author": "Azurfrog",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Torii_de_Miyajima_3.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Torii_de_Miyajima_3.JPG/960px-Torii_de_Miyajima_3.JPG",
+      "date": "2009-04-17",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Torii_de_Miyajima_3.JPG",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S1": {
+      "label": "宫岛观光协会 · 大鸟居",
+      "url": "https://www.miyajima.or.jp/english/spot/spot_ootorii.html"
+    },
+    "S2": {
+      "label": "宫岛游览 · 潮位与木舟",
+      "url": "https://www.miyajimayuran.com/"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S1",
+    "T02": "S1",
+    "T03": "S1",
+    "T04": "G",
+    "T05": "S1",
+    "T06": "S2",
+    "T07": "S2",
+    "T08": "S2",
+    "T09": "V",
+    "T10": "V",
+    "T11": "V",
+    "T12": "V",
+    "T13": "V",
+    "T14": "V",
+    "T15": "G",
+    "T16": "G",
+    "T17": "G",
+    "T18": "G",
+    "T19": "P",
+    "T20": "G",
+    "T21": "G",
+    "T22": "G",
+    "T23": "V",
+    "T24": "V"
+  },
+  "detail_evidence": {
+    "T23": [
+      "I08",
+      "I11",
+      "I17"
+    ],
+    "T24": [
+      "I26",
+      "I24"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "T02": [
+      "B2",
+      "C2",
+      "D2",
+      "D3"
+    ],
+    "T03": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T04": [
+      "B2",
+      "D2"
+    ],
+    "T05": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "T06": [
+      "B1",
+      "C1",
+      "C3",
+      "D2"
+    ],
+    "T07": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T08": [
+      "B1",
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "T09": [
+      "B2",
+      "C2",
+      "C4",
+      "D3"
+    ],
+    "T10": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "T11": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T12": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T13": [
+      "B3",
+      "C3",
+      "D1",
+      "D2"
+    ],
+    "T14": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "T15": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "T16": [
+      "B2",
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "T17": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T18": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T19": [
+      "B1",
+      "B3",
+      "C3",
+      "D2"
+    ],
+    "T20": [
+      "B2",
+      "C4",
+      "D2"
+    ],
+    "T21": [
+      "B4",
+      "C4",
+      "D4"
+    ],
+    "T22": [
+      "B3",
+      "B4",
+      "C4",
+      "D1",
+      "D4"
+    ],
+    "I01": [
+      "B1",
+      "C2",
+      "D2"
+    ],
+    "I02": [
+      "B2",
+      "D2"
+    ],
+    "I03": [
+      "B4"
+    ],
+    "I04": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "I05": [
+      "B2",
+      "D2"
+    ],
+    "I06": [
+      "B2",
+      "D3"
+    ],
+    "I07": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "I08": [
+      "B2",
+      "D3"
+    ],
+    "I09": [
+      "C1",
+      "D4"
+    ],
+    "I10": [
+      "C1",
+      "D4"
+    ],
+    "I11": [
+      "B2",
+      "D3"
+    ],
+    "I12": [
+      "C2",
+      "D4"
+    ],
+    "I13": [
+      "B4"
+    ],
+    "I14": [
+      "C4",
+      "B4",
+      "D2"
+    ],
+    "I15": [
+      "C4",
+      "B2"
+    ],
+    "I16": [
+      "B1",
+      "D4"
+    ],
+    "I17": [
+      "C2",
+      "D3"
+    ],
+    "I18": [
+      "C1",
+      "C2",
+      "D4"
+    ],
+    "I19": [
+      "C1",
+      "D4"
+    ],
+    "I20": [
+      "B2",
+      "D2"
+    ],
+    "I21": [
+      "B4",
+      "C4"
+    ],
+    "I22": [
+      "D2",
+      "B2"
+    ],
+    "I23": [
+      "B4",
+      "C4"
+    ],
+    "I24": [
+      "B3",
+      "C3",
+      "D1",
+      "B1"
+    ],
+    "I25": [
+      "B3",
+      "C3",
+      "D1",
+      "D4"
+    ],
+    "I26": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "T23": [
+      "B2",
+      "C2",
+      "D3"
+    ],
+    "T24": [
+      "B3",
+      "C3",
+      "D1"
+    ]
+  }
+}

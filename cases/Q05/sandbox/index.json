@@ -1,0 +1,332 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "file": "sandbox/images/I01.jpg",
+      "caption": "斜角全貌，平坦前庭一直延伸到凿入山体的立面，游客的高度远低于坐像。",
+      "width": 960,
+      "height": 720,
+      "sha256": "003b8ddcdc5bed05d463cf0363c7604473fbca59fffb56a4cfaec4d77b3122fa"
+    },
+    {
+      "id": "I02",
+      "file": "sandbox/images/I02.jpg",
+      "caption": "远离入口侧看，立面位于岩丘一侧，门前留有开阔的砂土地带。",
+      "width": 960,
+      "height": 540,
+      "sha256": "8fc18cd6e9bcec65c0d30fcedf107ab10f7fd0c8ad23187c25ef31e21ba11761"
+    },
+    {
+      "id": "I03",
+      "file": "sandbox/images/I03.jpg",
+      "caption": "广角正面能对准中央门洞和左右对称的座位，门左一尊上部缺失。",
+      "width": 960,
+      "height": 540,
+      "sha256": "3b9c50ccb5072e0cd82825313c77375b2e294536d34826e211857b94a9ac5ba4"
+    },
+    {
+      "id": "I04",
+      "file": "sandbox/images/I04.jpg",
+      "caption": "近处可见巨大的断块停在门左前方，后面仅存下身；阶上的真人可比大小。",
+      "width": 960,
+      "height": 720,
+      "sha256": "6e7f2593bc785570bb96aadd04ef4a9f4edd4ebf9928117a19c6c0032bdc47cb"
+    },
+    {
+      "id": "I05",
+      "file": "sandbox/images/I05.jpg",
+      "caption": "完整一侧两尊巨像并坐，腿边站像仅占小部分高度；暖色照明只作轮廓参考。",
+      "width": 960,
+      "height": 1304,
+      "sha256": "0d11badd1ffae53e76895933b4b96739f470d0ba09696c13d7f652baf2b47ffc"
+    },
+    {
+      "id": "I06",
+      "file": "sandbox/images/I06.jpg",
+      "caption": "岩丘另一面的低缓弧线和砂石覆盖层，供确定山顶外轮廓，非主立面。",
+      "width": 960,
+      "height": 720,
+      "sha256": "27ded28925883af734132fa92d36a9c8f8926d93951aa209e3e16a93351f5241"
+    },
+    {
+      "id": "I07",
+      "file": "sandbox/images/I07.jpg",
+      "caption": "正面巨像手掌平放大腿上，前臂与躯干之间有窄暗缝，膝上表面受光。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "e985522e364d1dfc25e8146c3e2abf44c39f1fa3adbca226ce77bca7db5d0094"
+    },
+    {
+      "id": "I08",
+      "file": "sandbox/images/I08.jpg",
+      "caption": "巨像基座侧壁浅刻人物和符号，观察雕刻深度、石块接缝和腿部大小。",
+      "width": 960,
+      "height": 720,
+      "sha256": "edd8b8e2adc856f207b8d256601c105c5be32c2435fad8bfeb145ddfb6352d29"
+    },
+    {
+      "id": "I09",
+      "file": "sandbox/images/I09.jpg",
+      "caption": "石面线刻与起伏破边并存，凹线有细阴影；不将侧墙图案搬到门楣。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "236ff53ff8f5bee21851ae47dac32d9ebb8b2a99d49bad553e5bf2db668b002d"
+    },
+    {
+      "id": "I10",
+      "file": "sandbox/images/I10.jpg",
+      "caption": "从冠顶向上看，可见高处横向铭文带、雕饰与上方破碎岩面。",
+      "width": 960,
+      "height": 720,
+      "sha256": "338a031bafaf1418dd91fd2c3f5b20904bc903aa772db3c86ce8f38a1df6ded0"
+    },
+    {
+      "id": "I11",
+      "file": "sandbox/images/I11.jpg",
+      "caption": "山体侧面从低处升至岩顶，明暗面大致连续；用来判断两侧应留多少岩石。",
+      "width": 960,
+      "height": 720,
+      "sha256": "e2fadb91a9f525a1642e71dd9c42824c640b5881fab9cddd7fc5c4fe87d92557"
+    },
+    {
+      "id": "I12",
+      "file": "sandbox/images/I12.jpg",
+      "caption": "立面边缘的巨像从冠到脚完整入镜，双腿之间还能容下小立像。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "53e220dce1496922c467985b3caeb122f7636bf911c37dbc256400bde3d788d8"
+    },
+    {
+      "id": "I13",
+      "file": "sandbox/images/I13.jpg",
+      "caption": "砂岩面部局部有浅色斑块、裂缝和磨蚀，避开均匀的仿铜表面。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "7fd342a3399e69cbf0c4fbb4f403a134687ee816a1bf75b3c9669ef47e07b22a"
+    },
+    {
+      "id": "I14",
+      "file": "sandbox/images/I14.jpg",
+      "caption": "贴近门边看，刻字门框后迅速变暗，地面在门槛内仍然连续。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "b9d6f1478f6e71c93c21b97378c2364f8dd32e70db5525c606727f3b2c8120c7"
+    },
+    {
+      "id": "I15",
+      "file": "sandbox/images/I15.jpg",
+      "caption": "入口上方有独立竖长壁龛，内部站像头顶圆盘，周围的浅刻与底部破损可见。",
+      "width": 960,
+      "height": 1440,
+      "sha256": "c0355285122f1646b9b450a77121e22ff486918294b2e14b39fe9e540780817f"
+    },
+    {
+      "id": "I16",
+      "file": "sandbox/images/I16.jpg",
+      "caption": "侧仰两张相邻的巨像面孔，冠顶受光、下颌投影深；勿据此补齐残像。",
+      "width": 960,
+      "height": 770,
+      "sha256": "8e84f480daf078fc1baf16c86155305ebafad39e98b6d6d6420e26f12de67017"
+    },
+    {
+      "id": "I17",
+      "file": "sandbox/images/I17.png",
+      "caption": "从小立像下方看，上方的巨像膝盖远远越过其头顶，脚边雕刻有层次。",
+      "width": 301,
+      "height": 500,
+      "sha256": "e4bfd6ae111ebcb1eeb3c42aa3f1a88063d84bca5f5caf809c3a2749026c900e"
+    },
+    {
+      "id": "I18",
+      "file": "sandbox/images/I18.jpg",
+      "caption": "坐像小腿前散落几块不同朝向的浅色巨石，右侧可见一截门洞，检查断块距离。",
+      "width": 960,
+      "height": 720,
+      "sha256": "3986b697c9ef5057e80310b187bd37eee0149ded73286acd71cc07c57278cffc"
+    },
+    {
+      "id": "I19",
+      "file": "sandbox/images/I19.jpg",
+      "caption": "立面上缘紧密重复的小型狒狒浮雕剪影，排在横向饰带上方。",
+      "width": 960,
+      "height": 683,
+      "sha256": "20721fbef15859135f1e7af4bd98035a26cb99fe97128140f307d26925d794c9"
+    },
+    {
+      "id": "I20",
+      "file": "sandbox/images/I20.jpg",
+      "caption": "斜仰看紧靠门龛的残像双膝，膝上方留出大片石壁，壁龛仍在原位。",
+      "width": 960,
+      "height": 720,
+      "sha256": "88b7892737ffa9d8ebbd984d916503e6302746581e3fa8b74e76dd420a13742b"
+    },
+    {
+      "id": "I21",
+      "file": "sandbox/images/I21.jpg",
+      "caption": "从侧面看到前庭的低墙、明暗交界和远处游客，山体上部超出墙面。",
+      "width": 960,
+      "height": 720,
+      "sha256": "429759978aa430945183fbabf290f3fd62b972892692e9e5f4a952d719c1f517"
+    },
+    {
+      "id": "I22",
+      "file": "sandbox/images/I22.jpg",
+      "caption": "入口暗面吞没了进门人群的部分轮廓，外侧人衣服仍亮，门高远大于人体。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "e59d5d76b08f8a4d06ed5c0d677be16d84db33032674ba5664c9c13eeadc03f8"
+    },
+    {
+      "id": "I23",
+      "file": "sandbox/images/I23.jpg",
+      "caption": "逆光正前方的山体轮廓和宽前庭，对照清晨时需改变受光方向。",
+      "width": 960,
+      "height": 720,
+      "sha256": "2468d55359db940839197518c8ca7001aa22240570a2c571b7413533b7eefc06"
+    },
+    {
+      "id": "I24",
+      "file": "sandbox/images/I24.jpg",
+      "caption": "从远处看前庭稀疏行人，靠近巨像的人已成小点；取尺度，不沿用超远机位。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "b3c0245def706d6db2bcddd50d3678ea26427400c803c056a54204989d7e4ddb"
+    },
+    {
+      "id": "I25",
+      "file": "sandbox/images/I25.jpg",
+      "caption": "侧光下完整的最左巨像与门左残像对照明显，地面断块前缘投下暗影。",
+      "width": 960,
+      "height": 1323,
+      "sha256": "3ec01d716f9898c8938a78ecd80d4315a1d53d20a4b73ca1fef8b78992172b02"
+    },
+    {
+      "id": "I26",
+      "file": "sandbox/images/I26.jpg",
+      "caption": "从地面看断石大块贴近带刻字的侧壁，断面不平整，有深色接触缝。",
+      "width": 960,
+      "height": 720,
+      "sha256": "50b744f91d5ba937a0deb4572c90400cd2cea920e7cec5c25b8e13dd656aa699"
+    },
+    {
+      "id": "I27",
+      "file": "sandbox/images/I27.jpg",
+      "caption": "双足及腿侧数尊小型立像，巨像脚趾、座台和立像脚底的上下关系清楚。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "8fcccfebef2d4d4b6b33d78648e34170d86a325d74dfca630f4d9520d21673fa"
+    }
+  ],
+  "texts": [
+    {
+      "id": "T01",
+      "text": "阿布辛拜勒大神庙由拉美西斯二世开凿，立面直接嵌入岩体，顶部仍有山石。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T02",
+      "text": "20 世纪为保护遗址实施了迁建，今天的外景结合山丘与重新安置的岩石立面。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T03",
+      "text": "四个坐像原为两两一组，隔着中央入口相对布置，每尊原高约 20 米。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T04",
+      "text": "相邻的小神庙前有成列站像，不能把它们套到大神庙的四个坐像位置。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T05",
+      "text": "面向入口时，缺损发生在紧挨门洞左边的一尊，自左往右数第二座。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T06",
+      "text": "坍落部分包括头与躯干，座位和下半身仍在原来的立面节奏中。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T07",
+      "text": "左组前的断石有多个朝向，部分能辨雕刻表面，断面与平整基座不在同一平面。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T08",
+      "text": "从正面看，碎块最高处仍低于完整坐像的肩部，并未拼回颈部。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T09",
+      "text": "入口右方两座主体都保留坐姿，左方最外一座仍可看到冠顶。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T10",
+      "text": "主门上方为竖长壁龛，里面有带圆盘的立像，两侧为较浅的线刻。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T11",
+      "text": "横向饰带压在巨像冠顶上方，顶部成列的小型狒狒轮廓远小于下方王像。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T12",
+      "text": "腿旁和两腿之间的小立像贴近座体，与来访者所站的前庭分属不同高度。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T13",
+      "text": "完整坐像的手搭在膝上，大腿前伸，双足落在基座上，肘下留出深色空隙。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T14",
+      "text": "大神庙朝向东侧，清晨能有日光照到主立面，具体阴影随日期而变。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T15",
+      "text": "门洞呈纵向矩形，日照下的门框与内部暗壁存在明显亮度落差。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T16",
+      "text": "平整石面保留细刻纹，破断处边缘起伏更大，近地缝隙内有深影。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T17",
+      "text": "约 1.7 米高的人与约 20 米高的完整坐像若距离相同，实际高度约相差十二倍。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T18",
+      "text": "靠近门槛时帽檐可能仍在亮面，抬头会改变帽下阴影覆盖面部的位置。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T19",
+      "text": "站在中线稍右侧，右组离镜头较近，门洞可露出一点内侧墙厚。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T20",
+      "text": "上午低角度光会拉长落地块的影子，影子从断块贴地的边缘延伸到前庭。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T21",
+      "text": "门上壁龛内的竖像和两侧浅刻有不同深度。日光擦过时龛边能形成比刻线更宽的影边。",
+      "kind": "局部观察与推断"
+    },
+    {
+      "id": "T22",
+      "text": "倒下的砂岩有宽大的平断面和残留的雕刻曲面，贴地处的缝向内部迅速变暗。",
+      "kind": "局部观察与推断"
+    }
+  ]
+}

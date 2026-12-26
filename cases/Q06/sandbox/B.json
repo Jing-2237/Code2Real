@@ -1,0 +1,47 @@
+[
+  {
+    "round": 1,
+    "query": "Pantheon Rome 冬至正午 穹顶内景",
+    "goal": "定天窗、下沿、格带和北侧亮斑的位置",
+    "images": [
+      "I07",
+      "I14",
+      "I25"
+    ],
+    "texts": [
+      "T04",
+      "T03",
+      "T05"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "Pantheon cupola 五环凹格 仰视透视",
+    "goal": "沿穹面递减格宽，校正偏轴天窗口形",
+    "images": [
+      "I02",
+      "I09",
+      "I15"
+    ],
+    "texts": [
+      "T22",
+      "T06",
+      "T08"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Pantheon oculus winter light 格内阴影",
+    "goal": "让同一束光跨过凹格深浅面，保留暗边",
+    "images": [
+      "I08",
+      "I10",
+      "I23"
+    ],
+    "texts": [
+      "T21",
+      "T15",
+      "T16"
+    ]
+  }
+]

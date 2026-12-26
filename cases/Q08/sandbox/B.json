@@ -1,0 +1,47 @@
+[
+  {
+    "round": 1,
+    "query": "Epidaurus diazoma 侧向俯拍 游客",
+    "goal": "排出坡面、圆场、两人和远山层次",
+    "images": [
+      "I14",
+      "I16",
+      "I08"
+    ],
+    "texts": [
+      "T17",
+      "T22",
+      "T21"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "埃皮达鲁斯 下层座席 分区 径向阶道",
+    "goal": "弯曲座排在窄阶处断开，校正圆场透视",
+    "images": [
+      "I20",
+      "I01",
+      "I24"
+    ],
+    "texts": [
+      "T07",
+      "T08",
+      "T04"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Epidaurus limestone benches stair tread",
+    "goal": "对齐近人鞋底与踏面，细化磨蚀石边",
+    "images": [
+      "I05",
+      "I09",
+      "I06"
+    ],
+    "texts": [
+      "T23",
+      "T24",
+      "T19"
+    ]
+  }
+]

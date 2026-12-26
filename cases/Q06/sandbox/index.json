@@ -1,0 +1,332 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "file": "sandbox/images/I01.jpg",
+      "caption": "入口上方、穹脚和天窗同时入镜，亮斑偏向一侧；仅取方位关系，不认定为冬至正午。",
+      "width": 960,
+      "height": 1449,
+      "sha256": "21a95473f2bcedc97ef4f298e658d6560544d1a086235ac188baf162ce7ecc2f"
+    },
+    {
+      "id": "I02",
+      "file": "sandbox/images/I02.jpg",
+      "caption": "暖色穹顶顶部一圈无格的连续曲面围住天窗，内缘显出一深一浅两条弧。",
+      "width": 960,
+      "height": 920,
+      "sha256": "ee3c4256664f6e71f6791dc20e7d41a234bf3d4a6ed4f5ba636a5c0351ab05d9"
+    },
+    {
+      "id": "I03",
+      "file": "sandbox/images/I03.jpg",
+      "caption": "偏轴仰拍的孔口有可见厚边，穿透光局部被空气散射，勿把光束当作受光面。",
+      "width": 960,
+      "height": 640,
+      "sha256": "91b745dc245a1e5ad2b86cb99eda3ba1b246fd3f85babc568ecdae9e704fb633"
+    },
+    {
+      "id": "I04",
+      "file": "sandbox/images/I04.jpg",
+      "caption": "天窗强光使格底大面积变暗，参考高光极限，成片需保留更多暗部细节。",
+      "width": 960,
+      "height": 1440,
+      "sha256": "90be8b4e4118f82ea87bdb0265921d8660d6839c153133ed834695b756e11a45"
+    },
+    {
+      "id": "I05",
+      "file": "sandbox/images/I05.jpg",
+      "caption": "近轴仰视显示同心排列的格带和留白圆环，内侧格口小于外圈。",
+      "width": 960,
+      "height": 720,
+      "sha256": "2c43535000093df12e5b89231a34208548599b5e6a096d9c7c598d79e62e9339"
+    },
+    {
+      "id": "I06",
+      "file": "sandbox/images/I06.jpg",
+      "caption": "整个圆厅的环形檐线围绕穹顶，极广角使边缘弯折，只取各层相接次序。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "c4fcc3f72f85edc52d11f068f09a8c169a3a02a788f2d6e9de84a51e762da588"
+    },
+    {
+      "id": "I07",
+      "file": "sandbox/images/I07.jpg",
+      "caption": "十一月的仰拍全貌，亮斑在凹格带内，取冬季太阳较低时的受光范围。",
+      "width": 960,
+      "height": 1975,
+      "sha256": "4cebc91bb1192e60e5f1f0803d34960d1ae02870371013219fcf828accee5030"
+    },
+    {
+      "id": "I08",
+      "file": "sandbox/images/I08.jpg",
+      "caption": "十一月记录的阳光跨过几格，亮部内仍能看到由凹格造成的暗三角。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "83013eef4b11a90a60bc768607b25d5c26ed56a828da8b4e4e7d31bee04a17e0"
+    },
+    {
+      "id": "I09",
+      "file": "sandbox/images/I09.jpg",
+      "caption": "格带最下缘与细密线脚相邻，格内多重退台在侧光下形成深影。",
+      "width": 960,
+      "height": 374,
+      "sha256": "3f9d909ed62a93049d45ecac4a226e5f4f02f8f6cd6081fff80d6dcdc5e244e5"
+    },
+    {
+      "id": "I10",
+      "file": "sandbox/images/I10.jpg",
+      "caption": "受光区从凹格平边跨到凹陷处，亮斑边缘随曲面和格口断开；月份不同。",
+      "width": 960,
+      "height": 640,
+      "sha256": "d85a4b6eb293fa6634b0146dd929fb7c1a2336b2ebc066e04d8bdd119792fc24"
+    },
+    {
+      "id": "I11",
+      "file": "sandbox/images/I11.jpg",
+      "caption": "斜视时受光块被数格肋条切分，孔缘和亮斑的形状并不完全一样。",
+      "width": 960,
+      "height": 640,
+      "sha256": "be53f301469964afedc2f89c878bfbad4eb2c60e89a660745c4cf0c9083e63aa"
+    },
+    {
+      "id": "I12",
+      "file": "sandbox/images/I12.jpg",
+      "caption": "天窗、格带、檐口同框，以近檐亮斑和其他季节作对照，不沿用其落点。",
+      "width": 960,
+      "height": 1440,
+      "sha256": "84f65ca7e9d358855e2ac598bb46ab9fd530f08d417579485e2eef3f8918ce2c"
+    },
+    {
+      "id": "I13",
+      "file": "sandbox/images/I13.jpg",
+      "caption": "穹脚下方能看到矩形分格装饰带与突出的环形檐口，仅取窄窄的接界。",
+      "width": 960,
+      "height": 640,
+      "sha256": "f94b7e1d7934b3eb25a3e437f53ab1f99741f8b4130622f20889396f126e0f0b"
+    },
+    {
+      "id": "I14",
+      "file": "sandbox/images/I14.jpg",
+      "caption": "一月实拍中亮斑靠近顶部无格带，遇到格口时局部变暗；时刻不作精确标定。",
+      "width": 960,
+      "height": 960,
+      "sha256": "521690200b0f0f9b9b0e1939b42afe49369cb8633ec2a5040454a0c40750b9bd"
+    },
+    {
+      "id": "I15",
+      "file": "sandbox/images/I15.jpg",
+      "caption": "从圆厅下方向上，底部弧线和多层方格以天窗为中心展开，柱身只供定位。",
+      "width": 960,
+      "height": 1616,
+      "sha256": "b53fbcc1125c3adb680872015163f70a353e24cec6a76cd2b6dfbacf3fb29bbd"
+    },
+    {
+      "id": "I16",
+      "file": "sandbox/images/I16.jpg",
+      "caption": "一月的暖色穹脚与檐口，靠近圆孔的格子变小，参照冬日环境光。",
+      "width": 482,
+      "height": 720,
+      "sha256": "fefff402cbbb41cfd41bf73aefeacb7c4bced7c4e1f79dce1eb480fd5fed6e5f"
+    },
+    {
+      "id": "I17",
+      "file": "sandbox/images/I17.jpg",
+      "caption": "亮暗交界切过凸出的檐口，平面与下凹部反差很大；低位亮斑属季节反例。",
+      "width": 890,
+      "height": 768,
+      "sha256": "5be5f30e45fb5ccfe6f0148bf7b48adb06a6522d844ede24a9cc6747239f5346"
+    },
+    {
+      "id": "I18",
+      "file": "sandbox/images/I18.jpg",
+      "caption": "孔下无格圆带直接接第一圈小凹格，斜视使近侧格子有更深的底边。",
+      "width": 960,
+      "height": 720,
+      "sha256": "127e0b67eb827ee4186a4a53e4612e60189d3b0e32226f8e66613643c055adb1"
+    },
+    {
+      "id": "I19",
+      "file": "sandbox/images/I19.jpg",
+      "caption": "大圆孔的上缘接素面，向外数层格肋呈辐射状，格底受遮挡显暗。",
+      "width": 960,
+      "height": 720,
+      "sha256": "bddd47b5dd5950bd5d782829ebe8fe1304322fc24d5bfb4dc720e710fe10ab69"
+    },
+    {
+      "id": "I20",
+      "file": "sandbox/images/I20.jpg",
+      "caption": "透过无遮盖的孔口能见天空，高亮边缘有眩光；无需添加玻璃窗棂或星芒。",
+      "width": 960,
+      "height": 638,
+      "sha256": "87da9271840129f9dd4c2cc77d16bb753c18f4d6a3138bbb933963cc0654271d"
+    },
+    {
+      "id": "I21",
+      "file": "sandbox/images/I21.jpg",
+      "caption": "暗部仍有连续格带，边界柔和的空气散射与清晰孔缘分开，取曝光参照。",
+      "width": 960,
+      "height": 1280,
+      "sha256": "9e746bc911becbd316a41205bfd3faa42bc7cab6e17c5ceb8828e54df7c753e5"
+    },
+    {
+      "id": "I22",
+      "file": "sandbox/images/I22.jpg",
+      "caption": "偏轴近景中内口与外口边线错开，形成有实际厚度的孔壁。",
+      "width": 960,
+      "height": 640,
+      "sha256": "fc8ea997afb9f179e57a09ddaa4d9bbf2464dbd9c7f78f82daa5d255170e96e3"
+    },
+    {
+      "id": "I23",
+      "file": "sandbox/images/I23.jpg",
+      "caption": "受光凹格内仍有清楚的暗面，亮区与天窗之间有一段未照亮穹面。",
+      "width": 960,
+      "height": 1440,
+      "sha256": "69c4b89d02baa78ff33e46a1e6a303842671f7d52eb5932f0a27cb981cddf642"
+    },
+    {
+      "id": "I24",
+      "file": "sandbox/images/I24.jpg",
+      "caption": "九月的入口、格带和天窗关系清楚，亮区在入口上沿附近，作为非冬季位置对照。",
+      "width": 960,
+      "height": 640,
+      "sha256": "b9cb0ee48a20fa8103943a35c7e6896b7e84f9813881fbe121714cb03914d676"
+    },
+    {
+      "id": "I25",
+      "file": "sandbox/images/I25.jpg",
+      "caption": "十二月仰拍的五圈凹格与下方檐线，可看出格口横向、纵向的透视缩短。",
+      "width": 960,
+      "height": 720,
+      "sha256": "ecc4ae533ffe0cbd054159dda43c4ccfd6c369a722e43da3b14ca70e2acb3299"
+    },
+    {
+      "id": "I26",
+      "file": "sandbox/images/I26.jpg",
+      "caption": "暗曝光使孔边窄亮弧和外一圈灰色表面分开，取天窗边沿对比。",
+      "width": 960,
+      "height": 720,
+      "sha256": "e8accd89471d3f8e1ab752af09a7057bd73f3fc6b9ecca6a902f725c3021be55"
+    },
+    {
+      "id": "I27",
+      "file": "sandbox/images/I27.jpg",
+      "caption": "逆光从孔口透下，灰色面上仍可辨凹格深度；光束形状不能代替投影形状。",
+      "width": 960,
+      "height": 642,
+      "sha256": "fb26ef2ed037be5757396b77b1c385196acc7ea0485280e532eb454e17fe25c1"
+    }
+  ],
+  "texts": [
+    {
+      "id": "T01",
+      "text": "万神殿内室呈圆筒形，上面覆盖近半球穹顶，圆顶直径与室内总高都略大于 43 米。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T02",
+      "text": "穹顶中央圆孔直径约 8.92 米，实物宽度约为整座穹顶直径的五分之一。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T03",
+      "text": "大门大致朝北，冬至正午太阳在南侧低空，穿过孔口的直射光向北侧穹面行进。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T04",
+      "text": "冬至正午的光斑落在穹顶内侧较高处，夏至正午才会落到地坪上。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T05",
+      "text": "罗马冬至正午太阳与天顶方向的夹角约 65.5 度，相当于约 24.5 度太阳高度角。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T06",
+      "text": "穹面有五圈凹格，每圈完整环绕一周有 28 格，窄视场只看见其中一段。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T07",
+      "text": "最靠内的一圈凹格与天窗之间留有宽阔的无格素面，格子不会伸到孔缘。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T08",
+      "text": "同为 28 等分，越靠近顶端的纬圈周长越短，格子的实际横宽也随之收小。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T09",
+      "text": "最下圈凹格之下有连续的石质线脚，与再往下的矩形分格装饰带分开。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T10",
+      "text": "圆形檐口投到倾斜的画面里会成为弧线，下沿只需显示向两侧延伸的一段。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T11",
+      "text": "方格由几阶逐渐内缩的边框构成，平整的格底比开口窄，有明显侧壁。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T12",
+      "text": "偏离圆心仰视时圆孔投影稍扁，内外缘中心会略微错开，近侧孔壁更明显。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T13",
+      "text": "天窗直接敞开，雨水可从孔口落入室内，开口中没有放射状玻璃窗框。",
+      "kind": "文献与档案"
+    },
+    {
+      "id": "T14",
+      "text": "孔口亮度往往超过石面，孔缘的一道灰边将天空与亮墙面分开。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T15",
+      "text": "柱状平行光束斜交曲面，投影不一定和天窗同样圆，凹格会让光斑外缘局部跳动。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T16",
+      "text": "同一块亮斑横跨格子时，向光的窄边最亮，背光格壁在亮部里仍留下短暗带。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T17",
+      "text": "能否看见空气中的光路取决于散射强弱，即使光束不明显也可见穹面上的光斑。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T18",
+      "text": "机位略偏南、朝北仰看，近天顶的孔口和更靠北的亮斑在图中有上下错位。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T19",
+      "text": "下沿线脚的凹部形成细暗带，和中央开口的强高光不应有相同亮度。",
+      "kind": "影像观察"
+    },
+    {
+      "id": "T20",
+      "text": "孔口是光源方向，穹面受光处仍有石材纹理。若两处都曝光成纯白，格内退台将难以分辨。",
+      "kind": "空间与物理推断"
+    },
+    {
+      "id": "T21",
+      "text": "格肋顶面和侧壁的受光边缘有细小偏移，亮斑边缘跨过凹格时会出现阶梯式转折。",
+      "kind": "局部观察与推断"
+    },
+    {
+      "id": "T22",
+      "text": "孔口厚边只占素面圆环的一小部分，孔壁和外缘能看见相距很近的两道圆弧。",
+      "kind": "局部观察与推断"
+    }
+  ]
+}

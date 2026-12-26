@@ -1,0 +1,545 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Jean Housen",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:20090727_epidavros04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/20090727_epidavros04.jpg/960px-20090727_epidavros04.jpg",
+      "date": "2009-07-27 12:35:10",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/20090727_epidavros04.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "Evaperontse",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%CE%91%CF%81%CF%87%CE%B1%CE%AF%CE%BF_%CE%B8%CE%AD%CE%B1%CF%84%CF%81%CE%BF_%CE%B5%CF%80%CE%B9%CE%B4%CE%B1%CF%8D%CF%81%CE%BF%CF%85.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%CE%91%CF%81%CF%87%CE%B1%CE%AF%CE%BF_%CE%B8%CE%AD%CE%B1%CF%84%CF%81%CE%BF_%CE%B5%CF%80%CE%B9%CE%B4%CE%B1%CF%8D%CF%81%CE%BF%CF%85.jpg/960px-%CE%91%CF%81%CF%87%CE%B1%CE%AF%CE%BF_%CE%B8%CE%AD%CE%B1%CF%84%CF%81%CE%BF_%CE%B5%CF%80%CE%B9%CE%B4%CE%B1%CF%8D%CF%81%CE%BF%CF%85.jpg",
+      "date": "2016-08-25 18:54:43",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%CE%91%CF%81%CF%87%CE%B1%CE%AF%CE%BF_%CE%B8%CE%AD%CE%B1%CF%84%CF%81%CE%BF_%CE%B5%CF%80%CE%B9%CE%B4%CE%B1%CF%8D%CF%81%CE%BF%CF%85.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "Erik Drost",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Theater_of_Epidaurus_(5987152566).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Theater_of_Epidaurus_%285987152566%29.jpg/960px-Theater_of_Epidaurus_%285987152566%29.jpg",
+      "date": "2010-03-24 05:01",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Theater_of_Epidaurus_%285987152566%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "Erik Drost",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Theater_of_Epidaurus_(5986594069).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Theater_of_Epidaurus_%285986594069%29.jpg",
+      "date": "2010-03-24 00:00",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Theater_of_Epidaurus_%285986594069%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "Sharon Mollerus",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Epidaurus_Theater_(3390068869).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Epidaurus_Theater_%283390068869%29.jpg/960px-Epidaurus_Theater_%283390068869%29.jpg",
+      "date": "2009-03-13 09:57",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Epidaurus_Theater_%283390068869%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Sharon Mollerus",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Epidaurus_Theater,_4th_century_BC,_Greece_(34079508470).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Epidaurus_Theater%2C_4th_century_BC%2C_Greece_%2834079508470%29.jpg/960px-Epidaurus_Theater%2C_4th_century_BC%2C_Greece_%2834079508470%29.jpg",
+      "date": "2009-03-13 09:59",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/28/Epidaurus_Theater%2C_4th_century_BC%2C_Greece_%2834079508470%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Epidauros_BW_2017-10-10_16-09-57.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Epidauros_BW_2017-10-10_16-09-57.jpg/960px-Epidauros_BW_2017-10-10_16-09-57.jpg",
+      "date": "2017-10-10",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Epidauros_BW_2017-10-10_16-09-57.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "Charles Nadeau from San Mateo, CA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Surround_sound_(4997564362).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Surround_sound_%284997564362%29.jpg/960px-Surround_sound_%284997564362%29.jpg",
+      "date": "2010-09-11 10:41",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Surround_sound_%284997564362%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "Smartiperson",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Epidaurus_Theatre_(LH_View).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Epidaurus_Theatre_%28LH_View%29.jpg/960px-Epidaurus_Theatre_%28LH_View%29.jpg",
+      "date": "1980-10-19",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Epidaurus_Theatre_%28LH_View%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_(GR11)_-_2022-03-24_-_29.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_%28GR11%29_-_2022-03-24_-_29.jpg/960px-Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_%28GR11%29_-_2022-03-24_-_29.jpg",
+      "date": "2022-03-24 16:39:25",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_%28GR11%29_-_2022-03-24_-_29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "Holger Uwe Schmitt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%2B_14_000_Personen_haben_im_Theater_von_Epidauros_Platz._08.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/%2B_14_000_Personen_haben_im_Theater_von_Epidauros_Platz._08.jpg/960px-%2B_14_000_Personen_haben_im_Theater_von_Epidauros_Platz._08.jpg",
+      "date": "2022-10-13 07:31:55",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/59/%2B_14_000_Personen_haben_im_Theater_von_Epidauros_Platz._08.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "Holger Uwe Schmitt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%2B_14_000_Personen_haben_im_Theater_von_Epidauros_Platz._02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/%2B_14_000_Personen_haben_im_Theater_von_Epidauros_Platz._02.jpg/960px-%2B_14_000_Personen_haben_im_Theater_von_Epidauros_Platz._02.jpg",
+      "date": "2022-10-13 08:31:08",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%2B_14_000_Personen_haben_im_Theater_von_Epidauros_Platz._02.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "Catsimpoolas, Nicholas",
+      "license": "Public domain",
+      "license_url": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Epidauros_the_theatre,_Greece_-_DPLA_-_6c3416f99ba665c0e1b9ed15fb7b13aa_(page_1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Epidauros_the_theatre%2C_Greece_-_DPLA_-_6c3416f99ba665c0e1b9ed15fb7b13aa_%28page_1%29.jpg/960px-Epidauros_the_theatre%2C_Greece_-_DPLA_-_6c3416f99ba665c0e1b9ed15fb7b13aa_%28page_1%29.jpg",
+      "date": "between 1907 and 1915date QS:P571,+1950-00-00T00",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Epidauros_the_theatre%2C_Greece_-_DPLA_-_6c3416f99ba665c0e1b9ed15fb7b13aa_%28page_1%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "Rosino",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:View_from_the_top_777.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/View_from_the_top_777.jpg/960px-View_from_the_top_777.jpg",
+      "date": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6e/View_from_the_top_777.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:The_great_theater_of_Epidaurus,_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC,_Sanctuary_of_Asklepeios_at_Epidaurus,_Greece_(14034946911).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814034946911%29.jpg/960px-The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814034946911%29.jpg",
+      "date": "2014-04-24 10:38",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/The_great_theater_of_Epidaurus%2C_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC%2C_Sanctuary_of_Asklepeios_at_Epidaurus%2C_Greece_%2814034946911%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "corinasdavide",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Teatro_epidauro_(DC)_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Teatro_epidauro_%28DC%29_-_panoramio.jpg/960px-Teatro_epidauro_%28DC%29_-_panoramio.jpg",
+      "date": "Taken on 5 August 2006",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/63/Teatro_epidauro_%28DC%29_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "Greg Schechter from San Francisco, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Theater_of_Epidaurus_-_Flickr_-_GregTheBusker_(1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Theater_of_Epidaurus_-_Flickr_-_GregTheBusker_%281%29.jpg/960px-Theater_of_Epidaurus_-_Flickr_-_GregTheBusker_%281%29.jpg",
+      "date": "2014-10-16 15:02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/Theater_of_Epidaurus_-_Flickr_-_GregTheBusker_%281%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "HerrAdams",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Epidauros,_Theater_2015-09_(1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Epidauros%2C_Theater_2015-09_%281%29.jpg/960px-Epidauros%2C_Theater_2015-09_%281%29.jpg",
+      "date": "2015-09-28 16:48:22",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/59/Epidauros%2C_Theater_2015-09_%281%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "Aristoboylos",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ancient_Theater_of_Asclepius_Epidaurus_reception_angle_4.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ancient_Theater_of_Asclepius_Epidaurus_reception_angle_4.jpg/960px-Ancient_Theater_of_Asclepius_Epidaurus_reception_angle_4.jpg",
+      "date": "2009-06-25 09:54:12",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ancient_Theater_of_Asclepius_Epidaurus_reception_angle_4.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "Julien Seguinot from Lille, France",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Special_seats_with_backrests_(50841069933).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Special_seats_with_backrests_%2850841069933%29.jpg/960px-Special_seats_with_backrests_%2850841069933%29.jpg",
+      "date": "Taken on 14 October 2020, 15:53:00",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/17/Special_seats_with_backrests_%2850841069933%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_(GR11)_-_2022-03-24_-_8.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_%28GR11%29_-_2022-03-24_-_8.jpg/960px-Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_%28GR11%29_-_2022-03-24_-_8.jpg",
+      "date": "2022-03-24 16:33:02",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/61/Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_%28GR11%29_-_2022-03-24_-_8.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "TimeTravelRome",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ancient_Theatre_of_the_Asklepieion_at_Epidaurus_-_52003043390.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ancient_Theatre_of_the_Asklepieion_at_Epidaurus_-_52003043390.jpg/960px-Ancient_Theatre_of_the_Asklepieion_at_Epidaurus_-_52003043390.jpg",
+      "date": "2022-04-13 14:58:25",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ancient_Theatre_of_the_Asklepieion_at_Epidaurus_-_52003043390.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "TimeTravelRome",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ancient_Theatre_of_the_Asklepieion_at_Epidaurus_-_52002771674.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ancient_Theatre_of_the_Asklepieion_at_Epidaurus_-_52002771674.jpg/960px-Ancient_Theatre_of_the_Asklepieion_at_Epidaurus_-_52002771674.jpg",
+      "date": "2022-04-13 14:52:04",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ancient_Theatre_of_the_Asklepieion_at_Epidaurus_-_52002771674.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_(GR11)_-_2022-03-24_-_36.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_%28GR11%29_-_2022-03-24_-_36.jpg/960px-Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_%28GR11%29_-_2022-03-24_-_36.jpg",
+      "date": "2022-03-24 16:40:57",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Th%C3%A9%C3%A2tre_%C3%89pidaure_-_%C3%89pidaure_%28GR11%29_-_2022-03-24_-_36.jpg",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S1": {
+      "label": "雅典与埃皮达鲁斯艺术节 · 剧场结构",
+      "url": "https://www.aefestival.gr/en/ancient-theatre-epidaurus"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S1",
+    "T02": "S1",
+    "T03": "S1",
+    "T04": "S1",
+    "T05": "S1",
+    "T06": "S1",
+    "T07": "S1",
+    "T08": "S1",
+    "T09": "S1",
+    "T10": "V",
+    "T11": "V",
+    "T12": "V",
+    "T13": "V",
+    "T14": "V",
+    "T15": "G",
+    "T16": "G",
+    "T17": "G",
+    "T18": "G",
+    "T19": "G",
+    "T20": "V",
+    "T21": "P",
+    "T22": "P",
+    "T23": "V",
+    "T24": "V"
+  },
+  "detail_evidence": {
+    "T23": [
+      "I05",
+      "I23",
+      "I24"
+    ],
+    "T24": [
+      "I06",
+      "I09",
+      "I16"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "T02": [
+      "B1",
+      "C1",
+      "D1"
+    ],
+    "T03": [
+      "B1",
+      "B2",
+      "C1",
+      "D1"
+    ],
+    "T04": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "T05": [
+      "B1",
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T06": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T07": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T08": [
+      "B2",
+      "C2",
+      "D1",
+      "D2"
+    ],
+    "T09": [
+      "B1",
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T10": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "T11": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "T12": [
+      "B3",
+      "C2",
+      "D2"
+    ],
+    "T13": [
+      "B3",
+      "C2",
+      "D2"
+    ],
+    "T14": [
+      "B3",
+      "C2"
+    ],
+    "T15": [
+      "B1",
+      "B2",
+      "C1",
+      "D1"
+    ],
+    "T16": [
+      "B1",
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T17": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "T18": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "T19": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "T20": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T21": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "T22": [
+      "B1",
+      "C3",
+      "D1",
+      "D3"
+    ],
+    "I01": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "I02": [
+      "B3",
+      "D2"
+    ],
+    "I03": [
+      "C1",
+      "C3"
+    ],
+    "I04": [
+      "C1",
+      "C3",
+      "D1"
+    ],
+    "I05": [
+      "B3",
+      "C2",
+      "D2"
+    ],
+    "I06": [
+      "B3"
+    ],
+    "I07": [
+      "D3",
+      "C1"
+    ],
+    "I08": [
+      "B1",
+      "D3"
+    ],
+    "I09": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I10": [
+      "C1",
+      "D1"
+    ],
+    "I11": [
+      "B2",
+      "C2"
+    ],
+    "I12": [
+      "B1",
+      "C3"
+    ],
+    "I13": [
+      "D1",
+      "B2"
+    ],
+    "I14": [
+      "B1",
+      "C1",
+      "D3"
+    ],
+    "I15": [
+      "C1",
+      "C2",
+      "D3"
+    ],
+    "I16": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "I17": [
+      "C1"
+    ],
+    "I18": [
+      "C1",
+      "D3"
+    ],
+    "I19": [
+      "D3"
+    ],
+    "I20": [
+      "C2",
+      "B2"
+    ],
+    "I21": [
+      "D1",
+      "D2"
+    ],
+    "I22": [
+      "C3",
+      "D1"
+    ],
+    "I23": [
+      "B3",
+      "C2"
+    ],
+    "I24": [
+      "B2",
+      "D2"
+    ],
+    "T23": [
+      "B3",
+      "C2",
+      "D2"
+    ],
+    "T24": [
+      "B3",
+      "C3",
+      "D3"
+    ]
+  }
+}

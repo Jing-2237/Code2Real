@@ -1,0 +1,598 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Tomi Mäkitalo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon_-_panoramio_(15).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pantheon_-_panoramio_%2815%29.jpg/960px-Pantheon_-_panoramio_%2815%29.jpg",
+      "date": "Taken on 12 August 2013",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Pantheon_-_panoramio_%2815%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "Gary Ullah from UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon,_Rome_(15235769992).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Pantheon%2C_Rome_%2815235769992%29.jpg/960px-Pantheon%2C_Rome_%2815235769992%29.jpg",
+      "date": "2014-09-08 15:16",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Pantheon%2C_Rome_%2815235769992%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "Michael aus Halle",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon_-_panoramio_(22).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Pantheon_-_panoramio_%2822%29.jpg/960px-Pantheon_-_panoramio_%2822%29.jpg",
+      "date": "Taken on 7 September 2013",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Pantheon_-_panoramio_%2822%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "Vadim Zhivotovsky",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon_-_panoramio_(25).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Pantheon_-_panoramio_%2825%29.jpg/960px-Pantheon_-_panoramio_%2825%29.jpg",
+      "date": "Taken on 20 September 2009",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Pantheon_-_panoramio_%2825%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "Mikhail Malykh",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Rione_IX_Pigna,_00186_Roma,_Italy_-_panoramio_(42).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Rione_IX_Pigna%2C_00186_Roma%2C_Italy_-_panoramio_%2842%29.jpg/960px-Rione_IX_Pigna%2C_00186_Roma%2C_Italy_-_panoramio_%2842%29.jpg",
+      "date": "22 November 2014 (original upload date)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Rione_IX_Pigna%2C_00186_Roma%2C_Italy_-_panoramio_%2842%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "Sonse",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oculus,_Dome,_Pantheon_(46505085211).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Oculus%2C_Dome%2C_Pantheon_%2846505085211%29.jpg/960px-Oculus%2C_Dome%2C_Pantheon_%2846505085211%29.jpg",
+      "date": "2018-11-16 11:26",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/Oculus%2C_Dome%2C_Pantheon_%2846505085211%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Sonse",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oculus,_Dome,_Pantheon_(45781455414).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Oculus%2C_Dome%2C_Pantheon_%2845781455414%29.jpg/960px-Oculus%2C_Dome%2C_Pantheon_%2845781455414%29.jpg",
+      "date": "2018-11-16 11:22",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/55/Oculus%2C_Dome%2C_Pantheon_%2845781455414%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "Sonse",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Oculus,_Dome,_Pantheon_(31565206097).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Oculus%2C_Dome%2C_Pantheon_%2831565206097%29.jpg/960px-Oculus%2C_Dome%2C_Pantheon_%2831565206097%29.jpg",
+      "date": "2018-11-16 11:23",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Oculus%2C_Dome%2C_Pantheon_%2831565206097%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "Vi Ko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Pantheon_.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Dome_of_the_Pantheon_.jpg/960px-Dome_of_the_Pantheon_.jpg",
+      "date": "2013-09-08",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Dome_of_the_Pantheon_.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "FrDr",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Roma_1000_93.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Roma_1000_93.jpg/960px-Roma_1000_93.jpg",
+      "date": "2018-07-10 17:02:21",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Roma_1000_93.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "Fred Romero from Paris, France",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Roma_-_Pantheon_(42794647491).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Roma_-_Pantheon_%2842794647491%29.jpg/960px-Roma_-_Pantheon_%2842794647491%29.jpg",
+      "date": "Taken on 22 May 2018, 16:37",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/07/Roma_-_Pantheon_%2842794647491%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "Fred Romero from Paris, France",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Roma_-_Pantheon_(42794648701).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Roma_-_Pantheon_%2842794648701%29.jpg/960px-Roma_-_Pantheon_%2842794648701%29.jpg",
+      "date": "Taken on 22 May 2018, 16:32",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Roma_-_Pantheon_%2842794648701%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "Uhooep",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_interior.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Pantheon_%28Rome%29_interior.jpg/960px-Pantheon_%28Rome%29_interior.jpg",
+      "date": "2015-07-24 11:54:54",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pantheon_%28Rome%29_interior.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "NateBergin",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:01_Pantheon_Dome.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/01_Pantheon_Dome.jpg/960px-01_Pantheon_Dome.jpg",
+      "date": "2026-01-08 14:43:56",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f1/01_Pantheon_Dome.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "Juan Francisco Adame Lorite",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pante%C3%B3n_Roma_1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Pante%C3%B3n_Roma_1.jpg/960px-Pante%C3%B3n_Roma_1.jpg",
+      "date": "",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/19/Pante%C3%B3n_Roma_1.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "Veronidae",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_2013_009.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Pantheon_%28Rome%29_2013_009.jpg",
+      "date": "2013-01-15 16:08:41",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Pantheon_%28Rome%29_2013_009.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "kevinmcgill from Den Bosch, Netherlands",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon-light_from_the_Oculus-Rome_(2013).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Pantheon-light_from_the_Oculus-Rome_%282013%29.jpg",
+      "date": "Taken on 14 April 2013, 12:01",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Pantheon-light_from_the_Oculus-Rome_%282013%29.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "Miguel Hermoso Cuesta",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:C%C3%BApula_Pante%C3%B3n_02.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/C%C3%BApula_Pante%C3%B3n_02.JPG/960px-C%C3%BApula_Pante%C3%B3n_02.JPG",
+      "date": "2011-05-21 14:09:28",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/C%C3%BApula_Pante%C3%B3n_02.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "Rokus Cornelis",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon_Rome_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Pantheon_Rome_-_panoramio.jpg/960px-Pantheon_Rome_-_panoramio.jpg",
+      "date": "Taken on 10 May 2005",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/54/Pantheon_Rome_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "Wouter Engler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon-Rome-DSC_0161.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Pantheon-Rome-DSC_0161.jpg/960px-Pantheon-Rome-DSC_0161.jpg",
+      "date": "2013-07-26 12:39:33",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Pantheon-Rome-DSC_0161.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "Gzen92",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_-_Coupole.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Panth%C3%A9on_-_Coupole.jpg/960px-Panth%C3%A9on_-_Coupole.jpg",
+      "date": "2014-09-14 13:32:32",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Panth%C3%A9on_-_Coupole.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "javier.pastor",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:El_Pante%C3%B3n_de_los_Dioses,_en_Roma_-_panoramio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/El_Pante%C3%B3n_de_los_Dioses%2C_en_Roma_-_panoramio.jpg/960px-El_Pante%C3%B3n_de_los_Dioses%2C_en_Roma_-_panoramio.jpg",
+      "date": "Taken on 2 May 2009",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7f/El_Pante%C3%B3n_de_los_Dioses%2C_en_Roma_-_panoramio.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "Vassil",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon_10042017_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pantheon_10042017_01.jpg/960px-Pantheon_10042017_01.jpg",
+      "date": "2017-04-10 16:34:25",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Pantheon_10042017_01.jpg",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "Bruno Hautzenberger",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon_(26353157).jpeg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pantheon_%2826353157%29.jpeg/960px-Pantheon_%2826353157%29.jpeg",
+      "date": "21 September 2012, 17:23:39 (UTC)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/df/Pantheon_%2826353157%29.jpeg",
+      "scope": "public"
+    },
+    {
+      "id": "I25",
+      "author": "sailko",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon,_cupola_con_oculo_01.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pantheon%2C_cupola_con_oculo_01.JPG/960px-Pantheon%2C_cupola_con_oculo_01.JPG",
+      "date": "21 December 2011, 15:28:39",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Pantheon%2C_cupola_con_oculo_01.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I26",
+      "author": "Jouri de vylder",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panteon_oculus_light.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Panteon_oculus_light.JPG/960px-Panteon_oculus_light.JPG",
+      "date": "2009-10-08",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/24/Panteon_oculus_light.JPG",
+      "scope": "public"
+    },
+    {
+      "id": "I27",
+      "author": "Yellow.Cat from Roma, Italy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Pantheon_dome_(5832909418).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Pantheon_dome_%285832909418%29.jpg/960px-Pantheon_dome_%285832909418%29.jpg",
+      "date": "2011-05-14 11:07",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Pantheon_dome_%285832909418%29.jpg",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S1": {
+      "label": "罗马旅游局 · 穹顶与凹格",
+      "url": "https://turismoroma.it/en/node/1107"
+    },
+    "S2": {
+      "label": "NASE · 季节光路",
+      "url": "https://www.naseprogram.org/wp-content/uploads/sites/10/2022/06/the-pantheon-of-rome-as-an-astronomical-instrument.pdf#page=6"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S1",
+    "T02": "S1",
+    "T03": "S2",
+    "T04": "S2",
+    "T05": "S2",
+    "T06": "S1",
+    "T07": "V",
+    "T08": "G",
+    "T09": "V",
+    "T10": "G",
+    "T11": "V",
+    "T12": "G",
+    "T13": "S1",
+    "T14": "V",
+    "T15": "G",
+    "T16": "V",
+    "T17": "G",
+    "T18": "G",
+    "T19": "V",
+    "T20": "G",
+    "T21": "V",
+    "T22": "V"
+  },
+  "detail_evidence": {
+    "T21": [
+      "I08",
+      "I10",
+      "I11"
+    ],
+    "T22": [
+      "I02",
+      "I05",
+      "I22"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "T02": [
+      "B1",
+      "C1",
+      "D2"
+    ],
+    "T03": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "T04": [
+      "B1",
+      "C2",
+      "D1"
+    ],
+    "T05": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "T06": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T07": [
+      "B2",
+      "C1",
+      "D2"
+    ],
+    "T08": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T09": [
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "T10": [
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "T11": [
+      "B2",
+      "C2",
+      "D1"
+    ],
+    "T12": [
+      "B2",
+      "C1",
+      "D2"
+    ],
+    "T13": [
+      "B3",
+      "C1",
+      "D2"
+    ],
+    "T14": [
+      "B3",
+      "C1",
+      "D2"
+    ],
+    "T15": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "T16": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "T17": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "T18": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "T19": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "T20": [
+      "B3",
+      "C1",
+      "D1"
+    ],
+    "I01": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "I02": [
+      "B2",
+      "C1",
+      "D2"
+    ],
+    "I03": [
+      "B3",
+      "C1",
+      "D2"
+    ],
+    "I04": [
+      "B3",
+      "C1"
+    ],
+    "I05": [
+      "B2",
+      "C1",
+      "D2"
+    ],
+    "I06": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "I07": [
+      "B1",
+      "C2",
+      "D3"
+    ],
+    "I08": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "I09": [
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "I10": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "I11": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "I12": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "I13": [
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "I14": [
+      "B1",
+      "C2",
+      "D1"
+    ],
+    "I15": [
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "I16": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "I17": [
+      "B3",
+      "C3",
+      "D1"
+    ],
+    "I18": [
+      "B2",
+      "C1",
+      "D2"
+    ],
+    "I19": [
+      "B2",
+      "C1",
+      "D2"
+    ],
+    "I20": [
+      "B3",
+      "C1"
+    ],
+    "I21": [
+      "B3",
+      "C1",
+      "D2"
+    ],
+    "I22": [
+      "B2",
+      "C1",
+      "D2"
+    ],
+    "I23": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "I24": [
+      "B1",
+      "C3",
+      "D3"
+    ],
+    "I25": [
+      "B1",
+      "B2",
+      "C3",
+      "D3"
+    ],
+    "I26": [
+      "B3",
+      "C1",
+      "D2"
+    ],
+    "I27": [
+      "B3",
+      "C2",
+      "D2"
+    ],
+    "T21": [
+      "B3",
+      "C2",
+      "D1"
+    ],
+    "T22": [
+      "B2",
+      "C1",
+      "D2"
+    ]
+  }
+}
