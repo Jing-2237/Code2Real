@@ -1,17 +1,32 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "coder": "GPT-6.2",
-  "style": "white-background-colored-lines-and-points",
+  "style": "first-round-white-sketch-then-current-pixel-aligned-marks",
+  "workflow": {
+    "zh": "每题各路径使用既定首轮检索。每轮必须交回一张干净写实照片后才发下一轮检索。只传递紧邻上一轮的实际照片，不传旧线层、旧指导图或旧代码。",
+    "en": "Begin each route with its fixed first retrieval for the case. Release the next retrieval only after receiving a clean photorealistic render for the current round. Carry forward only the immediately preceding actual photograph. Discard old layers, guides and code from subsequent inputs."
+  },
   "brief": {
-    "zh": "你是本轮唯一的草稿代码作者。只使用此题截至本轮收到的提示词、图像、图注、文本及已有实验代码，禁止上网或读取未发放的文件。返回单一可执行的 Python 源文件，使用 Pillow、NumPy 与标准库，运行后在文件旁保存 sketch.png。白色底纸，只画细线、曲线和点，允许彩色。不得以有色面填充、阴影块、密集排线涂面、贴图、文字或嵌图替代结构。遮挡处裁断后方线段，允许用纯白消隐。先确定视点与尺度，再将每个物体写成可独立替换的函数。用有意义的参数和少量中文注释说明控制点、连接和遮挡。按本轮证据和相机能分辨的尺度刻画细节，近处交代接缝、端部、厚度、支承，远处用较疏的线点保留节奏。不得提前添加后续对象。修订时只改变相关函数和参数，返回完整脚本。",
-    "en": "You are the sole sketch-code author for this round. Use only the case prompt, evidence delivered up to now and your own prior trial code. Do not access the network or undisclosed files. Return one runnable Python source file using Pillow, NumPy and the standard library. Write sketch.png next to it. Use only fine lines, curves and dots on white paper. Color is allowed for strokes and dots. No colored fills, solid shadows, dense hatching as fill, textures, text or pasted images. Clip hidden lines or erase them with white. Define the camera and scale, then give each object a replaceable function with clear parameters. Briefly document anchors, connections and occlusion. Draw joints, ends, thickness and supports only at scales visible from this viewpoint. Suggest distant repetitions with sparse lines or points. Do not pre-empt subsequent objects. When revising, change only relevant functions and parameters and return the complete script."
+    "zh": "只使用题意与本轮检索，不上网。返回一个可独立执行的 Python 源文件，在外部隔离环境运行后在脚本旁保存 sketch.png。使用 Pillow、NumPy 或标准库，在白底上用细彩线和点画当前构图。以可独立替换的物体函数、锚点和参数控制视点、接触、遮挡、尺度及可见细节。禁止有色填面、阴影块、密集排线、贴图、文字或嵌图。不要提前画入后续轮次的对象。",
+    "en": "Use only the task and this round’s retrieval, with no network access. Return one standalone Python file that writes sketch.png beside the script when run in an external isolated environment. Use Pillow, NumPy or the standard library to draw the current composition with fine colored lines and dots on white. Use replaceable object functions, anchors and parameters for viewpoint, contact, occlusion, scale and visible detail. Avoid colored fills, shadow blocks, dense hatching, textures, labels and pasted images. Do not pre-empt later objects."
+  },
+  "overlay_brief": {
+    "zh": "查看 previous.png（上一轮实际干净照片）与当轮资料，在原照片像素坐标上定位本轮新增结构。只返回一个简短可独立执行的 Python 源文件，在外部隔离环境运行后在脚本旁写出 UTF-8 marks.json。用可替换的函数与命名参数生成当轮少量彩色线点，不依赖旧代码，不复制旧线层、重描整张照片、画白底或改变底图。禁止联网。marks.json 顶层为非空列表，如 [{\"name\":\"edge\",\"type\":\"line\",\"points\":[[1,1],[4,3]],\"color\":\"#dc4938\",\"width\":1}]。每项恰含这五个字段。name 是非空白字符串，type 为 line 或 dot，points 为非空整数对列表（不接受布尔或浮点数），line 至少两个不同点，dot 在每个给定位置画点。原点在左上角，向右、向下为正，0≤x<W，0≤y<H。color 为六位十六进制 #RRGGBB。令 k=max(10,round(min(W,H)*0.021))，整数宽度满足 1≤width<k。所有笔迹合计须覆盖少于半幅像素，任意 k×k 区域不得全部填实，叠加后至少一个像素变化。运行器将本轮线点画在透明层并叠到原照片生成 guide.png。",
+    "en": "Inspect previous.png, the last actual clean photograph, and the current evidence. Locate only this round’s additions in the photograph’s native pixel coordinates. Return one short standalone Python source file that writes UTF-8 marks.json beside the script when run in an external isolated environment. Use replaceable functions and named parameters for a few new colored lines and dots. Do not rely on old code, copy previous marks, trace the whole photo, draw a white canvas, alter the base or access the network. marks.json is a nonempty top-level list, e.g. [{\"name\":\"edge\",\"type\":\"line\",\"points\":[[1,1],[4,3]],\"color\":\"#dc4938\",\"width\":1}]. Each item has exactly these five keys. name is a nonblank string. type is line or dot. points is a nonempty list of integer pairs (no booleans or floats). A line needs at least two distinct points. A dot mark places one dot at each listed position. The origin is top left, x increases rightward, y downward, 0≤x<W and 0≤y<H. color is six-digit hexadecimal #RRGGBB. For k=max(10,round(min(W,H)*0.021)), the integer width satisfies 1≤width<k. The combined marks must cover less than half the pixels, fully cover no k×k window and change at least one pixel when composited. The runner draws these marks on a transparent layer and composites it over the photo to make guide.png."
   },
   "conditions": {
-    "text": "仅初始提示词",
-    "images": "初始提示词与本题 B 首轮三张图，不附图注或文本",
-    "0": "逐轮检索，不调用代码模型",
-    "1": "GPT-6.2 只在第一轮写代码，之后固定首轮草稿",
-    "2": "GPT-6.2 每轮接续同一路径中上一轮的代码"
+    "text": "仅初始提示词，一次渲染",
+    "images": "初始提示词与本题 B 首轮三张图，不附图注或文本，一次渲染",
+    "0": "逐轮检索，每轮渲染，从不写代码",
+    "1": "仅首轮写代码，后续用上一张干净照片与当轮资料渲染",
+    "2": "首轮白底线点，后续在上一张干净照片上以独立代码标注本轮新增线点，每轮渲染"
+  },
+  "conditions_en": {
+    "text": "One render from the initial prompt only",
+    "images": "One render from the prompt and the three first-round B images, without captions or texts",
+    "0": "Retrieve and render every round, with no code",
+    "1": "Write code only in round one, then render from the last clean photo and current evidence",
+    "2": "Start with lines and dots on white. In later rounds use standalone code to place only new marks on the last clean photo. Render every round"
   },
   "budget_per_round": {"images": 3, "texts": 3},
   "weights": {"photo": 20, "physics": 30, "fidelity": 35, "prompt": 15}

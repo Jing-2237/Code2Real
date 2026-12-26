@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>祈年殿 · 从首稿到第二轮渲染 | Code2Real</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f5;color:#172e3d;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+a{color:#076f66;text-decoration-thickness:1px;text-underline-offset:4px}
+header{background:#142938;color:white}
+nav,main{width:min(1300px,94%);margin:auto}
+nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+nav{height:56px}nav a{color:#ceeee7}nav strong{font-size:18px}nav span{color:#8dd7c5}
+main{padding:24px 0 42px}
+h1,h2,p{margin:0}h1{font-size:clamp(22px,3vw,32px);letter-spacing:-.03em}h2{font-size:17px}
+p{margin:6px 0 12px}.sub{color:#4a6171;font-size:14px}
+button{color:inherit;font:inherit;cursor:pointer;border:1px solid #cedada;border-radius:8px;background:white;padding:8px 13px}
+button:hover{border-color:#108178}button[aria-pressed=true]{color:white;background:#0a6a62;border-color:#0a6a62}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:15px 0}
+.steps button{text-align:left;display:flex;gap:14px;align-items:center}
+.steps b{font:600 15px ui-monospace,monospace;opacity:.7}.steps span{font-weight:600}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px}
+article,aside{background:white;border-radius:12px;border:1px solid #dae3e3;overflow:hidden}
+article .row{padding:12px 16px}article p{padding:4px 18px 8px}
+.window{aspect-ratio:1.6;overflow:hidden;position:relative;background:white;border-block:1px solid #e1e8e9}
+.window img{position:absolute;width:100%;height:100%;object-fit:contain;display:block;transform-origin:center}
+.window.zoom img{transform:translate(-1.9%,-51%) scale(4.05)}
+.window.zoom img.first{transform:translate(0,-72%) scale(4.05)}
+.controls{display:flex;gap:5px}.controls button{padding:4px 10px;font-size:13px}
+aside{padding:17px 18px;align-self:start}aside p{font-size:14px}
+aside h2{margin:0 0 8px}
+hr{border:0;border-top:1px solid #dde5e6;margin:16px 0}
+.legend{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:14px}
+i{display:inline-block;width:22px;border-top:3px solid #E95044}
+i.blue{border-color:#37B9CF}i.dot{width:7px;height:7px;border:0;border-radius:100%;background:#A865D8;margin-inline:7px 8px}
+.files{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;margin-top:12px}
+.small{font-size:13px;color:#526674;margin-top:16px}
+@media(max-width:930px){.layout{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.steps button{font-size:14px;gap:7px;padding:8px}}
+@media(max-width:480px){.steps b{display:none}nav{font-size:12px}.steps{gap:5px}main{padding-top:12px}}
+</style>
+</head>
+<body>
+<header><nav><strong>Code<span>2</span>Real</strong><a href="../../index.html#Q03/B/2/round/zh/2">返回第 3 题 · B 路径</a></nav></header>
+<main>
+<div class="row"><h1>祈年殿，给正中石阶补两处平台</h1><span class="sub">Q03 · B2 条件 · 前两轮示范</span></div>
+<p class="sub">首轮先画出完整场景。收到第一张照片后，再查台阶与圆台的关系，沿实际渲染图补线。</p>
+<div class="steps" aria-label="查看四个阶段">
+<button data-stage="0"><b>01</b><span>首轮白底线稿</span></button>
+<button data-stage="1"><b>02</b><span>首轮渲染</span></button>
+<button data-stage="2"><b>03</b><span>在首轮照片上补线</span></button>
+<button data-stage="3"><b>04</b><span>第二轮渲染</span></button>
+</div>
+<div class="layout">
+<article>
+<div class="row"><h2 id="title"></h2><div class="controls"><button id="all">全景</button><button id="zoom">石阶局部</button><a id="full" target="_blank" rel="noopener">原图</a></div></div>
+<div id="window" class="window" aria-live="polite">
+<img class="first" src="../../reference/Q03/stages/B1.png" alt="首轮白底线稿">
+<img src="r1.png" alt="第一轮照片">
+<img src="guide.png" alt="在上一轮照片的阶道叠加四条短线与四个点">
+<img src="r2.png" alt="第二轮照片，三段台阶之间出现两处平台">
+</div>
+<p id="caption"></p>
+</article>
+<aside>
+<h2>第二轮查什么</h2>
+<p>首图里的正中石阶几乎连成一整段。对照<a href="../../cases/Q03/sandbox/images/I06.jpg" target="_blank">阶道仰视</a>与<a href="../../cases/Q03/sandbox/images/I12.jpg" target="_blank">三层圆台</a>，在阶道与两层台面相交的位置留出平阶。</p>
+<hr>
+<h2>在照片上怎样落笔</h2>
+<div class="legend"><i></i>平台近侧边缘</div>
+<div class="legend"><i class="blue"></i>平台远侧边缘</div>
+<div class="legend"><i class="dot"></i>石扶栏转平的位置</div>
+<p class="sub">GPT-6.2 用四条线和四个点标记了 1,420 个像素。其余 1,571,892 个像素与第一轮照片逐一相同。可以切换第 2 和第 3 幅核对。</p>
+<hr>
+<h2>下一轮继承什么</h2>
+<p>若继续第三轮，代码模型看到的是刚生成的第二轮照片和第三轮检索结果。程序已核验照片文件完全一致。辅助线层保留在实验记录中。</p>
+<div class="files"><a href="overlay.py">补线代码</a><a href="marks.json">像素坐标</a><a href="layer.png">透明层</a><a href="prompts.md">实际提示词</a></div>
+</aside>
+</div>
+<p class="small">这是合成示范。首稿取自编者样例，示范用内置 imagegen 完成两轮渲染，生图提示词另行解释了标记含义。重渲染可能改变标记以外的区域，本例可观察到天空、石栏和前景都有轻微变化。尚未运行第三、四轮，不计入正式盲测。</p>
+</main>
+<script>
+const byId=id=>document.getElementById(id);
+const photos=Array.from(document.querySelectorAll('.window img'));
+const tabs=Array.from(document.querySelectorAll('[data-stage]'));
+const titles=['确定整体构图','检查第一次渲染','只在石阶交接处补线','检查第二次渲染'];
+const notes=[
+'白底线稿给出三重檐、三层圆台和石阶的位置。这里使用编者示例，正式实验由 GPT-6.2 根据首轮资料现场编写。',
+'渲染图的尺寸和构图已经变化。第二轮以这张 1586 × 992 的照片为底图，按实际像素重新定位台阶。',
+'第二轮合成图直接送给生图模型。两组红青线之间各留一处平面，紫点标记石栏转折。这里保留了上一张照片的全部背景。',
+'辅助标记已经消失。阶道分成三段，两处浅色水平石面连接相邻梯段。与标记位置相比，下方平台略有下移。'];
+function select(n){
+ tabs.forEach((t,i)=>t.setAttribute('aria-pressed',String(i===n)));
+ photos.forEach((im,i)=>im.style.display=i===n?'block':'none');
+ byId('title').textContent=titles[n];
+ byId('caption').textContent=notes[n];
+ byId('full').href=photos[n].src;
+}
+function zoom(on){
+ byId('window').classList.toggle('zoom',on);
+ byId('zoom').setAttribute('aria-pressed',String(on));
+ byId('all').setAttribute('aria-pressed',String(!on));
+}
+tabs.forEach((b,n)=>b.onclick=()=>select(n));
+byId('zoom').onclick=()=>zoom(true);
+byId('all').onclick=()=>zoom(false);
+select(2);zoom(true);
+</script>
+</body>
+</html>

@@ -10,11 +10,14 @@
   "detail_checks": 43,
   "texts": 463,
   "checks": 363,
+  "planned_renders": 733,
+  "planned_draw": 120,
   "planned_coder_calls": 291,
   "rounds": 231,
+  "planned_overlay": 171,
   "routes": 60,
   "cases": 20,
   "conditions": 220,
-  "renders": 231,
+  "reference_geometry_checks": 231,
   "edited_sketches": 20
 }

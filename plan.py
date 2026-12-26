@@ -20,7 +20,9 @@ def schedule(lang="zh"):
                 yield dict(edition=edition, lang=lang, case=q, condition=condition, step=step,
                            images=[i["id"] for i in p["images"]], texts=[t["id"] for t in p["texts"]],
                            evidence_sha256=sha256(signature).hexdigest(), action=p["action"],
-                           coder=p.get("coder", {}).get("model"), final=p["final_round"])
+                           coder=p.get("coder", {}).get("model"), final=p["final_round"],
+                           previous_render_round=p["previous_render_round"],
+                           renderer_input=p["renderer_input"], render_required=p["render_required"])
 
 
 if __name__ == "__main__":

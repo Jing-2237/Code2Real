@@ -42,7 +42,7 @@ def render_check(box, stats):
             pixels = image.tobytes()
             check(pixels != prev, f"{q}/{s}{i} 相邻草稿相同")
             prev = pixels
-            stats["renders"] += 1
+            stats["reference_geometry_checks"] += 1
         check(prev == reference, q + s + " 末轮与目标构图不同")
     stats["edited_sketches"] += 1
 
@@ -134,15 +134,20 @@ def validate_case(meta, public, known, stats, temp):
                 p = packet(box, s + mode, r)
                 check(all(p[k] == v for k, v in data.items()), q + tag + mode)
                 check(p["final_round"] == (r == n), q + tag)
-                expected = (["none", "draw", "draw"] if r == 1 else ["none", "freeze", "revise"])
+                expected = (["none", "draw", "draw"] if r == 1 else ["continue", "continue", "overlay"])
                 check(p["action"] == expected[int(mode)], q + tag)
-                if p["action"] in ("draw", "revise"):
+                check(p["render_required"] and p["previous_render_round"] == (r-1 or None), q + tag)
+                check("reuse_sketch_from_round" not in p, q + tag)
+                if p["action"] in ("draw", "overlay"):
                     check(p["coder"]["model"] == "GPT-6.2", q + tag)
+                    check(p["renderer_input"] == "guide.png", q + tag)
+                    check(("previous.png" in p["coder"]["brief"]) == (r > 1), q + tag)
+                    stats["planned_" + p["action"]] += 1
                     stats["planned_coder_calls"] += 1
                 else:
                     check("coder" not in p, q + tag)
-                if p["action"] == "freeze":
-                    check(p["reuse_sketch_from_round"] == 1, q + tag)
+                    check(p["renderer_input"] == ("previous.png" if r > 1 else None), q + tag)
+                stats["planned_renders"] += 1
             dest = box.export(data, temp / q / tag)
             expected = {"input.json"} | {i["file"] for i in data["images"]}
             real = {p.relative_to(dest).as_posix() for p in dest.rglob("*") if p.is_file()}
@@ -156,6 +161,7 @@ def validate_case(meta, public, known, stats, temp):
             im.verify()
     stats["cases"] += 1
     stats["conditions"] += len(CONDITIONS)
+    stats["planned_renders"] += 2  # 两个单次基线
     return box
 
 
@@ -166,6 +172,7 @@ def main():
     args = parser.parse_args()
     sys.addaudithook(offline)
     manifest = read(ROOT / "manifest.json")
+    check(manifest["version"] == read(ROOT / "protocol.json")["version"] == "1.1", "协议版本不匹配")
     public = manifest["edition"] == "public"
     check([m["id"] for m in manifest["cases"]] == CASES, "题号不完整")
     check((ROOT / "index.html").read_text(encoding="utf-8") == page(), "请运行 build_review.py 同步页面")
@@ -178,6 +185,8 @@ def main():
                 render_check(box, stats)
     check(stats["rounds"] == 231 and stats["checks"] == 363, "总数不符")
     check(stats["planned_coder_calls"] == 291, "代码轮次数量不符")
+    check((stats["planned_renders"], stats["planned_draw"], stats["planned_overlay"]) ==
+          (733, 120, 171), "逐轮渲染或叠线次数不符")
     report = {"edition": manifest["edition"], "status": "passed", "network": "Python sockets blocked",
               "unique_image_files": len(seen), **stats}
     if args.report:

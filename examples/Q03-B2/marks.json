@@ -1,0 +1,90 @@
+[
+  {
+    "name": "upper_landing_front",
+    "type": "line",
+    "points": [
+      [
+        723,
+        602
+      ],
+      [
+        879,
+        602
+      ]
+    ],
+    "color": "#E95044",
+    "width": 2
+  },
+  {
+    "name": "upper_landing_back",
+    "type": "line",
+    "points": [
+      [
+        725,
+        597
+      ],
+      [
+        877,
+        597
+      ]
+    ],
+    "color": "#37B9CF",
+    "width": 2
+  },
+  {
+    "name": "lower_landing_front",
+    "type": "line",
+    "points": [
+      [
+        711,
+        647
+      ],
+      [
+        891,
+        647
+      ]
+    ],
+    "color": "#E95044",
+    "width": 2
+  },
+  {
+    "name": "lower_landing_back",
+    "type": "line",
+    "points": [
+      [
+        713,
+        640
+      ],
+      [
+        889,
+        640
+      ]
+    ],
+    "color": "#37B9CF",
+    "width": 2
+  },
+  {
+    "name": "landing_rail_junctions",
+    "type": "dot",
+    "points": [
+      [
+        718,
+        599
+      ],
+      [
+        883,
+        599
+      ],
+      [
+        704,
+        643
+      ],
+      [
+        897,
+        643
+      ]
+    ],
+    "color": "#A865D8",
+    "width": 5
+  }
+]

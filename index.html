@@ -268,7 +268,7 @@ function icon(name){
   return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[name]}"/></svg>`;
 }
 const strategies={B:'全局逐步细化',C:'逐层加入对象',D:'从主体向外展开'};
-const views={round:'逐轮检索',study:'画前参考',images:'全题图片',texts:'全部文本',draft:'草稿对比'};
+const views={round:'逐轮检索',study:'画前参考',images:'全题图片',texts:'全部文本',draft:'构图编辑'};
 const hash=location.hash.slice(1).split('/');
 let q=tasks.find(t=>t.id===hash[0])||tasks[0];
 let path=Object.hasOwn(strategies,hash[1])?hash[1]:'B';
@@ -276,6 +276,7 @@ let step=Math.min(q.rounds,Math.max(1,parseInt(hash[2],10)||1));
 let view=Object.hasOwn(views,hash[3])?hash[3]:'round';
 let lang=hash[4]==='en'?'en':'zh';
 let compare='pair',focusSet=[],active=0;
+let mode=['0','1','2'].includes(hash[5])?hash[5]:'2';
 const button = (key,val,label,on,cls='')=>`<button class="${cls}" data-${key}="${esc(val)}" aria-pressed="${on}">${label}</button>`;
 const link = (href,text,symbol='arrow')=>`<a class="name" href="${esc(href)}" target="_blank" rel="noopener">${icon(symbol)}${text}</a>`;
 const empty=msg=>`<p class="empty">${msg}</p>`;
@@ -287,7 +288,7 @@ const match=(term,values)=>values.join(' ').toLowerCase().includes(term.trim().t
 const selected=(list,ids)=>ids.map(id=>list.find(item=>item.id===id)).filter(Boolean);
 const box=$('lightbox');
 function remember(){
-  const mark=`#${q.id}/${path}/${step}/${view}/${lang}`;
+  const mark=`#${q.id}/${path}/${step}/${view}/${lang}/${mode}`;
   if(location.hash!==mark){
     try{history.replaceState(null,'',mark)}catch(_){/* 部分本地查看器禁用历史记录。 */}
   }
@@ -353,6 +354,21 @@ function facts(list){
 function subhead(symbol,title,data,unit){
   return `<div class="spread titleRow"><h2 class="name">${icon(symbol)}${title}</h2>${count(data,unit)}</div>`;
 }
+function processInfo(){
+  const first=step===1;
+  const draw=first&&mode!=='0',overlay=!first&&mode==='2';
+  const drawing={B:'核对已有对象的位置，补充可见构件、轮廓和接缝。',C:'在上一轮的场景里添加本轮新物体或空间层，按遮挡关系落笔。',D:'从已有局部的边界和接触点向外补画，保留已确定的尺度关系。'}[path];
+  const flow=[first?'本轮检索':`第 ${step-1} 轮渲染图 → 本轮检索`];
+  if(draw)flow.push('GPT-6.2 白底首稿');
+  if(overlay)flow.push('GPT-6.2 在前图上补线');
+  flow.push(`第 ${step} 轮写实渲染`);
+  const note=draw?'首轮用白底彩色线点安排构图。':first?'直接根据本轮图文渲染。':overlay?drawing+'按上一轮实际渲染图的像素坐标落笔，只把本轮标记叠上去。':'将上一轮渲染图和本轮图文直接交给生图模型，不再附加草稿。';
+  return `<div class="spread" style="margin:16px 0 10px;gap:8px">
+    <div class="options" aria-label="代码条件">${['每轮写代码','仅首轮写','全程无代码'].map((label,i)=>button('mode',String(2-i),label,mode===String(2-i))).join('')}</div>
+    ${link('examples/Q03-B2/index.html','查看祈年殿两轮渲染示范')}</div>
+    <section class="note" style="margin:8px 0 14px" aria-live="polite"><h3>${path}${mode} · ${flow.join(' → ')}</h3>${note}
+    ${step===q.rounds?'本轮输出为最终照片。':'本轮渲染完成后才开放下一轮检索。'}</section>`;
+}
 function result(){
   const round=q.strategies[path].find(row=>Number(row.round)===step)||q.strategies[path][step-1];
   const photos=selected(allPics(),round.images);
@@ -363,17 +379,26 @@ function result(){
     <div class="rounds" aria-label="选择轮次"><span class="muted">检索轮次</span>
       ${Array.from({length:q.rounds},(_,n)=>button('step',n+1,`第 ${n+1} 轮`,step===n+1)).join('')}
     </div>
+      ${processInfo()}
     <div class="brief" aria-live="polite">
       <div><h3>检索词</h3><p>${esc(round.query)}</p></div>
-      <div><h3>本轮目标</h3><p>${esc(round.goal)}</p></div>
+      <div><h3>本轮目标 · 编者可见</h3><p>${esc(round.goal)}</p></div>
     </div>
     ${subhead('photo','本轮图片',photos,'张')}${pictureGrid(photos,true)}
     ${subhead('note','本轮文本',texts,'条')}${facts(texts)}
-    <div class="spread titleRow"><h2>GPT-6.2 参考线稿 · ${path}${step}</h2>
+    ${stageInfo()}`;
+}
+function stageInfo(){
+  if(step>1){
+    const input=mode==='2'?'GPT-6.2 查看 previous.png 和本轮资料，输出补线代码。运行后将透明点线层合到原图，生图模型接收合成图 guide.png 和本轮资料。':'生图模型接收 previous.png 和本轮资料。';
+    return `<section class="note"><h3>实际底图来自本次实验的第 ${step-1} 轮</h3>${input} 完成后保存新的 render.png。这里仅预览检索计划，不预填任何模型输出。</section>`;
+  }
+  if(mode==='0')return '';
+  return `<div class="spread titleRow"><h2>首轮构图参考 · ${path} 路径</h2>
     ${link(reference()+'sketch.py','查看草稿源码','code')}</div>
     <a href="${reference()}stages/${path}${step}.png" target="_blank" rel="noopener">
       <img style="display:block;width:100%;height:min(62vh,590px);background:#fff;object-fit:contain;border:1px solid var(--rule);border-radius:12px"
-       src="${reference()}stages/${path}${step}.png" alt="当前轮次的白底线稿"></a>
+       src="${reference()}stages/${path}${step}.png" alt="第一轮白底线稿示例"></a>
     <p class="muted" style="margin-top:8px">编者用图。正式测试由 GPT-6.2 根据当轮实际输入编写代码，不发放这里的参考稿。</p>`;
 }
 function study(){
@@ -399,7 +424,7 @@ function drafts(){
                {id:'编辑后',src:reference()+'edit.png',caption:q.edit_probe}];
   focusSet=files;
   const pair=compare==='pair';
-  return `<section class="note probe"><h3>编辑测试</h3>${esc(q.edit_probe)}</section>
+  return `<section class="note probe"><h3>独立构图编辑测试 · 不属于逐轮生图输入</h3>${esc(q.edit_probe)}</section>
     <div class="spread titleRow">
      <div class="options">${button('compare','pair','并排查看',pair)}${button('compare','slide','拖动对比',!pair)}</div>
      ${link(reference()+'sketch.py','查看草稿源码','code')}
@@ -468,7 +493,7 @@ document.addEventListener('click',e=>{
   if(data.task)return choose(tasks.find(t=>t.id===data.task));
   if(data.shift)return choose(tasks[tasks.indexOf(q)+Number(data.shift)]);
   if(data.picture!==undefined)return enlarge(Number(data.picture));
-  const key=['view','path','step','lang','compare'].find(k=>data[k]!==undefined);
+  const key=['view','path','step','lang','compare','mode'].find(k=>data[k]!==undefined);
   if(!key)return;
   const val=data[key];
   if(key==='lang'){lang=val;heading();remember()}
@@ -477,6 +502,7 @@ document.addEventListener('click',e=>{
     if(key==='path')path=val;
     if(key==='step')step=Number(val);
     if(key==='compare')compare=val;
+    if(key==='mode')mode=val;
     content();
   }
   const next=document.querySelector(`button[data-${key}="${val}"]`);
