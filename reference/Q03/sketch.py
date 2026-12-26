@@ -20,9 +20,18 @@ def hall(p,side):
         base=[on_circle(cyl,foot,a,6) for a in angles]
         p.poly(rim+base[::-1],paper,red,1.8)
         if p.detail>=2:
-            posts=np.linspace(-1.54,1.54,13)
+            bay_angle=pi/12
+            posts=(np.arange(12)-5.5)*bay_angle
             for a,b in zip(posts,posts[1:]):
                 u,v=a+.17*(b-a),b-.17*(b-a)
+                if j==0 and a<0<b:
+                    # 明间单独做门，两层门框都落在正中两根柱的内侧。
+                    x1,z1=on_circle(cyl,y,a)
+                    x2,_=on_circle(cyl,y,b)
+                    p.box(x1+3,z1+18,x2-3,foot+6,paper,red,1.6)
+                    p.box(x1+6,z1+22,x2-6,foot+6,paper,mid,1.3)
+                    p.line([(x1+8,foot+3),(x2-8,foot+3)],gold,1.2)
+                    continue
                 def panel(t,h):
                     return mix(on_circle(cyl,y,t),on_circle(cyl,foot,t,6),h)
                 p.poly([panel(u,.34),panel(v,.34),panel(v,.92),panel(u,.92)],paper,red,1.2)
@@ -30,13 +39,6 @@ def hall(p,side):
                     for t in np.linspace(u,v,5)[1:-1]:
                         p.line([panel(t,.38),panel(t,.71)],mid,1.2)
                     p.line([panel(u,.71),panel(v,.71)],mid,1.2)
-            if j==0:
-                # 明间门洞稍进深，内外两层木框对准正中石阶。
-                x1,z1=on_circle(cyl,y,-.133)
-                x2,_=on_circle(cyl,y,.133)
-                p.box(x1,z1+18,x2,foot+6,paper,red,1.6)
-                p.box(x1+3,z1+22,x2-3,foot+6,paper,mid,1.3)
-                p.line([(x1+5,foot+3),(x2-4,foot+3)],gold,1.2)
             for a in posts:
                 x,z=on_circle(cyl,y,a)
                 p.path([(x,z),on_circle(cyl,foot,a,6)],4.4,paper,red,1.3)

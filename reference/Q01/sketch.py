@@ -149,6 +149,14 @@ def draw(edit=False,strategy=None,round_no=None):
         for i in faces:
             gallery(p,j,i,top,bottom)
         if j or p.detail>1:
+            if p.detail>=2:
+                # 角梁从边柱的柱头挑向翼角，梁头嵌进起翘的檐口。
+                rim=edge(y,r)
+                for face,corner in ((0,0),(3,4)):
+                    if face in faces:
+                        x,z=top[corner]
+                        tip_x,tip_z=rim[corner]
+                        p.path([(x,z+7),(tip_x,tip_z-7)],4.6,paper,mid,1.3)
             for i in faces:
                 roof(p,j,i)
     if p.on(3,3):
