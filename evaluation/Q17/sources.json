@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Globetrotter19",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Festival_des_Handwerks,_Koreanische_Papierherstellung,_2024_Budapest.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Festival_des_Handwerks%2C_Koreanische_Papierherstellung%2C_2024_Budapest.jpg/960px-Festival_des_Handwerks%2C_Koreanische_Papierherstellung%2C_2024_Budapest.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "Thomas Schoch",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paper_making_Burma_3.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Paper_making_Burma_3.jpg/960px-Paper_making_Burma_3.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "Hdekroon at Dutch Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Papierschepper1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Papierschepper1.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    }
+  ]
+}

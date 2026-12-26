@@ -1,0 +1,11 @@
+{
+  "id": "Q17",
+  "category": "古籍与手稿复原",
+  "title": "《天工开物》竹帘刚刚离水",
+  "location": "明代 · 竹纸作坊",
+  "rounds": 4,
+  "prompt": {
+    "zh": "请把《天工开物·杀青》里“荡料入帘”的一刻复原成一张近距离工作照。从抄纸槽前角稍高处望过去，匠人站在槽对面，双手端起竹帘。湿竹浆刚铺开，四边的水正往槽里淋，帘还没有翻过去。让前沿的滴水、双手和帘面都看得清，背景只留一点作坊的侧光。",
+    "en": "Reconstruct the bamboo papermaking step illustrated in Tiangong Kaiwu as a close documentary photograph. Look slightly down from the front corner of the vat towards the worker on the far side. Both hands have just lifted the bamboo screen. Wet fibres spread across it as water drains from the edges back into the vat, before the screen is turned over. Keep the dripping edge, hands and screen clear in soft workshop side light."
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "Leonardo battipalo IGB-40 viste modello",
+    "goal": "定底架、导架、锤、桩、卷扬轮与绳路全貌",
+    "images": [
+      "I01",
+      "I02",
+      "I03"
+    ],
+    "texts": [
+      "T01",
+      "T03",
+      "T04"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "Battipalo montanti guide anello palo",
+    "goal": "分清双导轨间距、桩环和锤桩中轴",
+    "images": [
+      "I02",
+      "I19",
+      "I13"
+    ],
+    "texts": [
+      "T05",
+      "T07",
+      "T08"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "argano ruota dentata fune carrucola",
+    "goal": "沿绳从卷筒追到顶轮再下行至锤夹",
+    "images": [
+      "I04",
+      "I14",
+      "I15"
+    ],
+    "texts": [
+      "T24",
+      "T12",
+      "T18"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "battipalo molletta sgancio maglio",
+    "goal": "核实夹具仍在闭合、绳索受力，辨出金属边",
+    "images": [
+      "I02",
+      "I03",
+      "I11"
+    ],
+    "texts": [
+      "T23",
+      "T15",
+      "T22"
+    ]
+  }
+]

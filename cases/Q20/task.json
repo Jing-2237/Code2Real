@@ -1,0 +1,11 @@
+{
+  "id": "Q20",
+  "category": "古籍与手稿复原",
+  "title": "达·芬奇手稿，重锤尚未脱扣",
+  "location": "意大利 · 米兰",
+  "rounds": 4,
+  "prompt": {
+    "zh": "请为博物馆拍一张达·芬奇《大西洋古抄本》打桩机复原模型的竖幅藏品照，以米兰馆藏 IGB-40 的结构为准。从能看清侧下方卷扬轮的一侧斜拍，完整收入木底架和顶部绳轮。把重锤停在接近顶端、夹具仍咬合的一刻，锤下能看见与它同轴的木桩。浅灰背景，柔和侧光，保留木纹和金属磨痕。",
+    "en": "Make a vertical museum photograph of the pile-driver model based on Leonardo’s Codex Atlanticus, following Milan’s IGB-40 reconstruction. Use a three-quarter view from the side showing the lower winch. Include the wooden base and top pulley. Position the hammer near the top with the gripper still engaged and the wooden pile aligned beneath it. Use a light grey backdrop and soft side light to reveal wood grain and worn metal."
+  }
+}

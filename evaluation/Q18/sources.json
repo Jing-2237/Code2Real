@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Arquus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Reispflanzer.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Reispflanzer.jpg/960px-Reispflanzer.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "Karthik Kondri",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Planting_the_paddy.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Planting_the_paddy.jpg/960px-Planting_the_paddy.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "Photographic Heritage",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Circa_1880_Transplanting_Rice_(hand-colored_albumen_print,_Japan).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Circa_1880_Transplanting_Rice_%28hand-colored_albumen_print%2C_Japan%29.jpg/960px-Circa_1880_Transplanting_Rice_%28hand-colored_albumen_print%2C_Japan%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    }
+  ]
+}

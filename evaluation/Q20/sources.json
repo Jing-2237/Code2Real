@@ -1,0 +1,43 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "Auckland Museum",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Block,_pulley_(AM_1965.78.348-1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Block%2C_pulley_%28AM_1965.78.348-1%29.jpg/960px-Block%2C_pulley_%28AM_1965.78.348-1%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "タクナワン",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:Model_of_a_traditional_Japanese_pile_driver.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Model_of_a_traditional_Japanese_pile_driver.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "EgorovaSvetlana",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ropes_Mayflower_II_ship_1956.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ropes_Mayflower_II_ship_1956.jpg/960px-Ropes_Mayflower_II_ship_1956.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    }
+  ],
+  "further_reading": {
+    "S2": {
+      "label": "《大西洋古抄本》手稿图版",
+      "url": "https://mixwell.art/leonardo/manuscripts/atlanticus/785r/"
+    }
+  }
+}

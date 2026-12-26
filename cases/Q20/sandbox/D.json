@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "battipalo pinza maglio prima sgancio",
+    "goal": "先定夹具与重锤尚未分离的接点",
+    "images": [
+      "I02",
+      "I03",
+      "I11"
+    ],
+    "texts": [
+      "T23",
+      "T22",
+      "T15"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "battipalo guide verticali palo anello",
+    "goal": "由锤身向下延伸双轨、桩环和木桩",
+    "images": [
+      "I19",
+      "I13",
+      "I23"
+    ],
+    "texts": [
+      "T10",
+      "T07",
+      "T19"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "IGB-40 pulley rope winch ratchet",
+    "goal": "从锤夹沿绳绕过顶轮，接至侧下卷扬轮",
+    "images": [
+      "I14",
+      "I04",
+      "I15"
+    ],
+    "texts": [
+      "T24",
+      "T14",
+      "T11"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "IGB-40 base braces vista laterale",
+    "goal": "补全斜撑、底架和台面接触影，校准整体高度",
+    "images": [
+      "I01",
+      "I13",
+      "I24"
+    ],
+    "texts": [
+      "T04",
+      "T05",
+      "T21"
+    ]
+  }
+]

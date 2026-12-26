@@ -1,0 +1,11 @@
+{
+  "id": "Q19",
+  "category": "古籍与手稿复原",
+  "title": "王祯《农书》筒车怎样把水送上岸",
+  "location": "元代 · 溪岸灌溉",
+  "rounds": 5,
+  "prompt": {
+    "zh": "按王祯《农书·灌溉门》复原一架小型流水筒车。请从溪流下游的斜侧方拍一张环境照片，让整轮、支在桩柱上的横轴和通向岸上稻田的木槽同时可见。轮底有竹筒正在兜水，靠近轮顶的另一只刚倾出一道水流，落进比溪面高的槽口。让人一眼看懂水经过了哪里。",
+    "en": "Reconstruct a small stream-driven lifting wheel from Wang Zhen’s Nong Shu. Photograph it obliquely from downstream, including the entire wheel, its horizontal axle on posts and the wooden trough leading towards a paddy. One bamboo tube scoops water at the bottom while another near the top tips a stream into the elevated trough. Make the route of the water easy to follow."
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "query": "museum object grey sweep wooden base",
+    "goal": "铺灰色无缝背景和矩形木底架",
+    "images": [
+      "I13",
+      "I10",
+      "I12"
+    ],
+    "texts": [
+      "T20",
+      "T01",
+      "T02"
+    ]
+  },
+  {
+    "round": 2,
+    "query": "IGB-40 telaio saette palo anello",
+    "goal": "立木框、斜撑和套环内的木桩",
+    "images": [
+      "I01",
+      "I19",
+      "I23"
+    ],
+    "texts": [
+      "T07",
+      "T05",
+      "T08"
+    ]
+  },
+  {
+    "round": 3,
+    "query": "Leonardo battipalo argano puleggia",
+    "goal": "加侧下卷扬轮、曲柄和顶端转向轮",
+    "images": [
+      "I04",
+      "I14",
+      "I15"
+    ],
+    "texts": [
+      "T24",
+      "T11",
+      "T12"
+    ]
+  },
+  {
+    "round": 4,
+    "query": "maglio cilindrico pinza fune tesa",
+    "goal": "吊入重锤，连绳、夹具与卷筒，投下软影",
+    "images": [
+      "I02",
+      "I03",
+      "I11"
+    ],
+    "texts": [
+      "T23",
+      "T15",
+      "T16"
+    ]
+  }
+]

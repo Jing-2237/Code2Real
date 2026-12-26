@@ -1,0 +1,11 @@
+{
+  "id": "Q18",
+  "category": "古籍与手稿复原",
+  "title": "《御制耕织图》秧把还在空中",
+  "location": "清代 · 江南水田",
+  "rounds": 4,
+  "prompt": {
+    "zh": "依据焦秉贞《御制耕织图》里的《插秧》，从江南一块浅水田的田埂高度，拍下三个人配合的瞬间。右边岸上的人刚抛出一捆秧苗，田中一人伸手准备接，近处另一人仍弯腰把一小撮秧根按进泥里。让秧把悬在两人之间，已经插好的几行秧苗把视线引向后方的小桥和树。",
+    "en": "Reconstruct Transplanting Rice from Jiao Bingzhen’s imperial farming series as a photograph from field-bank height in Jiangnan. A worker on the right bank has just tossed a bundle of seedlings. Another reaches for it in the paddy while a third, closer to the lens, bends to press a small tuft into the mud. Freeze the bundle in flight between the first two workers. Planted rows lead towards a small bridge and trees beyond."
+  }
+}

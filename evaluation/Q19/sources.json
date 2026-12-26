@@ -1,0 +1,43 @@
+{
+  "images": [
+    {
+      "id": "H01",
+      "author": "摄影者未署名 / USC Digital Library, International Mission Photography Archive",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Water_wheel_irrigating_a_field,_China,_ca.1917-1923_(IMP-YDS-RG224-OV1-0000-0048).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Water_wheel_irrigating_a_field%2C_China%2C_ca.1917-1923_%28IMP-YDS-RG224-OV1-0000-0048%29.jpg/960px-Water_wheel_irrigating_a_field%2C_China%2C_ca.1917-1923_%28IMP-YDS-RG224-OV1-0000-0048%29.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H02",
+      "author": "Unknown author / Collectie Wereldmuseum (v/h Tropenmuseum), part of the National Museum of World Cultures",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Kintjir_of_waterschepwiel_in_Djambi_Sumatra_TMnr_10007886.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/COLLECTIE_TROPENMUSEUM_Kintjir_of_waterschepwiel_in_Djambi_Sumatra_TMnr_10007886.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "H03",
+      "author": "STA3816",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Asakura_Two_Water_wheels.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Asakura_Two_Water_wheels.jpg/960px-Asakura_Two_Water_wheels.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    }
+  ],
+  "further_reading": {
+    "S2": {
+      "label": "台大期刊 · 第 271 页图版",
+      "url": "https://ejournal.press.ntu.edu.tw/index.php?act=Article%2Fpdf%2F9759%2Fdownload#page=27"
+    }
+  }
+}

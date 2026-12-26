@@ -1,0 +1,600 @@
+{
+  "images": [
+    {
+      "id": "I01",
+      "author": "Uccelli Arturo (progettista) / Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Battipalo_-_Museo_scienza_tecnologia_Milano_00040_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Battipalo_-_Museo_scienza_tecnologia_Milano_00040_01.jpg/960px-Battipalo_-_Museo_scienza_tecnologia_Milano_00040_01.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I02",
+      "author": "Uccelli Arturo (progettista) / Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Battipalo_-_Museo_scienza_tecnologia_Milano_00040_02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Battipalo_-_Museo_scienza_tecnologia_Milano_00040_02.jpg/960px-Battipalo_-_Museo_scienza_tecnologia_Milano_00040_02.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I03",
+      "author": "Leonardo da Vinci / Biblioteca Ambrosiana, Milan (via Mixwell)",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://mixwell.art/leonardo/manuscripts/atlanticus/785r/",
+      "url": "https://mixwell.art/leonardo/manuscripts/atlanticus/p/785r.webp",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I04",
+      "author": "De Rizzardi Alcide (progettista), Siriati Alessandro (costruttore) / Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gru_girevole_-_Museo_scienza_tecnologia_Milano_00039_03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Gru_girevole_-_Museo_scienza_tecnologia_Milano_00039_03.jpg/960px-Gru_girevole_-_Museo_scienza_tecnologia_Milano_00039_03.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I05",
+      "author": "De Rizzardi Alcide (progettista), Siriati Alessandro (costruttore) / Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gru_girevole_-_Museo_scienza_tecnologia_Milano_00039_04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gru_girevole_-_Museo_scienza_tecnologia_Milano_00039_04.jpg/960px-Gru_girevole_-_Museo_scienza_tecnologia_Milano_00039_04.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I06",
+      "author": "De Rizzardi Alcide (progettista), Siriati Alessandro (costruttore) / Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gru_girevole_-_Museo_scienza_tecnologia_Milano_00039_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Gru_girevole_-_Museo_scienza_tecnologia_Milano_00039_01.jpg/960px-Gru_girevole_-_Museo_scienza_tecnologia_Milano_00039_01.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I07",
+      "author": "Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gru_a_doppio_braccio_-_Museo_scienza_tecnologia_Milano_00409_03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Gru_a_doppio_braccio_-_Museo_scienza_tecnologia_Milano_00409_03.jpg/960px-Gru_a_doppio_braccio_-_Museo_scienza_tecnologia_Milano_00409_03.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I08",
+      "author": "Siriati Alessandro (costruttore) / Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gru_con_contrappeso_a_cassa_-_Museo_scienza_tecnologia_Milano_09093_04.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Gru_con_contrappeso_a_cassa_-_Museo_scienza_tecnologia_Milano_09093_04.jpg/960px-Gru_con_contrappeso_a_cassa_-_Museo_scienza_tecnologia_Milano_09093_04.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I09",
+      "author": "Siriati Alessandro (costruttore) / Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gru_con_contrappeso_a_cassa_-_Museo_scienza_tecnologia_Milano_09093_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Gru_con_contrappeso_a_cassa_-_Museo_scienza_tecnologia_Milano_09093_01.jpg/960px-Gru_con_contrappeso_a_cassa_-_Museo_scienza_tecnologia_Milano_09093_01.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I10",
+      "author": "Soldatini Alberto Mario (progettista), Somenzi Vittorio (progettista) / Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Argano_trasformatore_di_movimento_-_Museo_scienza_tecnologia_Milano_00032_03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Argano_trasformatore_di_movimento_-_Museo_scienza_tecnologia_Milano_00032_03.jpg/960px-Argano_trasformatore_di_movimento_-_Museo_scienza_tecnologia_Milano_00032_03.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I11",
+      "author": "Soldatini Alberto Mario (progettista), Somenzi Vittorio (progettista) / Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Argano_trasformatore_di_movimento_-_Museo_scienza_tecnologia_Milano_00032_02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Argano_trasformatore_di_movimento_-_Museo_scienza_tecnologia_Milano_00032_02.jpg/960px-Argano_trasformatore_di_movimento_-_Museo_scienza_tecnologia_Milano_00032_02.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I12",
+      "author": "Argan Giovenale (progettista) / Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Argano_per_sollevare_le_artiglierie_-_Museo_scienza_tecnologia_Milano_00395_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Argano_per_sollevare_le_artiglierie_-_Museo_scienza_tecnologia_Milano_00395_01.jpg/960px-Argano_per_sollevare_le_artiglierie_-_Museo_scienza_tecnologia_Milano_00395_01.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I13",
+      "author": "Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Argano_per_innalzare_le_colonne_-_Museo_scienza_tecnologia_Milano_00394_01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Argano_per_innalzare_le_colonne_-_Museo_scienza_tecnologia_Milano_00394_01.jpg/960px-Argano_per_innalzare_le_colonne_-_Museo_scienza_tecnologia_Milano_00394_01.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I14",
+      "author": "Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paranco_e_argano_-_Museo_scienza_tecnologia_Milano_02462.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Paranco_e_argano_-_Museo_scienza_tecnologia_Milano_02462.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I15",
+      "author": "Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Paranco_e_argano_-_Museo_scienza_tecnologia_Milano_02462_01.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Paranco_e_argano_-_Museo_scienza_tecnologia_Milano_02462_01.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I16",
+      "author": "Wolters van der Weij, A.C.S. (Fotograaf) / Rijksdienst voor het Cultureel Erfgoed",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Windas_-_Vaassen_-_20498889_-_RCE.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Windas_-_Vaassen_-_20498889_-_RCE.jpg/960px-Windas_-_Vaassen_-_20498889_-_RCE.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I17",
+      "author": "Wolters van der Weij, A.C.S. (Fotograaf) / Rijksdienst voor het Cultureel Erfgoed",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Windas_-_Vaassen_-_20498892_-_RCE.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Windas_-_Vaassen_-_20498892_-_RCE.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I18",
+      "author": "Robert Breitinger",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_Honegger_Schlagwerk_mit_Leiter_-_991029716749705501.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Zentralbibliothek_Z%C3%BCrich_-_Honegger_Schlagwerk_mit_Leiter_-_991029716749705501.jpg/960px-Zentralbibliothek_Z%C3%BCrich_-_Honegger_Schlagwerk_mit_Leiter_-_991029716749705501.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I19",
+      "author": "Robert Breitinger",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_Handramme_-_991041184529705501.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Zentralbibliothek_Z%C3%BCrich_-_Handramme_-_991041184529705501.jpg/960px-Zentralbibliothek_Z%C3%BCrich_-_Handramme_-_991041184529705501.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I20",
+      "author": "Robert Breitinger",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_Schlagwerk_gross_-_991037674439705501.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Zentralbibliothek_Z%C3%BCrich_-_Schlagwerk_gross_-_991037674439705501.jpg/960px-Zentralbibliothek_Z%C3%BCrich_-_Schlagwerk_gross_-_991037674439705501.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I21",
+      "author": "Leonardo da Vinci / Biblioteca Ambrosiana, Milan, Codex Atlanticus f.1083v",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Leonardo_da_vinci,_argano_a_tre_velocit%C3%A0_di_Brunelleschi,_1480_circa,_biblioteca_ambrosiana,_CA,_c._1083_v.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Leonardo_da_vinci%2C_argano_a_tre_velocit%C3%A0_di_Brunelleschi%2C_1480_circa%2C_biblioteca_ambrosiana%2C_CA%2C_c._1083_v.jpg/960px-Leonardo_da_vinci%2C_argano_a_tre_velocit%C3%A0_di_Brunelleschi%2C_1480_circa%2C_biblioteca_ambrosiana%2C_CA%2C_c._1083_v.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I22",
+      "author": "Siriati Alessandro (costruttore) / Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gru_con_contrappeso_a_cassa_-_Museo_scienza_tecnologia_Milano_09093_03.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Gru_con_contrappeso_a_cassa_-_Museo_scienza_tecnologia_Milano_09093_03.jpg/960px-Gru_con_contrappeso_a_cassa_-_Museo_scienza_tecnologia_Milano_09093_03.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I23",
+      "author": "Robert Breitinger",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_Schlagwerk_mit_2_Bauf%C3%BChrern_-_991017106379705501.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Zentralbibliothek_Z%C3%BCrich_-_Schlagwerk_mit_2_Bauf%C3%BChrern_-_991017106379705501.jpg/960px-Zentralbibliothek_Z%C3%BCrich_-_Schlagwerk_mit_2_Bauf%C3%BChrern_-_991017106379705501.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    },
+    {
+      "id": "I24",
+      "author": "Robert Breitinger",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_Ramme_b._Dampfschiffsteg_-_991144790729705501.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Zentralbibliothek_Z%C3%BCrich_-_Ramme_b._Dampfschiffsteg_-_991144790729705501.jpg/960px-Zentralbibliothek_Z%C3%BCrich_-_Ramme_b._Dampfschiffsteg_-_991144790729705501.jpg",
+      "date": "",
+      "original": "",
+      "scope": "public"
+    }
+  ],
+  "documents": {
+    "S1": {
+      "label": "米兰国家科技博物馆 · IGB-40",
+      "url": "https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-008371/battipalo"
+    }
+  },
+  "legend": {
+    "G": "几何、物理或视觉推断",
+    "P": "题设条件",
+    "V": "图像观察，含编者审核时查阅的旁证，部分原图未收进公开版"
+  },
+  "texts": {
+    "T01": "S1",
+    "T02": "S1",
+    "T03": "S1",
+    "T04": "V",
+    "T05": "V",
+    "T06": "V",
+    "T07": "S1",
+    "T08": "V",
+    "T09": "V",
+    "T10": "G",
+    "T11": "S1",
+    "T12": "V",
+    "T13": "V",
+    "T14": "G",
+    "T15": "S1",
+    "T16": "S1",
+    "T17": "P",
+    "T18": "G",
+    "T19": "G",
+    "T20": "G",
+    "T21": "G",
+    "T22": "V",
+    "T23": "V",
+    "T24": "V"
+  },
+  "detail_evidence": {
+    "T23": [
+      "I02"
+    ],
+    "T24": [
+      "I01",
+      "I04",
+      "I11"
+    ]
+  },
+  "round_candidates": {
+    "T01": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T02": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T03": [
+      "B1",
+      "C2",
+      "D2"
+    ],
+    "T04": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T05": [
+      "B2",
+      "C2",
+      "D4"
+    ],
+    "T06": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T07": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T08": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T09": [
+      "B2",
+      "B4",
+      "C4",
+      "D1"
+    ],
+    "T10": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T11": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "T12": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "T13": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "T14": [
+      "B3",
+      "C3",
+      "C4",
+      "D3"
+    ],
+    "T15": [
+      "B4",
+      "C4",
+      "D1"
+    ],
+    "T16": [
+      "B4",
+      "C4",
+      "D1"
+    ],
+    "T17": [
+      "B4",
+      "C4",
+      "D1"
+    ],
+    "T18": [
+      "B3",
+      "B4",
+      "C4",
+      "D3"
+    ],
+    "T19": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "T20": [
+      "B1",
+      "C1",
+      "D4"
+    ],
+    "T21": [
+      "B4",
+      "C1",
+      "D4"
+    ],
+    "T22": [
+      "B4",
+      "C4",
+      "D1"
+    ],
+    "I01": [
+      "B1",
+      "B2",
+      "B3",
+      "C2",
+      "C3",
+      "D3",
+      "D4"
+    ],
+    "I02": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "C2",
+      "C4",
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "I03": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "C4",
+      "D1",
+      "D2"
+    ],
+    "I04": [
+      "B3",
+      "B4",
+      "C3",
+      "C4",
+      "D1",
+      "D3",
+      "D4"
+    ],
+    "I05": [
+      "B3",
+      "C3",
+      "C4",
+      "D3"
+    ],
+    "I06": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I07": [
+      "B2",
+      "B3",
+      "C1",
+      "C3",
+      "C4",
+      "D3",
+      "D4"
+    ],
+    "I08": [
+      "B3",
+      "C3",
+      "C4",
+      "D3"
+    ],
+    "I09": [
+      "B3",
+      "C4",
+      "D3",
+      "D4"
+    ],
+    "I10": [
+      "B3",
+      "C1",
+      "C3",
+      "C4",
+      "D3",
+      "D4"
+    ],
+    "I11": [
+      "B3",
+      "B4",
+      "C3",
+      "C4",
+      "D1"
+    ],
+    "I12": [
+      "B3",
+      "C1",
+      "C3",
+      "D3",
+      "D4"
+    ],
+    "I13": [
+      "B2",
+      "C1",
+      "C2",
+      "D2",
+      "D4"
+    ],
+    "I14": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I15": [
+      "B3",
+      "C3",
+      "D3",
+      "D4"
+    ],
+    "I16": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I17": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I18": [
+      "B2",
+      "C2",
+      "D2",
+      "D4"
+    ],
+    "I19": [
+      "B2",
+      "C2",
+      "D2",
+      "D4"
+    ],
+    "I20": [
+      "B2",
+      "C2",
+      "D2"
+    ],
+    "I21": [
+      "B3",
+      "C3",
+      "D3"
+    ],
+    "I22": [
+      "B3",
+      "C3",
+      "C4",
+      "D3"
+    ],
+    "I23": [
+      "B2",
+      "C2",
+      "D2",
+      "D4"
+    ],
+    "I24": [
+      "B2",
+      "C2",
+      "D2",
+      "D4"
+    ],
+    "T23": [
+      "B4",
+      "C4",
+      "D1"
+    ],
+    "T24": [
+      "B3",
+      "C3",
+      "D3"
+    ]
+  }
+}
