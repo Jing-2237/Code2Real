@@ -6,7 +6,7 @@
 
 ## Q03 · text · 祈年殿，1911 年前后的冬晨
 
-[题卡](../../docs/cases/Q03.md) · [同条件的全量记录](cases/Q03.md#text-r1)
+[在线逐轮看图](https://jing-2237.github.io/Code2Real/#q=Q03&arm=text&r=1&view=flow&set=pilot) · [题卡](../../docs/cases/Q03.md) · [同条件的全量记录](cases/Q03.md#text-r1)
 
 | 条件和轮次 | 输入材料 | 合成照片 | 来件观察 |
 |---|---|---|---|
@@ -14,7 +14,7 @@
 
 ## Q03 · images · 祈年殿，1911 年前后的冬晨
 
-[题卡](../../docs/cases/Q03.md) · [同条件的全量记录](cases/Q03.md#images-r1)
+[在线逐轮看图](https://jing-2237.github.io/Code2Real/#q=Q03&arm=images&r=1&view=flow&set=pilot) · [题卡](../../docs/cases/Q03.md) · [同条件的全量记录](cases/Q03.md#images-r1)
 
 | 条件和轮次 | 输入材料 | 合成照片 | 来件观察 |
 |---|---|---|---|
@@ -22,7 +22,7 @@
 
 ## Q03 · B0 · 祈年殿，1911 年前后的冬晨
 
-[题卡](../../docs/cases/Q03.md) · [同条件的全量记录](cases/Q03.md#b0-r1)
+[在线逐轮看图](https://jing-2237.github.io/Code2Real/#q=Q03&arm=B0&r=1&view=flow&set=pilot) · [题卡](../../docs/cases/Q03.md) · [同条件的全量记录](cases/Q03.md#b0-r1)
 
 | 条件和轮次 | 输入材料 | 合成照片 | 来件观察 |
 |---|---|---|---|
@@ -33,7 +33,7 @@
 
 ## Q03 · B1 · 祈年殿，1911 年前后的冬晨
 
-[题卡](../../docs/cases/Q03.md) · [同条件的全量记录](cases/Q03.md#b1-r1)
+[在线逐轮看图](https://jing-2237.github.io/Code2Real/#q=Q03&arm=B1&r=1&view=flow&set=pilot) · [题卡](../../docs/cases/Q03.md) · [同条件的全量记录](cases/Q03.md#b1-r1)
 
 | 条件和轮次 | 输入材料 | 合成照片 | 来件观察 |
 |---|---|---|---|
@@ -44,7 +44,7 @@
 
 ## Q03 · B2 · 祈年殿，1911 年前后的冬晨
 
-[题卡](../../docs/cases/Q03.md) · [同条件的全量记录](cases/Q03.md#b2-r1)
+[在线逐轮看图](https://jing-2237.github.io/Code2Real/#q=Q03&arm=B2&r=1&view=flow&set=pilot) · [题卡](../../docs/cases/Q03.md) · [同条件的全量记录](cases/Q03.md#b2-r1)
 
 | 条件和轮次 | 输入材料 | 合成照片 | 来件观察 |
 |---|---|---|---|
@@ -55,7 +55,7 @@
 
 ## Q01 · C0 · 应县木塔，数檐不数层
 
-[题卡](../../docs/cases/Q01.md) · [同条件的全量记录](cases/Q01.md#c0-r1)
+[在线逐轮看图](https://jing-2237.github.io/Code2Real/#q=Q01&arm=C0&r=1&view=flow&set=pilot) · [题卡](../../docs/cases/Q01.md) · [同条件的全量记录](cases/Q01.md#c0-r1)
 
 | 条件和轮次 | 输入材料 | 合成照片 | 来件观察 |
 |---|---|---|---|
@@ -66,7 +66,7 @@
 
 ## Q01 · C2 · 应县木塔，数檐不数层
 
-[题卡](../../docs/cases/Q01.md) · [同条件的全量记录](cases/Q01.md#c2-r1)
+[在线逐轮看图](https://jing-2237.github.io/Code2Real/#q=Q01&arm=C2&r=1&view=flow&set=pilot) · [题卡](../../docs/cases/Q01.md) · [同条件的全量记录](cases/Q01.md#c2-r1)
 
 | 条件和轮次 | 输入材料 | 合成照片 | 来件观察 |
 |---|---|---|---|
@@ -77,7 +77,7 @@
 
 ## Q19 · D2 · 王祯《农书》筒车怎样把水送上岸
 
-[题卡](../../docs/cases/Q19.md) · [同条件的全量记录](cases/Q19.md#d2-r1)
+[在线逐轮看图](https://jing-2237.github.io/Code2Real/#q=Q19&arm=D2&r=1&view=flow&set=pilot) · [题卡](../../docs/cases/Q19.md) · [同条件的全量记录](cases/Q19.md#d2-r1)
 
 | 条件和轮次 | 输入材料 | 合成照片 | 来件观察 |
 |---|---|---|---|

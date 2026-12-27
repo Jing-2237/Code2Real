@@ -49,7 +49,8 @@ def case_page(q, full, gallery, observations):
     task = case_file(q, "task")
     by = {c: full[q + "-" + c] for c in MAIN + EXTRA}
     count = sum(not chain["failed"] for chain in by.values())
-    nav = ["[20 题总览](../README.md)", f"[题意与各轮检索](../../../docs/cases/{q}.md)",
+    nav = [f"[在线逐轮看图](https://jing-2237.github.io/Code2Real/#q={q}&arm=B2&r=1&view=flow)",
+           "[20 题总览](../README.md)", f"[题意与各轮检索](../../../docs/cases/{q}.md)",
            "[全量报告](../REPORT.md)", "[预试](../PILOT.md)"]
     idx = CASES.index(q)
     for pos, label in [(idx-1, "上一题"), (idx+1, "下一题")]:
@@ -99,6 +100,7 @@ def pilot_page(pilot):
     for entry in pilot.values():
         q, c = entry["case"], entry["condition"]
         lines += [f"## {q} · {c} · {case_file(q, 'task')['title']}", "",
+                  f"[在线逐轮看图](https://jing-2237.github.io/Code2Real/#q={q}&arm={c}&r=1&view=flow&set=pilot) · "
                   f"[题卡](../../docs/cases/{q}.md) · [同条件的全量记录](cases/{q}.md#{c.lower()}-r1)", "",
                   "| 条件和轮次 | 输入材料 | 合成照片 | 来件观察 |", "|---|---|---|---|",
                   *ordered_rows(entry, True), ""]

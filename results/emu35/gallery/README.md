@@ -1,6 +1,6 @@
 # Emu 3.5 逐轮画廊
 
-[下载独立画廊](https://github.com/Jing-2237/Code2Real/archive/refs/tags/emu35-gallery-v1.zip)　·　[返回全部结果](../README.md)
+**[打开公开画廊](https://jing-2237.github.io/Code2Real/)**　·　[下载独立画廊](https://github.com/Jing-2237/Code2Real/archive/refs/tags/emu35-gallery-v1.zip)　·　[返回全部结果](../README.md)
 
 解压后双击 `index.html`。打开完整仓库时，使用本目录下的同名文件，保留相邻的 `../viewer/images/` 文件夹。GitHub 的源码页不能运行交互界面。
 

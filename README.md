@@ -1,6 +1,8 @@
 # Code2Real · 用可编辑代码辅助写实图像生成
 
-**[下载逐轮图片画廊](https://github.com/Jing-2237/Code2Real/archive/refs/tags/emu35-gallery-v1.zip)**　解压后打开 `index.html`。可按题切换全量与预试，逐轮查看照片、指导图和参考图，滑动对比或并排看两到三组实验。
+**[在线查看逐轮图片画廊](https://jing-2237.github.io/Code2Real/)**　无需登录或下载。选题后可逐轮查看成片、指导图和参考图，滑动对照或并排看两到三组实验。
+
+[祈年殿 · 逐轮浏览](https://jing-2237.github.io/Code2Real/#q=Q03&arm=B2&r=2&view=flow) · [应县木塔 · 组间对比](https://jing-2237.github.io/Code2Real/#q=Q01&arm=C2&view=compare&cols=C0,C1,C2) · [筒车 · 终图总览](https://jing-2237.github.io/Code2Real/#q=Q19&view=final) · [下载离线画廊](https://github.com/Jing-2237/Code2Real/archive/refs/tags/emu35-gallery-v1.zip)
 
 **研究问题**　给定相同的检索资料，把场景关系画成几笔可以修改的代码，能否让生成照片更符合事实？第一轮已经画过草稿后，在每张新照片上继续补线，能否进一步修正细节，同时保留已经画对的部分？
 
