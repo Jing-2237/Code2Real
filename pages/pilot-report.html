@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Real2Code2Real 首批实测 · Real2Code2Real</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f3;color:#18342f;font:16px/1.77 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}a{color:#076756;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#a3411b}header{background:#153831;color:#f4f5ea}nav,main,footer{width:min(1120px,92%);margin:auto}nav{display:flex;gap:24px;flex-wrap:wrap;align-items:center;min-height:66px;padding:12px 0}nav a{color:inherit;text-decoration:none;font-size:14px}nav a:first-child{font:600 18px Georgia;margin-right:auto}nav a:hover{color:#e1b990}h1,h2,h3{line-height:1.3;letter-spacing:-.025em}h1{font-size:clamp(28px,4.5vw,52px);margin:.35em 0 .45em}h2{font-size:25px;margin:1.55em 0 .62em}p{margin:.6em 0 1em}strong,b{color:#123b32}main{padding:35px 0 46px}article{max-width:890px;margin:auto;overflow-wrap:anywhere}article h1{font-size:36px}article h2{border-top:1px solid #ced8d1;padding-top:1.2em}article li{margin-bottom:8px}article a,footer a{overflow-wrap:anywhere}footer{padding:22px 0 40px;border-top:1px solid #c5d1c9;color:#566762;font-size:14px}code{font-size:.88em;background:#e9eee9;padding:2px 4px}pre{background:#e9eee9;overflow:auto;padding:15px;line-height:1.45}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;border-bottom:1px solid #d4dcd5;padding:9px 11px;vertical-align:top}th{background:#e4ede6}td:first-child{min-width:115px}th{white-space:nowrap}small,.kicker{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.06em;color:#8b4825}.lead{font-size:18px;color:#415d54;max-width:840px}.stats,.stories,.items{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}.stats{grid-template-columns:repeat(5,1fr);margin:24px 0;padding:18px 0;border-block:1px solid #c6d2ca}.stats b{display:block;font:600 34px/1.2 Georgia;font-variant-numeric:tabular-nums}.stats div{font-size:14px;color:#50645b}.stories a,.items a{display:block;text-decoration:none}.stories img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:12px}.stories span,.items span{display:block;color:#526960;font-size:14px;line-height:1.55}.stories b,.items b{font-size:19px;display:block;margin:3px 0}.stories a:hover b,.items a:hover b{color:#a3411b}.items a{padding-top:14px;border-top:1px solid #b8c7bf}.flag{background:#f5e9dc;border-left:3px solid #ad622c;padding:13px 17px;margin-top:28px;font-size:15px}.tools{display:flex;gap:13px 22px;flex-wrap:wrap}.cta{background:#0b6351;display:inline-block;padding:9px 19px;color:white;text-decoration:none;font-weight:600}.cta:hover{background:#15483d;color:white}.toc{font-size:14px;background:#ebefea;padding:12px 20px;margin-bottom:24px}.toc ul{columns:2;padding:0 0 0 20px}.toc li{break-inside:avoid}.toc ul ul{columns:1}summary{cursor:pointer}details{margin:15px 0}section{margin-top:32px}
+@media(max-width:710px){nav{gap:10px 18px}nav a:first-child{width:100%}main{padding-top:23px}.stats{grid-template-columns:repeat(3,1fr);gap:14px}.stats b{font-size:27px}.stories,.items{grid-template-columns:1fr}article h1{font-size:28px}.toc ul{columns:1}.lead{font-size:16px}h2{font-size:22px}td{min-width:90px}}
+
+nav{gap:19px}article>p:first-of-type{color:#466459}article .toc a{text-decoration:none}b{font-weight:620}.gridnav{display:flex;gap:20px;flex-wrap:wrap}.flag{background:#e8eee9;border-color:#407569}.stories b,.items b{letter-spacing:-.02em}th:first-child{min-width:80px}.legend{margin:22px 0;color:#395f53}#home{scroll-margin-top:1rem}@media(max-width:710px){nav{gap:8px 15px}td:first-child{min-width:80px}table{font-size:13px}.stories{gap:24px}.lead{font-size:16px}}
+</style></head><body><header><nav><a href="../index.html">Real2Code2Real</a><a href="report.html">全量报告</a><a href="cases.html">逐题观察</a><a href="gallery.html">17 组图库</a><a href="compare.html">六组对照</a><a href="full.html">逐轮放大</a><a href="pilot-report.html">预试</a></nav></header><main id="home"><article><h1 id="s2021426">Real2Code2Real 首批实测</h1><details><summary>章节导航</summary><div class="toc">
+<ul>
+<li><a href="#s279720">三条路径</a></li>
+<li><a href="#s379971">实际兼容性</a></li>
+<li><a href="#s617975">从预试到全量</a></li>
+</ul>
+</div>
+</details>
+<p>本轮要解决的首要问题是能否把提示图上的改动限制在原景物附近。祈年殿、木塔和筒车分别暴露出拼贴、图解污染和机械连接丢失。当前证据不能支持逐轮代码能稳定提升真实度。以下为知道条件的过程复查，未作为独立盲评分数。</p>
+<p><a href="pilot.html">查看预试逐轮图片</a> · <a href="report.html">打开全量报告</a></p>
+<h2 id="s279720">三条路径</h2>
+<p><a href="pilot.html#Q03-B2/2/B1">祈年殿 B2</a> · <a href="pilot.html#Q01-C2/4/C0">应县木塔 C2</a> · <a href="pilot.html#Q19-D2/5">筒车 D2</a></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>题目与条件</th>
+<th>看得见的改善</th>
+<th>主要退化或疑点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q03 text → images</td>
+<td>三图基线看到更开阔的院面和石栏，去除了文本基线多余的门框、桌沿</td>
+<td>宝顶过近画边，天空出现彩带。没有用笔迹也会出现色彩伪影</td>
+</tr>
+<tr>
+<td>Q03 B0</td>
+<td>R2 御路分段增强，R3 可见放射状瓦垄</td>
+<td>R2 入口突然有人，R4 左侧嵌入硬边檐口插图，遮住主殿</td>
+</tr>
+<tr>
+<td>Q03 B1</td>
+<td>首稿后保留中轴和三重檐，未见明显首稿彩线</td>
+<td>R2 人群，R3 白框，R4 变成瓦面和插图。瓦当虽大，却失去原机位</td>
+</tr>
+<tr>
+<td>Q03 B2</td>
+<td>R1 台阶和檐层可辨</td>
+<td>R2 变成四图拼贴且残留彩线，R3 再现紫色标记，R4 仅剩檐口。无法确认瓦当、滴水、椽头在原殿的位置</td>
+</tr>
+<tr>
+<td>Q01 C0</td>
+<td>R2 长杆消失，R4 恢复鞋底和投影</td>
+<td>R4 变成人物中景，塔顶、塔基和阶道丢失。两人并行</td>
+</tr>
+<tr>
+<td>Q01 C2</td>
+<td>构图比 C0 末轮稳定，塔和人物全身保留</td>
+<td>红墙切断台阶，白色引线和点持续，两人仍同向，鞋底横线可疑。首轮游客提前出现合规，不扣分</td>
+</tr>
+<tr>
+<td>Q19 D2</td>
+<td>R1 出水进入木槽，R3 大轮和支承出现，R4 上部水束与轮底竹筒重现，R5 保住轮轴和水束</td>
+<td>R1 筒被绑死，R3 筒与接水点丢失。R4 底筒悬空，R5 接往稻田的水槽成为蓝线细框，红点和横线仍在，未形成完整水路</td>
+</tr>
+</tbody>
+</table></div>
+<p>仅 Q03 同时有 1 与 2，且首稿独立绘制。B2 在 R2 就失去了原构图，B1 到 R4 也丢失主体。不同首稿和后续补线的效应无法拆开。Q01 只有 0 与 2，Q19 只有 2。三题不能推断哪种路径普遍更好。个别轮次虽有自然的光影和材质，只要出现拼贴、悬空、错误连接或辅助线就要分别记录。未处于原位置的特写不作为微结构改善证据。</p>
+<h2 id="s379971">实际兼容性</h2>
+<ul>
+<li>8 条链均已独立回放，27 张成片包含纯文本输入 1 次、三图输入 3 次、四图输入 23 次。Emu3.5 可以同时接收指导图和三张参考图，也能在已有照片上重渲染。最长条件输入为 10253 个 token，未发现截断。</li>
+<li>4 份白底首稿与 10 份补线由同一 Codex 会话逐轮编写，具体小版本未经核实。代码作者和控制工作共享上下文。没有用旧线层再次叠加，也没有手工清除前一轮成片里已经出现的插图和标注。</li>
+<li>使用原版 Emu3.5 BF16，种子从 6666 开始，每轮递增 1。视觉分词使用 CPU FP32 IBQ。CFG 为 2，视觉 top-k 为 5120，温度和 top-p 均为 1。未使用提示改写。</li>
+<li>10 次续轮中，指导图和上轮成片均等尺寸。Q03 B2 第二轮的 924 个笔迹像素改变了 2400 个视觉编码中的 54 个，第四轮 27 个像素只改变了 2 个。输入保住了线条，模型对微小变化的响应仍可能很弱。</li>
+<li>Q03 B2 第四轮，笔迹邻域之外的 RGB 平均绝对差达到 80.02，高于内部的 39.76，画面发生明显换景。Q19 D2 第五轮，外部仅为 5.15，内部为 21.03，但局部只多了线框。低漂移也可能意味着错误结构未得到修正。</li>
+<li>Q03 三图基线与参考图 I08 有 12 个几何内点，分布在 11 个位置。B0 和 B1 首轮各有 10 个内点。相同建筑和机位也可能产生较多相似点，不能据此断定复制。</li>
+</ul>
+<h2 id="s617975">从预试到全量</h2>
+<p>预试单卡运行约 82 分钟。后续全量对 20 题重新生成，加入 Emu 只画首稿和逐轮自画两种条件，在 B、C、D 三条路径上分别检验。两批使用相同种子策略，不作为独立随机重复。全量结论与失败原因见<a href="report.html">实验报告</a>。</p></article></main><footer>Real2Code2Real　/　Emu3.5 · 中文公开版 · 所有成片均为模型合成。分享版图像经过压缩，报告统计基于原图。　<a href="../index.html">返回首页</a></footer></body></html>
