@@ -1,0 +1,125 @@
+{
+  "html": 8,
+  "images": 1908,
+  "references": 380,
+  "viewer_sha256": "3a000e6d12b39a1b92a1eae33a0478b440ad9a2e76e8c9e2af27fbcf18aecf9b",
+  "pilot": {
+    "chains": 8,
+    "completed": 8,
+    "rounds": 27,
+    "photo_records": 27,
+    "distinct_photo_paths": 27,
+    "render_inputs": {
+      "0": 1,
+      "3": 3,
+      "4": 23
+    },
+    "actions": {
+      "continue": 9,
+      "draw": 4,
+      "none": 4,
+      "overlay": 10
+    },
+    "stopped_by_reason": {},
+    "overlay_pixels": 11387,
+    "overlay_median": 695.5,
+    "overlay_cells": 408
+  },
+  "full": {
+    "chains": 340,
+    "completed": 242,
+    "rounds": 943,
+    "photo_records": 845,
+    "distinct_photo_paths": 823,
+    "render_inputs": {
+      "0": 20,
+      "3": 80,
+      "4": 745
+    },
+    "actions": {
+      "continue": 408,
+      "draw": 120,
+      "none": 100,
+      "overlay": 171,
+      "retouch": 24,
+      "self": 120
+    },
+    "stopped_by_reason": {
+      "存在连续实块": 68,
+      "白底不足": 27,
+      "笔迹过密": 3
+    },
+    "overlay_pixels": 205631,
+    "overlay_median": 675,
+    "overlay_cells": 6917
+  },
+  "original": {
+    "chains": 220,
+    "completed": 220,
+    "rounds": 733,
+    "photo_records": 733,
+    "distinct_photo_paths": 733,
+    "render_inputs": {
+      "0": 20,
+      "3": 80,
+      "4": 633
+    },
+    "actions": {
+      "continue": 342,
+      "draw": 120,
+      "none": 100,
+      "overlay": 171
+    },
+    "stopped_by_reason": {},
+    "overlay_pixels": 205631,
+    "overlay_median": 675,
+    "overlay_cells": 6917
+  },
+  "E1": {
+    "chains": 60,
+    "completed": 22,
+    "rounds": 126,
+    "photo_records": 88,
+    "distinct_photo_paths": 88,
+    "render_inputs": {
+      "4": 88
+    },
+    "actions": {
+      "continue": 66,
+      "self": 60
+    },
+    "stopped_by_reason": {
+      "存在连续实块": 34,
+      "白底不足": 3,
+      "笔迹过密": 1
+    },
+    "overlay_pixels": 0,
+    "overlay_median": null,
+    "overlay_cells": 0
+  },
+  "E2": {
+    "chains": 60,
+    "completed": 0,
+    "rounds": 84,
+    "photo_records": 24,
+    "distinct_photo_paths": 24,
+    "render_inputs": {
+      "4": 24
+    },
+    "actions": {
+      "retouch": 24,
+      "self": 60
+    },
+    "stopped_by_reason": {
+      "存在连续实块": 34,
+      "白底不足": 24,
+      "笔迹过密": 2
+    },
+    "overlay_pixels": 0,
+    "overlay_median": null,
+    "overlay_cells": 0
+  },
+  "same_R1_layer": 0,
+  "same_R1_draft_emu": 60,
+  "same_R1_photo": 22
+}

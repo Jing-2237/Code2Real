@@ -6,3 +6,6 @@
 *.pdf binary
 *.zip binary
 downloads/Code2Real-Micro.html binary
+results/emu35/viewer/**/*.html -text
+results/emu35/viewer/pages/full.html -diff
+results/emu35/viewer/pages/pilot.html -diff

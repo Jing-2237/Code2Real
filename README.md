@@ -2,7 +2,7 @@
 
 **研究问题**　给定相同的检索资料，把场景关系画成几笔可以修改的代码，能否让生成照片更符合事实？第一轮已经画过草稿后，在每张新照片上继续补线，能否进一步修正细节，同时保留已经画对的部分？
 
-[20 道题与每轮检索](docs/cases/README.md) · [接手实验](Emu-Handoff/EMU_HANDOFF.md) · [交接 PDF](Emu-Handoff/EMU_HANDOFF.pdf) · [运行与评分](BENCHMARK.md) · [线稿代码指南](HANDOFF.md)
+[Emu 3.5 结果与 20 题对照](results/emu35/README.md) · [全量报告](results/emu35/REPORT.md) · [题库与检索](docs/cases/README.md) · [运行与评分](BENCHMARK.md) · [线稿代码指南](HANDOFF.md)
 
 ## 背景与任务
 
@@ -12,7 +12,19 @@ Code2Real 覆盖中外古今建筑、真实景点、人物纪实和古籍器械�
 
 为控制搜索结果变化带来的干扰，每题使用独立的离线沙箱。公开版包含 **20 题、584 张检索图、463 条文本和 62 张单独留出的评审图**。正式评测的 B、C、D 三条路径固定回放当轮的三张图与三条文本。相同题目、路径和轮次的代码对照组，使用完全相同的检索结果。不同路径可以查不同的东西。
 
-> **当前进度**　题库、控制器、评分表与离线演练已完成。下一步是接入真实 Emu，先跑 [8 条预试链](Emu-Handoff/pilot.csv)。下方是用已有图像演示的交接过程。尚无 Emu 正式评测成绩，也未得出逐轮补线有效的结论。
+## 第一批结果 · Emu 3.5
+
+**原方案 220 条链均有终图。能否提高事实准确性，仍待独立盲评。** 这批中文公开版材料还包含单独的 8 条预试，以及 120 条让 Emu 自己画稿的探索性实验。后者有 98 条在提取画稿时停止。
+
+| 祈年殿 B2 · 第一轮 | 第二轮 · 宝顶出现白圈 | 第四轮 · 瓦面变成画中画 |
+|---|---|---|
+| ![第一轮院落](results/emu35/viewer/images/photo-b3316109e49576ad.webp) | ![第二轮出现引线和人物](results/emu35/viewer/images/photo-2a46d985bbcecdda.webp) | ![第四轮瓦面插图与引线](results/emu35/viewer/images/photo-e21fe6108268e968.webp) |
+
+图为全量实验的合成预览。第三张的瓦面更醒目，却无法证明原殿檐口的构件画对了。[同题 B0、B1、B2](results/emu35/cases/Q03.md) 均出现局部插图，单凭这个案例不能把拼贴归因于补线。
+
+**如何解读**　原报告称绘图和控制工作由同一 Codex 会话完成，未核实具体模型版本。1、2 组还分别绘制了首稿。下面的 GPT-6.2 分工描述原定协议。首批结果可用于检查整个流程，单独测量补线的作用需要从同一张首轮照片分支。
+
+[查看逐题图片、停链原因与复核记录](results/emu35/README.md) · [预试 27 轮](results/emu35/PILOT.md) · [单独下载离线结果包](https://github.com/Jing-2237/Code2Real/archive/refs/tags/emu35-share-v1.zip)
 
 ## Real2Code2Real 怎样工作
 
@@ -64,7 +76,7 @@ Code2Real 覆盖中外古今建筑、真实景点、人物纪实和古籍器械�
 | 直接在 GitHub 阅读题目、初始提示与各轮资料 | [20 题目录](docs/cases/README.md) · [Q13 阿姆斯特朗](docs/cases/Q13.md) · [Q20 达·芬奇打桩机](docs/cases/Q20.md) · [完整检索计划 JSON](downloads/Code2Real-20.json) |
 | 查看原图定位和局部放大 | [下载 117 处微结构单文件图册](https://raw.githubusercontent.com/Jing-2237/Code2Real/main/downloads/Code2Real-Micro.html)，保存为 HTML 后用浏览器打开 |
 | 浏览完整离线库 | [下载仓库 ZIP](https://github.com/Jing-2237/Code2Real/archive/refs/heads/main.zip)，完整解压后打开 `index.html`。如脚本受限，打开 `reader/index.html` |
-| 接手真实模型实验 | [Emu 交接文档](Emu-Handoff/EMU_HANDOFF.md) · [交接工具包 ZIP](https://github.com/Jing-2237/Code2Real/raw/refs/heads/main/downloads/Emu-Handoff.zip) · [输入读取脚本](Emu-Handoff/emu_input.py) |
+| 回看首轮实验设计 | [实验前交接文档](Emu-Handoff/EMU_HANDOFF.md) · [交接 PDF](Emu-Handoff/EMU_HANDOFF.pdf) · [交接工具包 ZIP](https://github.com/Jing-2237/Code2Real/raw/refs/heads/main/downloads/Emu-Handoff.zip) · [输入读取脚本](Emu-Handoff/emu_input.py) |
 | 改代码或维护题库 | [线稿与叠线指南](HANDOFF.md) · [命令、题库清单和评分细则](BENCHMARK.md) · [协议](protocol.json) |
 
 ### 在本地验证交接
@@ -81,7 +93,7 @@ python -B Emu-Handoff/rehearse.py --repo .
 
 默认检查 Q01 全部 11 个条件和 Q03 的两轮存档回放。加 `--all` 可检查 20 题。[公开版演练报告](Emu-Handoff/public-check.json) 中 `model_calls` 为 0。[题库校验报告](report.json) 记录离线文件与检索核验结果。
 
-正式运行使用 [trial.py](trial.py)。每次只给模型当前角色的目录。受测代码应在禁网隔离环境中执行。评阅页、留出图、后续检索和样例代码均不得提供给受测模型。Emu 的具体版本及推理后端仍待接入，预试务必确认 4 张图都被实际处理。
+正式运行使用 [trial.py](trial.py)。每次只给模型当前角色的目录。受测代码应在禁网隔离环境中执行。评阅页、留出图、后续检索、结果目录和样例代码均不得提供给受测模型。返回的分享包没有附带推理适配器、逐轮绘图代码或原始日志。[结果复核脚本](results/emu35/audit.py) 用于核验已归档文件，不能重放模型推理。
 
 ## 资料与版本
 
