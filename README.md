@@ -1,5 +1,7 @@
 # Code2Real · 用可编辑代码辅助写实图像生成
 
+**[下载逐轮图片画廊](https://github.com/Jing-2237/Code2Real/archive/refs/tags/emu35-gallery-v1.zip)**　解压后打开 `index.html`。可按题切换全量与预试，逐轮查看照片、指导图和参考图，滑动对比或并排看两到三组实验。
+
 **研究问题**　给定相同的检索资料，把场景关系画成几笔可以修改的代码，能否让生成照片更符合事实？第一轮已经画过草稿后，在每张新照片上继续补线，能否进一步修正细节，同时保留已经画对的部分？
 
 [Emu 3.5 结果与 20 题对照](results/emu35/README.md) · [全量报告](results/emu35/REPORT.md) · [题库与检索](docs/cases/README.md) · [运行与评分](BENCHMARK.md) · [线稿代码指南](HANDOFF.md)

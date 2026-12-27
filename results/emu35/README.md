@@ -1,5 +1,7 @@
 # Emu 3.5 实验结果 · 中文公开版
 
+**[下载逐轮图片画廊](https://github.com/Jing-2237/Code2Real/archive/refs/tags/emu35-gallery-v1.zip)**　完整解压后打开 `index.html`。选中某一轮，在左图标题处切换上轮照片、指导图和透明线层。点大图放大，使用键盘左右键切换图片。也可在完整仓库里直接打开 [gallery/index.html](gallery/index.html)。
+
 [项目首页](../../README.md) · [全量报告](REPORT.md) · [预试报告](PILOT-REPORT.md) · [预试逐轮图片](PILOT.md) · [下载离线结果包](https://github.com/Jing-2237/Code2Real/archive/refs/tags/emu35-share-v1.zip)
 
 **这批实验能看出模型如何处理线条，尚不能判定代码能提高事实准确性。** 原方案 20 题各 11 个条件均有终图。新增的 6 个条件改由 Emu 自己画稿，其中 98 条链在提取画稿时停止。所有生成照片均为合成图，人物、历史场景和手稿复原不能当作档案证据。

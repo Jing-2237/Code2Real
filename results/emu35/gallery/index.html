@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>逐轮图库 · Code2Real</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body data-root="../viewer/images/">
+<div id="shade"></div>
+<aside id="nav">
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="2" y="7" width="25" height="25" rx="7" fill="#a6b4ff" transform="rotate(-11 14 19)"/><rect x="7" y="3" width="27" height="27" rx="7" fill="#4b52dc"/><path d="m10.8 23 6.2-8 4.3 5.2 3.2-3.7 5 6.5Z" fill="white"/><circle cx="25" cy="11.5" r="2.5" fill="white"/></svg>Code2Real<button class="square mobile right" data-act="menu" aria-label="关闭题目列表" data-icon="close"></button></div>
+  <div class="find"><span data-icon="search"></span><input type="search" placeholder="搜索题目或编号" id="search" aria-label="搜索题目或编号"><kbd>/</kbd></div>
+  <div id="cases"></div>
+  <div class="foot"><span data-icon="layers"></span><b>Emu 3.5</b><span>中文公开版</span><button class="square right" data-icon="help" data-act="help" title="浏览说明" aria-label="浏览说明"></button></div>
+</aside>
+<div class="workspace">
+  <header><button class="mobile square" data-act="menu" data-icon="menu" aria-label="题目列表"></button><nav id="modes"></nav>
+  <div class="seg right" id="batches"></div></header>
+  <main id="main"><div class="loading">正在载入逐轮图片…</div></main>
+  <noscript>请启用浏览器脚本以切换图片。</noscript>
+</div>
+<dialog id="sheet"><div class="sheethead"><b id="sheetTitle"></b><button type="button" class="square right" data-act="close" data-icon="close" aria-label="关闭"></button></div><div id="sheetBody"></div></dialog>
+<dialog id="light" aria-label="大图查看"><div id="lightbar"></div><div id="stage"></div><div id="lightfoot"></div></dialog>
+<script src="data.js"></script>
+<script src="gallery.js"></script>
+</body>
+</html>
